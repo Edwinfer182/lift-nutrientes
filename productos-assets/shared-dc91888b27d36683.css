@@ -10,7 +10,7 @@
 .grid .liftVitanessCard .liftCardPresentation{margin-top:0!important}
 .grid .liftVitanessCard .liftCardFlavor{font-size:10px!important;color:#555!important;margin-top:3px!important}
 .grid .liftVitanessCard .prices{margin:5px 0 0!important;padding:0!important}
-.grid .liftVitanessCard .priceBox .price{font-size:19px!important;font-weight:650!important;letter-spacing:-.02em!important}
+.grid .liftVitanessCard .priceBox .price{font-size:19px!important;font-weight:650!important;letter-spacing:-.01em!important}
 .grid .liftVitanessCard .cardQuickActions{display:flex!important;align-items:center!important;justify-content:space-between!important;gap:8px!important;padding:5px 12px 12px!important;margin-top:auto!important}
 .grid .liftVitanessCard .cardQuickBuyBtn{display:inline-flex!important;align-items:center!important;justify-content:center!important;gap:7px!important;flex:1 1 auto!important;width:auto!important;min-width:0!important;height:39px!important;min-height:39px!important;padding:0 9px!important;border-radius:0!important;font-size:11px!important;font-weight:600!important}
 .grid .liftVitanessCard .cardQuickBuyBtn svg{flex:0 0 16px!important}

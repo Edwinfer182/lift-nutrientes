@@ -23,7 +23,7 @@ def guides_html(pid,category):
  own+=[g for g in GUIDES if cat and cat in (g.get("categorias") or []) and g not in own]
  if not own:return ""
  links="".join('<a href="'+esc(g["url"])+'" style="border:1px solid #e2e2e2;border-radius:0;padding:7px 13px;font-size:13px;text-decoration:none;color:inherit">'+esc(g["titulo"])+'</a>' for g in own[:3])
- return '<section class="pi-guides" aria-label="Guías de compra" style="margin:22px 0 0;padding-top:16px;border-top:1px solid #ececec"><h2 style="margin:0 0 10px;font:600 17px/1.3 Poppins,Arial,sans-serif">Guías de compra</h2><nav style="display:flex;flex-wrap:wrap;gap:8px">'+links+'</nav></section>'
+ return '<section class="pi-guides" aria-label="Guías de compra" style="margin:22px 0 0;padding-top:16px;border-top:1px solid #ececec"><h2 style="margin:0 0 10px;font:600 17px/1.3 system-ui,-apple-system,Roboto,Helvetica,Arial,sans-serif">Guías de compra</h2><nav style="display:flex;flex-wrap:wrap;gap:8px">'+links+'</nav></section>'
 def seo_plain(v):
  return re.sub(r'\s+', ' ', html.unescape(re.sub(r'<[^>]*>', ' ', str(v or '')))).strip()
 def fetch_reviews():
@@ -61,7 +61,7 @@ def reviews_html(row):
  cards="".join('<li style="list-style:none;border:1px solid #ececec;border-radius:0;padding:12px 14px">'+stars_html(r["estrellas"],15)+(('<p style="margin:6px 0 4px;line-height:1.45">'+esc(r["comentario"])+'</p>') if r["comentario"] else '')+'<small style="color:#6b7280;font-size:12px;display:block;margin-top:4px">'+esc(r["nombre"])+(' · '+esc(r["ciudad"]) if r["ciudad"] else '')+(' · Sabor: '+esc(r["sabor"]) if r["sabor"] else '')+(' · '+review_date(r["fecha"]) if review_date(r["fecha"]) else '')+' · Compra verificada</small></li>' for r in shown)
  more=f'<p style="color:#6b7280;font-size:13px;margin:10px 0 0">Mostramos las {len(shown)} más recientes de {len(items)} opiniones.</p>' if len(items)>len(shown) else ''
  return ('<section class="pi-reviews" id="opiniones" aria-label="Opiniones de clientes" style="margin:26px 0 0;padding-top:18px;border-top:1px solid #ececec">'
-  '<h2 style="margin:0 0 6px;font:600 19px/1.3 Poppins,Arial,sans-serif">Opiniones de clientes</h2>'
+  '<h2 style="margin:0 0 6px;font:600 19px/1.3 system-ui,-apple-system,Roboto,Helvetica,Arial,sans-serif">Opiniones de clientes</h2>'
   '<div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:0 0 12px"><b style="font-size:28px;line-height:1">'+(f"{avg:.1f}".replace(".",","))+'</b>'+stars_html(round(avg),20)+'<span style="color:#6b7280;font-size:13px">'+str(len(items))+(' opinión' if len(items)==1 else ' opiniones')+' de clientes que compraron en SUPGO</span></div>'
   '<ul style="display:grid;gap:10px;margin:0;padding:0;grid-template-columns:repeat(auto-fill,minmax(260px,1fr))">'+cards+'</ul>'+more+
   '<p style="color:#9ca3af;font-size:11.5px;margin:10px 0 0">Opiniones de clientes con compra verificada, revisadas antes de publicarse. Reflejan experiencias de compra (sabor, presentación, envío); no son indicaciones de uso.</p></section>')
@@ -350,39 +350,39 @@ if(media&&mainPhoto){
 PAYMENT_HTML='<div class="pp"><span class="pp-t">Paga con tarjeta de crédito o débito, PSE, Nequi o transferencia</span><span class="pp-logos"><span class="pp-lg"><img src="/mi-pedido/pagos/visa.png" alt="Visa" style="height:10px" loading="lazy"></span><span class="pp-lg"><img src="/mi-pedido/pagos/mastercard.png" alt="Mastercard" style="height:14px" loading="lazy"></span><span class="pp-lg"><img src="/mi-pedido/pagos/amex.png" alt="American Express" style="height:13px" loading="lazy"></span><span class="pp-lg"><img src="/mi-pedido/pagos/pse.png" alt="PSE" style="height:17px" loading="lazy"></span><span class="pp-lg"><img src="/mi-pedido/pagos/nequi.png" alt="Nequi" style="height:17px" loading="lazy"></span><span class="pp-lg"><img src="/mi-pedido/pagos/breb.png" alt="Bre-B" style="height:10px" loading="lazy"></span><span class="pp-lg"><img src="/mi-pedido/pagos/applepay.png" alt="Apple Pay" style="height:15px" loading="lazy"></span><span class="pp-lg"><img src="/mi-pedido/pagos/bancolombia.png" alt="Bancolombia" style="height:17px" loading="lazy"></span><span class="pp-lg"><img src="/mi-pedido/pagos/unclic.png" alt="Pago a un clic" style="height:15px" loading="lazy"></span></span></div>'
 FICHA_V2_CSS=r'''
 /* ===== Ficha v2: jerarquía, precio, envío, pagos, relacionados y escritorio ===== */
-.product-page .product-info .pi-brand{display:inline-block;align-self:flex-start;margin:0 0 6px;font:600 12px/1.3 Poppins,Arial,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#4b5563;text-decoration:none;border-bottom:1px solid transparent}
+.product-page .product-info .pi-brand{display:inline-block;align-self:flex-start;margin:0 0 6px;font:600 12px/1.3 system-ui,-apple-system,Roboto,Helvetica,Arial,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#4b5563;text-decoration:none;border-bottom:1px solid transparent}
 .product-page .product-info a.pi-brand:hover{color:#111;border-bottom-color:currentColor}
 .product-page .product-info h1{margin:0 0 10px!important}
 .product-page .pi-tags{display:flex;flex-wrap:wrap;gap:6px;list-style:none;padding:0;margin:0 0 14px}
 .product-page .pi-tags li:not(.pi-tag){margin:0;padding:0}
-.product-page .pi-tag{display:inline-flex;align-items:center;gap:5px;padding:5px 11px;border:1px solid #e5e7eb;border-radius:0;background:#f7f7f8;color:#1f2937;font:500 12px/1.3 Poppins,Arial,sans-serif;text-decoration:none}
+.product-page .pi-tag{display:inline-flex;align-items:center;gap:5px;padding:5px 11px;border:1px solid #e5e7eb;border-radius:0;background:#f7f7f8;color:#1f2937;font:500 12px/1.3 system-ui,-apple-system,Roboto,Helvetica,Arial,sans-serif;text-decoration:none}
 .product-page li.pi-tag{list-style:none}
 .product-page .pi-tag b{font-weight:400;color:#6b7280}
 .product-page a.pi-tag:hover{border-color:#9ca3af;background:#fff}
 body .product-page .product-info .product-price{margin:0 0 12px!important}
 body .product-page .product-info .seo-offer-price{display:flex!important;flex-flow:row wrap!important;align-items:center!important;gap:6px 12px!important;padding:0!important;background:none!important;border:0!important;border-radius:0!important}
-body .product-page .product-info .seo-offer-label{order:0!important;background:#dc2626!important;color:#fff!important;font:700 14px/1 Poppins,Arial,sans-serif!important;padding:6px 9px!important;border-radius:0!important;letter-spacing:0!important}
+body .product-page .product-info .seo-offer-label{order:0!important;background:#dc2626!important;color:#fff!important;font:700 14px/1 system-ui,-apple-system,Roboto,Helvetica,Arial,sans-serif!important;padding:6px 9px!important;border-radius:0!important;letter-spacing:0!important}
 body .product-page .product-info .seo-offer-price strong{order:1!important;color:#b91c1c!important;font-size:clamp(27px,2.6vw,34px)!important;font-weight:700!important;line-height:1.1!important}
 body .product-page .product-info .seo-offer-price del{order:2!important;font-size:15px!important;color:#6b7280!important;font-weight:400!important}
-.product-page .pi-offer-meta{display:flex;flex-wrap:wrap;align-items:center;gap:6px 14px;margin:8px 0 0;font:400 12.5px/1.4 Poppins,Arial,sans-serif;letter-spacing:0}
+.product-page .pi-offer-meta{display:flex;flex-wrap:wrap;align-items:center;gap:6px 14px;margin:8px 0 0;font:400 12.5px/1.4 system-ui,-apple-system,Roboto,Helvetica,Arial,sans-serif;letter-spacing:0}
 body .product-page .pi-offer-meta .seo-offer-saving{order:0!important;display:inline-block;padding:3px 8px;border-radius:0;background:#fef2f2;color:#b91c1c!important;font-size:12.5px!important;font-weight:600!important}
 body .product-page .pi-offer-meta .seo-offer-until{order:1;color:#4b5563;font-size:12.5px}
 .product-page .seo-offer-extras{margin:0 0 12px!important}
-.product-page .pi-ship{display:flex;align-items:center;gap:11px;margin:0 0 16px;padding:10px 13px;border:1px solid #d1fae5;border-radius:0;background:#f0fdf4;color:#14532d;font:400 12.5px/1.45 Poppins,Arial,sans-serif}
+.product-page .pi-ship{display:flex;align-items:center;gap:11px;margin:0 0 16px;padding:10px 13px;border:1px solid #d1fae5;border-radius:0;background:#f0fdf4;color:#14532d;font:400 12.5px/1.45 system-ui,-apple-system,Roboto,Helvetica,Arial,sans-serif}
 .product-page .pi-ship svg{width:24px;height:24px;flex:none;color:#15803d}
 .product-page .pi-ship strong{display:block;font-weight:600;font-size:13px}
 .product-page .pi-ship span{display:block;color:#166534}
 .product-page .pi-ship small{color:#4d7c5f;font-size:11px}
 .product-page .actions .add.added{background:#15803d}
 .product-page .pi-sr{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;margin:0}
-.product-page .pi-pay{display:flex;flex-wrap:wrap;align-items:center;gap:8px 10px;margin:12px 0 18px;font:400 12px/1.3 Poppins,Arial,sans-serif;color:#4b5563}
+.product-page .pi-pay{display:flex;flex-wrap:wrap;align-items:center;gap:8px 10px;margin:12px 0 18px;font:400 12px/1.3 system-ui,-apple-system,Roboto,Helvetica,Arial,sans-serif;color:#4b5563}
 .product-page .pi-pay ul{display:flex;flex-wrap:wrap;gap:6px;list-style:none;margin:0;padding:0}
 .product-page .pi-pay li{display:inline-flex;align-items:center;gap:6px;padding:6px 10px;border:1px solid #e5e7eb;border-radius:0;background:#fff;color:#111827;font-weight:500}
 .product-page .pi-pay li svg{width:17px;height:17px;flex:none}
 .product-page .pi-pay .pi-breb{color:#6d28d9}.product-page .pi-pay .pi-card{color:#d97706}.product-page .pi-pay .pi-bank{color:#0369a1}
 .product-page .seo-description{margin:0 0 6px!important}
 .product-page .seo-description .product-description{font-size:14px;line-height:1.75}
-.product-page .seo-auto h3{margin:18px 0 6px;font:600 16px/1.35 Poppins,Arial,sans-serif}
+.product-page .seo-auto h3{margin:18px 0 6px;font:600 16px/1.35 system-ui,-apple-system,Roboto,Helvetica,Arial,sans-serif}
 .product-page .seo-auto ul{margin:0 0 6px;padding-left:20px}
 .product-page .seo-auto a{color:#15803d;text-decoration:underline;text-underline-offset:2px}
 .product-page .seo-auto .seo-leyenda{margin-top:14px;color:#6b7280;line-height:1.5}
@@ -393,12 +393,12 @@ body .product-page .product-card .product-gallery .zoom-image img{width:100%!imp
 /* Más de esta categoría: tarjetas con precio y botón Agregar. */
 .product-page .pi-related{margin:36px 0 0;padding-top:20px;border-top:1px solid #ececec}
 .product-page .pi-related .related-heading{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:12px}
-.product-page .pi-related .related-heading h2{margin:0;font:600 17px/1.3 Poppins,Arial,sans-serif}
+.product-page .pi-related .related-heading h2{margin:0;font:600 17px/1.3 system-ui,-apple-system,Roboto,Helvetica,Arial,sans-serif}
 .product-page .pi-related .related-controls{display:flex;gap:6px}
 .product-page .pi-related .related-controls button{width:34px;height:34px;padding:0;border:1px solid #e2e4e8;border-radius:50%;background:#fff;color:#222;font-size:21px;line-height:1}
 .product-page .pi-rel-track{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;scrollbar-width:none;padding:2px 2px 10px}
 .product-page .pi-rel-track::-webkit-scrollbar{display:none}
-.product-page .rel-card{flex:0 0 200px;min-width:0;scroll-snap-align:start;display:flex;flex-direction:column;gap:5px;padding:10px;border:1px solid #e6e8eb;border-radius:0;background:#fff;font-family:Poppins,Arial,sans-serif}
+.product-page .rel-card{flex:0 0 200px;min-width:0;scroll-snap-align:start;display:flex;flex-direction:column;gap:5px;padding:10px;border:1px solid #e6e8eb;border-radius:0;background:#fff;font-family:system-ui,-apple-system,Roboto,Helvetica,Arial,sans-serif}
 .product-page .rel-photo{position:relative;display:block;height:150px;border-radius:0;background:#fafafa}
 .product-page .rel-photo img{display:block;width:100%;height:100%;object-fit:contain}
 .product-page .rel-badge{position:absolute;top:6px;left:6px;padding:3px 7px;border-radius:0;background:#dc2626;color:#fff;font-size:11px;font-weight:700}
@@ -410,12 +410,12 @@ body .product-page .product-card .product-gallery .zoom-image img{width:100%!imp
 .product-page .rel-card:has(.rel-badge) .rel-price strong{color:#b91c1c}
 .product-page .rel-price del{font-size:11px;color:#9ca3af}
 .product-page .rel-price .rel-ask{font-size:13px;font-weight:500;color:#555}
-.product-page .rel-add{display:flex;align-items:center;justify-content:center;gap:6px;height:38px;margin-top:4px;border:0;border-radius:0;background:#111;color:#fff;font:600 13px Poppins,Arial,sans-serif;text-decoration:none;cursor:pointer}
+.product-page .rel-add{display:flex;align-items:center;justify-content:center;gap:6px;height:38px;margin-top:4px;border:0;border-radius:0;background:#111;color:#fff;font:600 13px system-ui,-apple-system,Roboto,Helvetica,Arial,sans-serif;text-decoration:none;cursor:pointer}
 .product-page .rel-add svg{width:16px;height:16px}
 .product-page .rel-add.added{background:#15803d}
 .product-page .rel-ask-btn{background:#25d366}
 /* Aviso "Agregado" con acceso al carrito, sin abrir el panel. */
-.pi-toast{position:fixed;left:50%;bottom:24px;z-index:1000;display:flex;align-items:center;gap:14px;max-width:min(440px,calc(100vw - 24px));padding:10px 10px 10px 16px;border-radius:0;background:#111;color:#fff;box-shadow:0 12px 32px rgba(0,0,0,.28);font:400 13px/1.35 Poppins,Arial,sans-serif;opacity:0;pointer-events:none;transform:translate(-50%,16px);transition:opacity .2s,transform .2s}
+.pi-toast{position:fixed;left:50%;bottom:24px;z-index:1000;display:flex;align-items:center;gap:14px;max-width:min(440px,calc(100vw - 24px));padding:10px 10px 10px 16px;border-radius:0;background:#111;color:#fff;box-shadow:0 12px 32px rgba(0,0,0,.28);font:400 13px/1.35 system-ui,-apple-system,Roboto,Helvetica,Arial,sans-serif;opacity:0;pointer-events:none;transform:translate(-50%,16px);transition:opacity .2s,transform .2s}
 .pi-toast.show{opacity:1;pointer-events:auto;transform:translate(-50%,0)}
 .pi-toast-text{flex:1;display:flex;flex-direction:column;min-width:0}
 .pi-toast-text b{font-weight:600;font-size:14px;color:#4ade80}
@@ -424,7 +424,7 @@ body .product-page .product-card .product-gallery .zoom-image img{width:100%!imp
 .pi-toast-ship.ok{color:#86efac}
 .pi-toast-bar{display:block;height:4px;margin-top:5px;border-radius:0;background:rgba(255,255,255,.18);overflow:hidden}
 .pi-toast-bar i{display:block;height:100%;width:0;background:#4ade80;border-radius:0;transition:width .3s}
-.pi-toast button{flex:none;padding:10px 14px;border:0;border-radius:0;background:#fff;color:#111;font:600 13px Poppins,Arial,sans-serif;cursor:pointer}
+.pi-toast button{flex:none;padding:10px 14px;border:0;border-radius:0;background:#fff;color:#111;font:600 13px system-ui,-apple-system,Roboto,Helvetica,Arial,sans-serif;cursor:pointer}
 /* Escritorio: foto fija a la izquierda, información completa a la derecha. */
 @media(min-width:901px){
  body .product-page{max-width:1320px}

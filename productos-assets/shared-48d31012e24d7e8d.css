@@ -1,5 +1,5 @@
 
-#liftAdminBtn{height:44px;border:1px solid #343434;background:#111;color:#fff;border-radius:0;padding:0 14px;font:600 12px Poppins,Arial;cursor:pointer;white-space:nowrap}
+#liftAdminBtn{height:44px;border:1px solid #343434;background:#111;color:#fff;border-radius:0;padding:0 14px;font:600 12px system-ui,-apple-system,Roboto,Helvetica,Arial;cursor:pointer;white-space:nowrap}
 #liftAdminBackdrop{position:fixed;inset:0;background:rgba(0,0,0,.46);z-index:8998;opacity:0;pointer-events:none;transition:.2s}
 #liftAdminBackdrop.open{opacity:1;pointer-events:auto}
 #liftAdminPanel{position:fixed;top:0;right:0;width:min(720px,100vw);height:100dvh;background:#f7f7f7;z-index:8999;transform:translateX(105%);transition:transform .25s ease;box-shadow:-18px 0 48px rgba(0,0,0,.18);display:flex;flex-direction:column}

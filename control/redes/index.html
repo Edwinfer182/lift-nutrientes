@@ -2,10 +2,9 @@
 <html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex,nofollow"><meta name="theme-color" content="#101410">
 <title>Estudio de redes · SUPGO CONTROL</title><link rel="icon" href="/favicon-48.png">
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <script src="/componentes/admin-sesion.js?v=20261104-1"></script>
 <style>
-*{box-sizing:border-box}body{margin:0;font:400 13px/1.5 Poppins,system-ui,sans-serif;background:#f4f6f4;color:#161b17}
+*{box-sizing:border-box}body{margin:0;font:400 13px/1.5 system-ui,-apple-system,Roboto,Helvetica,system-ui,sans-serif;background:#f4f6f4;color:#161b17}
 button,input,select,textarea{font:inherit}button{cursor:pointer}[hidden]{display:none!important}
 .wrap{display:grid;grid-template-columns:minmax(260px,340px) minmax(0,1fr);gap:14px;padding:14px;max-width:1400px;margin:auto;min-height:100dvh}
 .card{background:#fff;border:1px solid #dee7de;border-radius:0;padding:14px}
@@ -270,27 +269,27 @@ function rr(ctx,x,y,w,h,r){ctx.beginPath();ctx.moveTo(x+r,y);ctx.arcTo(x+w,y,x+w
 async function drawProduct(c,x,kind,idx,total){
  const W=1080,H=kind==='historia'?1920:1350;c.width=W;c.height=H;const ctx=c.getContext('2d');
  const g=ctx.createRadialGradient(W*.7,H*.35,50,W*.5,H*.5,H*.8);g.addColorStop(0,'#1d4a2c');g.addColorStop(.55,'#101c15');g.addColorStop(1,'#080a09');ctx.fillStyle=g;ctx.fillRect(0,0,W,H);
- ctx.fillStyle='#b4f24b';ctx.font='800 40px Poppins';ctx.textBaseline='top';ctx.fillText('SUPGO',70,70);
- ctx.fillStyle='#9fb4a3';ctx.font='500 26px Poppins';ctx.fillText(total>1?(idx+1)+' / '+total:'Suplementos · '+CITY,W-70-ctx.measureText(total>1?(idx+1)+' / '+total:'Suplementos · '+CITY).width,80);
+ ctx.fillStyle='#b4f24b';ctx.font='800 40px system-ui,-apple-system,Roboto,Helvetica';ctx.textBaseline='top';ctx.fillText('SUPGO',70,70);
+ ctx.fillStyle='#9fb4a3';ctx.font='500 26px system-ui,-apple-system,Roboto,Helvetica';ctx.fillText(total>1?(idx+1)+' / '+total:'Suplementos · '+CITY,W-70-ctx.measureText(total>1?(idx+1)+' / '+total:'Suplementos · '+CITY).width,80);
  const boxY=kind==='historia'?260:170,boxH=kind==='historia'?900:640;
  ctx.fillStyle='#ffffff';rr(ctx,70,boxY,W-140,boxH,44);ctx.fill();
  const im=await loadImg(x.img);if(im){const s=Math.min((W-220)/im.width,(boxH-80)/im.height);const iw=im.width*s,ih=im.height*s;ctx.drawImage(im,(W-iw)/2,boxY+(boxH-ih)/2,iw,ih)}
- else{ctx.fillStyle='#c5cfc7';ctx.font='600 34px Poppins';ctx.fillText('Foto no disponible',W/2-150,boxY+boxH/2-20)}
- if(x.onOffer){ctx.fillStyle='#e0262f';rr(ctx,100,boxY+30,230,90,45);ctx.fill();ctx.fillStyle='#fff';ctx.font='800 50px Poppins';ctx.fillText('-'+x.pct+'%',130,boxY+46)}
- let y=boxY+boxH+50;ctx.fillStyle='#9fb4a3';ctx.font='600 30px Poppins';if(x.brand){ctx.fillText(x.brand.toUpperCase(),70,y);y+=48}
- ctx.fillStyle='#ffffff';ctx.font='700 '+(kind==='historia'?66:56)+'px Poppins';y=wrapText(ctx,x.name,70,y,W-140,kind==='historia'?76:66,2)+10;
- const sp=specs(x);if(sp){ctx.fillStyle='#c9d6cc';ctx.font='500 32px Poppins';ctx.fillText(sp,70,y);y+=56}
- if(x.price){ctx.fillStyle='#b4f24b';ctx.font='800 '+(kind==='historia'?92:78)+'px Poppins';ctx.fillText(cop(x.price),70,y);
-  if(x.onOffer){const pw=ctx.measureText(cop(x.price)).width;ctx.fillStyle='#8a998d';ctx.font='500 40px Poppins';const t=cop(x.regular);ctx.fillText(t,90+pw,y+(kind==='historia'?40:30));const tw=ctx.measureText(t).width;ctx.fillRect(90+pw,y+(kind==='historia'?62:52),tw,4)}}
- ctx.fillStyle='#b4f24b';rr(ctx,70,H-150,W-140,90,45);ctx.fill();ctx.fillStyle='#111';ctx.font='700 34px Poppins';const cta=kind==='historia'?'Pide en supgo.co · Envíos a toda Colombia':'supgo.co · Envíos a toda Colombia';ctx.fillText(cta,(W-ctx.measureText(cta).width)/2,H-128);
+ else{ctx.fillStyle='#c5cfc7';ctx.font='600 34px system-ui,-apple-system,Roboto,Helvetica';ctx.fillText('Foto no disponible',W/2-150,boxY+boxH/2-20)}
+ if(x.onOffer){ctx.fillStyle='#e0262f';rr(ctx,100,boxY+30,230,90,45);ctx.fill();ctx.fillStyle='#fff';ctx.font='800 50px system-ui,-apple-system,Roboto,Helvetica';ctx.fillText('-'+x.pct+'%',130,boxY+46)}
+ let y=boxY+boxH+50;ctx.fillStyle='#9fb4a3';ctx.font='600 30px system-ui,-apple-system,Roboto,Helvetica';if(x.brand){ctx.fillText(x.brand.toUpperCase(),70,y);y+=48}
+ ctx.fillStyle='#ffffff';ctx.font='700 '+(kind==='historia'?66:56)+'px system-ui,-apple-system,Roboto,Helvetica';y=wrapText(ctx,x.name,70,y,W-140,kind==='historia'?76:66,2)+10;
+ const sp=specs(x);if(sp){ctx.fillStyle='#c9d6cc';ctx.font='500 32px system-ui,-apple-system,Roboto,Helvetica';ctx.fillText(sp,70,y);y+=56}
+ if(x.price){ctx.fillStyle='#b4f24b';ctx.font='800 '+(kind==='historia'?92:78)+'px system-ui,-apple-system,Roboto,Helvetica';ctx.fillText(cop(x.price),70,y);
+  if(x.onOffer){const pw=ctx.measureText(cop(x.price)).width;ctx.fillStyle='#8a998d';ctx.font='500 40px system-ui,-apple-system,Roboto,Helvetica';const t=cop(x.regular);ctx.fillText(t,90+pw,y+(kind==='historia'?40:30));const tw=ctx.measureText(t).width;ctx.fillRect(90+pw,y+(kind==='historia'?62:52),tw,4)}}
+ ctx.fillStyle='#b4f24b';rr(ctx,70,H-150,W-140,90,45);ctx.fill();ctx.fillStyle='#111';ctx.font='700 34px system-ui,-apple-system,Roboto,Helvetica';const cta=kind==='historia'?'Pide en supgo.co · Envíos a toda Colombia':'supgo.co · Envíos a toda Colombia';ctx.fillText(cta,(W-ctx.measureText(cta).width)/2,H-128);
 }
 async function drawCover(c,items,title){const W=1080,H=1350;c.width=W;c.height=H;const ctx=c.getContext('2d');ctx.fillStyle='#101410';ctx.fillRect(0,0,W,H);
- ctx.fillStyle='#b4f24b';ctx.font='800 44px Poppins';ctx.textBaseline='top';ctx.fillText('SUPGO',70,70);
- ctx.fillStyle='#fff';ctx.font='800 92px Poppins';let y=wrapText(ctx,title,70,200,W-140,104,4);
+ ctx.fillStyle='#b4f24b';ctx.font='800 44px system-ui,-apple-system,Roboto,Helvetica';ctx.textBaseline='top';ctx.fillText('SUPGO',70,70);
+ ctx.fillStyle='#fff';ctx.font='800 92px system-ui,-apple-system,Roboto,Helvetica';let y=wrapText(ctx,title,70,200,W-140,104,4);
  const ims=await Promise.all(items.slice(0,4).map(x=>loadImg(x.img)));const cell=(W-140-30)/2;
  const rows=Math.ceil(ims.length/2),gridH=rows*(cell*0.8)+(rows-1)*30,top=y+Math.max(40,(H-190-y-gridH)/2);
  ims.forEach((im,i)=>{const cx=70+(i%2)*(cell+30),cy=top+Math.floor(i/2)*(cell*0.8+30);ctx.fillStyle='#fff';rr(ctx,cx,cy,cell,cell*0.8,30);ctx.fill();if(im){const s=Math.min((cell-40)/im.width,(cell*0.8-40)/im.height);ctx.drawImage(im,cx+(cell-im.width*s)/2,cy+(cell*0.8-im.height*s)/2,im.width*s,im.height*s)}});
- ctx.fillStyle='#b4f24b';rr(ctx,70,H-150,W-140,90,45);ctx.fill();ctx.fillStyle='#111';ctx.font='700 36px Poppins';const t='Desliza → precios y enlaces';ctx.fillText(t,(W-ctx.measureText(t).width)/2,H-127)}
+ ctx.fillStyle='#b4f24b';rr(ctx,70,H-150,W-140,90,45);ctx.fill();ctx.fillStyle='#111';ctx.font='700 36px system-ui,-apple-system,Roboto,Helvetica';const t='Desliza → precios y enlaces';ctx.fillText(t,(W-ctx.measureText(t).width)/2,H-127)}
 
 /* ---------- Resultado ---------- */
 let current=null;

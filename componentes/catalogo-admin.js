@@ -13,16 +13,16 @@
 if(window.__supgoCatalogoAdmin)return;window.__supgoCatalogoAdmin=true;
 
 var CSS=`
-#lafPanel .scaUp{display:inline-flex;align-items:center;margin-top:6px;height:30px;padding:0 12px;border-radius:0;border:1px solid #a9d12f;background:#c8f34b;color:#111;font:700 12px Poppins,Arial,sans-serif;cursor:pointer;white-space:nowrap}#lafPanel .scaUp:disabled{opacity:.7}
+#lafPanel .scaUp{display:inline-flex;align-items:center;margin-top:6px;height:30px;padding:0 12px;border-radius:0;border:1px solid #a9d12f;background:#c8f34b;color:#111;font:700 12px system-ui,-apple-system,Roboto,Helvetica,Arial,sans-serif;cursor:pointer;white-space:nowrap}#lafPanel .scaUp:disabled{opacity:.7}
 #lafPanel .scaUp.ok{background:#15803d;color:#fff;border-color:#15803d}
 #lafPanel .lafRow.scaNoImg > img{visibility:visible!important;background:#f4f6f4 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23a3a8a3' stroke-width='1.6'%3E%3Crect x='3' y='5' width='18' height='14' rx='2'/%3E%3Ccircle cx='9' cy='10' r='1.6'/%3E%3Cpath d='m21 16-5-5-8 8'/%3E%3C/svg%3E") center/55% no-repeat;border-radius:0}
 #lafPanel .lafRow.scaDrop{outline:2px dashed #15803d;outline-offset:-2px;background:#f0fbe6}
-#lafPanel{--c-ink:#111;--c-muted:#6b6f6b;--c-line:#e4e7e4;--c-soft:#f4f6f4;--c-green:#15803d;--c-lime:#c8f34b;font-family:Poppins,system-ui,-apple-system,"Segoe UI",Arial,sans-serif}
+#lafPanel{--c-ink:#111;--c-muted:#6b6f6b;--c-line:#e4e7e4;--c-soft:#f4f6f4;--c-green:#15803d;--c-lime:#c8f34b;font-family:system-ui,-apple-system,Roboto,Helvetica,system-ui,-apple-system,"Segoe UI",Arial,sans-serif}
 #lafPanel .lafBody{background:var(--c-soft)}
 /* Pestañas */
 #lafPanel .lafTabs{position:sticky;top:0;z-index:5;gap:6px;padding:10px 14px;background:#fff;scrollbar-width:none;scroll-behavior:smooth}
 #lafPanel .lafTabs::-webkit-scrollbar{display:none}
-#lafPanel .lafTab{display:inline-flex;align-items:center;gap:6px;height:38px;padding:0 14px;border:1px solid var(--c-line);border-radius:0;font:600 12.5px Poppins,Arial,sans-serif;color:var(--c-ink);background:#fff;transition:background .15s,border-color .15s}
+#lafPanel .lafTab{display:inline-flex;align-items:center;gap:6px;height:38px;padding:0 14px;border:1px solid var(--c-line);border-radius:0;font:600 12.5px system-ui,-apple-system,Roboto,Helvetica,Arial,sans-serif;color:var(--c-ink);background:#fff;transition:background .15s,border-color .15s}
 #lafPanel .lafTab:hover{border-color:#bfc4bf}
 #lafPanel .lafTab.on{background:var(--c-ink);border-color:var(--c-ink);color:#fff}
 #lafPanel .lafTab .ti{font-size:14px;line-height:1}
@@ -30,7 +30,7 @@ var CSS=`
 #lafPanel .lafBox{background:#fff;border:1px solid var(--c-line);border-radius:0;padding:16px}
 #lafPanel .lafBox h3{font-size:17px;letter-spacing:-.01em;margin:0 0 10px}
 #lafPanel .lafNote{font-size:12.5px;color:#4b4f4b;background:#fff;border:1px solid var(--c-line);border-radius:0}
-#lafPanel .lafBtn{min-height:42px;border-radius:0;font:600 12.5px Poppins,Arial,sans-serif;padding:0 14px}
+#lafPanel .lafBtn{min-height:42px;border-radius:0;font:600 12.5px system-ui,-apple-system,Roboto,Helvetica,Arial,sans-serif;padding:0 14px}
 #lafPanel .lafInput,#lafPanel .lafSelect{height:46px;border-radius:0;border-color:#d9ddd9;font-size:14px}
 #lafPanel .lafInput:focus,#lafPanel .lafSelect:focus{outline:none;border-color:var(--c-ink);box-shadow:0 0 0 3px rgba(17,17,17,.08)}
 /* Productos: barra de herramientas */
@@ -38,7 +38,7 @@ var CSS=`
 #laf-products #lafStatusFilter{display:none}
 .scaChips{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;width:100%}
 .scaChips::-webkit-scrollbar{display:none}
-.scaChips button{flex:none;height:34px;padding:0 12px;border:1px solid var(--c-line);border-radius:0;background:#fff;font:500 12.5px Poppins,Arial,sans-serif;cursor:pointer;color:var(--c-ink)}
+.scaChips button{flex:none;height:34px;padding:0 12px;border:1px solid var(--c-line);border-radius:0;background:#fff;font:500 12.5px system-ui,-apple-system,Roboto,Helvetica,Arial,sans-serif;cursor:pointer;color:var(--c-ink)}
 .scaChips button.on{background:var(--c-ink);color:#fff;border-color:var(--c-ink)}
 .scaChips .scaBulkToggle{margin-left:auto}
 .scaChips .scaBulkToggle.on{background:var(--c-lime);color:var(--c-ink);border-color:#a9d12f}
@@ -80,7 +80,7 @@ var CSS=`
 .scaLabLogo img{width:100%;height:100%;object-fit:contain}
 #lafPanel .liftCatPanelName,.scaLabName{font-size:13px;font-weight:600;line-height:1.3;margin-top:4px}
 #lafPanel .liftCatPanelMeta,.scaLabMeta{font-size:11.5px;color:var(--c-muted)}
-#lafPanel .liftCatPanelCreate,.scaLabCreate{width:100%;min-height:46px;border:1.5px dashed #b9beb9;border-radius:0;background:#fff;font:600 13px Poppins,Arial,sans-serif;cursor:pointer;margin:0 0 10px;display:block}
+#lafPanel .liftCatPanelCreate,.scaLabCreate{width:100%;min-height:46px;border:1.5px dashed #b9beb9;border-radius:0;background:#fff;font:600 13px system-ui,-apple-system,Roboto,Helvetica,Arial,sans-serif;cursor:pointer;margin:0 0 10px;display:block}
 .scaLabTools{display:flex;gap:8px;margin-bottom:10px}
 .scaLabTools input{flex:1}
 .scaHint{font-size:12px;color:var(--c-muted);margin:0 2px 10px}

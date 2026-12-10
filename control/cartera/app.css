@@ -14,7 +14,7 @@ main{padding-top:16px}
 .debt .dh b{font-size:14.5px}
 .debt .dh small{display:block;font-size:12px;color:var(--muted)}
 .debt .dh .r{text-align:right}
-.debt .dh .r strong{display:block;font-size:17px;letter-spacing:-.02em}
+.debt .dh .r strong{display:block;font-size:17px;letter-spacing:-.01em}
 .debt .bar{height:5px;border-radius:0;background:#eceff0;margin:10px 0 8px;overflow:hidden}
 .debt .bar i{display:block;height:100%;background:linear-gradient(90deg,#84cc16,#c6f432)}
 .debt .row2{display:flex;flex-wrap:wrap;gap:6px;align-items:center}

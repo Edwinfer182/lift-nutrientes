@@ -1,6 +1,6 @@
 
 /* Rediseño visual efectivo de la consulta de pedidos */
-#liftTrackResult{font-family:Poppins,Arial,sans-serif}
+#liftTrackResult{font-family:system-ui,-apple-system,Roboto,Helvetica,Arial,sans-serif}
 #liftTrackResult .liftNextCard:has(.liftPayMethods){background:#fff!important;border:1px solid #e6e6e6!important;border-radius:0!important;padding:13px!important;box-shadow:none!important}
 #liftTrackResult .liftNextCard:has(.liftPayMethods) .liftNextEyebrow{font-size:9px!important}
 #liftTrackResult .liftNextCard:has(.liftPayMethods) .liftNextTitle{font-size:15px!important;line-height:1.2!important;margin:4px 0!important}

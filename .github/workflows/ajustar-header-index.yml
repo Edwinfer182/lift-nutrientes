@@ -28,7 +28,7 @@ jobs:
           <!-- LIFT-HEADER-MOVIL-20261022 -->
           <style>
           @media(max-width:767px){
-            #lift-header-offers{display:inline-flex!important;align-items:center;gap:5px;background:#159b55;color:white;border:0;border-radius:0;padding:9px 10px;font:700 12px Poppins,Arial,sans-serif;text-decoration:none;white-space:nowrap;flex-shrink:0}
+            #lift-header-offers{display:inline-flex!important;align-items:center;gap:5px;background:#159b55;color:white;border:0;border-radius:0;padding:9px 10px;font:700 12px system-ui,-apple-system,Roboto,Helvetica,Arial,sans-serif;text-decoration:none;white-space:nowrap;flex-shrink:0}
             #lift-header-offers b{display:inline-flex;justify-content:center;align-items:center;background:white;color:#159b55;border-radius:50%;min-width:20px;height:20px;padding:0 4px;font-size:11px}
           }
           @media(min-width:768px){#lift-header-offers{display:none!important}}

@@ -24,7 +24,7 @@
 .grid .liftVitanessCard .liftCardPresentation{font-size:10px!important;color:#666!important}
 .grid .liftVitanessCard .liftCardFlavor,.flavorNote{font-size:9px!important;color:#777!important}
 .productBottom{width:100%!important;margin-top:auto!important;padding-top:7px!important;align-items:center!important;gap:8px!important}
-.price,.grid .liftVitanessCard .priceBox .price{margin:0!important;font-size:18px!important;line-height:1.1!important;font-weight:600!important;letter-spacing:-.025em!important;color:#111!important}
+.price,.grid .liftVitanessCard .priceBox .price{margin:0!important;font-size:18px!important;line-height:1.1!important;font-weight:600!important;letter-spacing:-.01em!important;color:#111!important}
 .actions{margin-left:auto!important;flex:0 0 auto!important}
 .add,.add.topCart,.grid .liftVitanessCard .cardQuickBuyBtn{
  width:38px!important;height:38px!important;min-width:38px!important;min-height:38px!important;

@@ -22,10 +22,10 @@
 .lcChargeCard{border:1px solid #f0d98c!important;background:#fff8d9!important}
 .lcChargeTop{display:flex;align-items:flex-end;justify-content:space-between;gap:10px}.lcChargeTop b{font-size:11px}.lcChargeTop strong{font-size:19px}.lcChargeCard>small{display:block;font-size:8px;margin-top:2px;color:#6f5b17}
 .lcPayDetails{margin-top:7px}.lcPayDetails summary{font-size:9px;font-weight:700;cursor:pointer}.lcAccount{font-size:9px;line-height:1.55;margin-top:6px;padding:7px 9px;background:#fff;border-radius:0}
-.lcProofBtn{width:100%;height:33px;margin-top:7px;border:1px solid #ddd;border-radius:0;background:#fff;font:700 8px Poppins,Arial}
+.lcProofBtn{width:100%;height:33px;margin-top:7px;border:1px solid #ddd;border-radius:0;background:#fff;font:700 8px system-ui,-apple-system,Roboto,Helvetica,Arial}
 .lcFlowCard{padding:13px 10px!important}
 .lcSequence{display:grid;grid-template-columns:1fr 34px 1fr 34px 1fr;align-items:start}
-.lcSeqStep{appearance:none;border:0;background:transparent;padding:0;color:#888;font:700 7px Poppins,Arial;display:flex;flex-direction:column;align-items:center;gap:5px;cursor:pointer}
+.lcSeqStep{appearance:none;border:0;background:transparent;padding:0;color:#888;font:700 7px system-ui,-apple-system,Roboto,Helvetica,Arial;display:flex;flex-direction:column;align-items:center;gap:5px;cursor:pointer}
 .lcSeqStep:disabled{cursor:default}
 .lcSeqDot{width:34px;height:34px;border-radius:50%;display:grid;place-items:center;background:#dedede;color:#777;font-size:11px;font-weight:800;box-shadow:0 0 0 4px #f4f4f4}
 .lcSeqStep.current .lcSeqDot{background:#16a34a;color:#fff;box-shadow:0 0 0 4px #dcfce7}

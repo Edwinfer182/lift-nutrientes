@@ -1,14 +1,14 @@
 /* Estilos compartidos SUPGO. Sin reglas heredadas de tarjetas. */
 *{box-sizing:border-box}
-body{margin:0;background:#fff;color:#191919;font:14px/1.5 Poppins,Arial,sans-serif}
+body{margin:0;background:#fff;color:#191919;font:14px/1.5 system-ui,-apple-system,Roboto,Helvetica,Arial,sans-serif}
 a{color:inherit;text-decoration:none}
 .site{max-width:1160px;margin:auto;padding:18px 18px 90px}
 .topbar{border-bottom:1px solid #e8e8e8;background:#fff;position:sticky;top:0;z-index:9}
 .topinner{max-width:1160px;margin:auto;display:flex;align-items:center;gap:18px;min-height:62px;padding:8px 18px}
-.logo{font-size:18px;font-weight:600;letter-spacing:-.04em}
+.logo{font-size:18px;font-weight:600;letter-spacing:-.01em}
 .nav{display:flex;flex-wrap:wrap;gap:14px;margin-left:auto;font-size:12px}
 .nav a:hover{text-decoration:underline}
-h1{font-size:clamp(21px,3vw,29px);font-weight:600;letter-spacing:-.035em;margin:12px 0 7px}
+h1{font-size:clamp(21px,3vw,29px);font-weight:600;letter-spacing:-.01em;margin:12px 0 7px}
 p.muted{color:#777;margin:0 0 22px}
 .toolbar{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin:20px 0}
 .toolbar input,.toolbar select{border:1px solid #ddd;border-radius:0;padding:12px;font:inherit;min-width:140px;flex:1}
@@ -38,7 +38,7 @@ body[data-page="laboratorios"] .labLogoCard small{margin-top:0}
 
 /* Interaccion de laboratorios: tarjeta elevada y boton que aparece al pasar el cursor */
 body[data-page="laboratorios"] .labLogoCard{position:relative;overflow:hidden;transition:transform .25s ease,box-shadow .25s ease,border-color .25s ease}
-body[data-page="laboratorios"] .labLogoCard::after{content:"";display:none;position:absolute;left:50%;bottom:11px;transform:translate(-50%,8px);opacity:0;pointer-events:none;background:#181818;color:#fff;border-radius:0;padding:7px 12px;font:500 11px/1.3 Poppins,Arial,sans-serif;white-space:nowrap;transition:opacity .22s ease,transform .22s ease}
+body[data-page="laboratorios"] .labLogoCard::after{content:"";display:none;position:absolute;left:50%;bottom:11px;transform:translate(-50%,8px);opacity:0;pointer-events:none;background:#181818;color:#fff;border-radius:0;padding:7px 12px;font:500 11px/1.3 system-ui,-apple-system,Roboto,Helvetica,Arial,sans-serif;white-space:nowrap;transition:opacity .22s ease,transform .22s ease}
 @media(hover:hover){body[data-page="laboratorios"] .labLogoCard:hover{transform:translateY(-4px);box-shadow:0 9px 24px rgba(0,0,0,.1);border-color:#d4d4d4}body[data-page="laboratorios"] .labLogoCard:hover::after{opacity:1;transform:translate(-50%,0)}body[data-page="laboratorios"] .labLogoCard:hover .labLogo{transform:scale(1.055)}}
 body[data-page="laboratorios"] .labLogoCard:focus-visible{outline:2px solid #222;outline-offset:3px}
 body[data-page="laboratorios"] .labLogoCard:focus-visible::after{opacity:1;transform:translate(-50%,0)}
@@ -65,13 +65,13 @@ body[data-page="laboratorios"] .labLogo{height:58px}
 /* Tarjeta de producto v2 — cuadrículas de categorías, laboratorios, ofertas, buscar y favoritos */
 .grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
 @media(max-width:1000px){.grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
-.grid .product{--accent:#0f8a47;position:relative;box-sizing:border-box;display:flex;flex-direction:column;min-width:0;overflow:hidden;border:1px solid #ebebeb;border-radius:0;background:#fff;font-family:Poppins,Arial,sans-serif;transition:box-shadow .22s ease,border-color .22s ease,transform .22s ease}
+.grid .product{--accent:#0f8a47;position:relative;box-sizing:border-box;display:flex;flex-direction:column;min-width:0;overflow:hidden;border:1px solid #ebebeb;border-radius:0;background:#fff;font-family:system-ui,-apple-system,Roboto,Helvetica,Arial,sans-serif;transition:box-shadow .22s ease,border-color .22s ease,transform .22s ease}
 .grid .product .product-media{position:relative;background:#f7f7f7}
 .grid .product .product-photo{display:block;position:relative;width:100%;aspect-ratio:1/1;overflow:hidden}
 .grid .product .product-photo>img{position:absolute;inset:8%;width:84%;height:84%;object-fit:contain;mix-blend-mode:multiply;transition:transform .32s ease,opacity .25s ease}
 .grid .product .product-photo .secondary-photo{opacity:0;pointer-events:none}
-.grid .product .product-photo.no-photo::after{content:"SUPGO";position:absolute;inset:0;display:grid;place-items:center;color:#c9c9c9;font:700 15px/1 Poppins,Arial,sans-serif;letter-spacing:.2em}
-.grid .product .badge-off{position:absolute;top:9px;left:9px;z-index:2;padding:4px 8px;border-radius:0;background:#e11d48;color:#fff;font:700 11px/1 Poppins,Arial,sans-serif;letter-spacing:.01em;box-shadow:0 2px 6px rgba(225,29,72,.3)}
+.grid .product .product-photo.no-photo::after{content:"SUPGO";position:absolute;inset:0;display:grid;place-items:center;color:#c9c9c9;font:700 15px/1 system-ui,-apple-system,Roboto,Helvetica,Arial,sans-serif;letter-spacing:.2em}
+.grid .product .badge-off{position:absolute;top:9px;left:9px;z-index:2;padding:4px 8px;border-radius:0;background:#e11d48;color:#fff;font:700 11px/1 system-ui,-apple-system,Roboto,Helvetica,Arial,sans-serif;letter-spacing:.01em;box-shadow:0 2px 6px rgba(225,29,72,.3)}
 .grid .product .badge-ship{background:var(--accent);box-shadow:none}
 .grid .product .fav{position:absolute;top:7px;right:7px;z-index:2;display:grid;place-items:center;width:36px;height:36px;padding:0;border:0;border-radius:50%;background:rgba(255,255,255,.92);color:#333;cursor:pointer;box-shadow:0 1px 4px rgba(0,0,0,.12);transition:transform .15s ease,color .15s ease}
 .grid .product .fav svg{width:18px;height:18px;fill:none}
@@ -92,12 +92,12 @@ body[data-page="laboratorios"] .labLogo{height:58px}
 .grid .product .saving{color:var(--accent);font-weight:600}
 .grid .product .flavors{color:#666}
 .grid .product .actions{display:flex;margin-top:auto;padding-top:8px}
-.grid .product .buy{position:relative;display:flex;align-items:center;justify-content:center;gap:7px;width:100%;min-height:40px;padding:0 10px;border:0;border-radius:0;background:#151515;color:#fff;font:600 13px/1 Poppins,Arial,sans-serif;cursor:pointer;text-decoration:none;transition:background .18s ease,transform .1s ease}
+.grid .product .buy{position:relative;display:flex;align-items:center;justify-content:center;gap:7px;width:100%;min-height:40px;padding:0 10px;border:0;border-radius:0;background:#151515;color:#fff;font:600 13px/1 system-ui,-apple-system,Roboto,Helvetica,Arial,sans-serif;cursor:pointer;text-decoration:none;transition:background .18s ease,transform .1s ease}
 .grid .product .buy svg{width:16px;height:16px;flex:none}
 .grid .product .buy:hover{background:#000}
 .grid .product .buy:active{transform:scale(.97)}
 .grid .product .buy.added{background:var(--accent)}
-.grid .product .buy .in-cart{display:inline-grid;place-items:center;min-width:19px;height:19px;padding:0 5px;margin-left:2px;border-radius:0;background:#fff;color:#151515;font:700 11px/1 Poppins,Arial,sans-serif;font-style:normal;box-sizing:border-box}
+.grid .product .buy .in-cart{display:inline-grid;place-items:center;min-width:19px;height:19px;padding:0 5px;margin-left:2px;border-radius:0;background:#fff;color:#151515;font:700 11px/1 system-ui,-apple-system,Roboto,Helvetica,Arial,sans-serif;font-style:normal;box-sizing:border-box}
 .grid .product .ask-btn{background:#fff;color:#151515;box-shadow:inset 0 0 0 1.5px #151515}
 .grid .product .ask-btn:hover{background:#f3f3f3}
 @media(hover:hover){.grid .product:hover{border-color:#dcdcdc;box-shadow:0 10px 26px rgba(0,0,0,.08);transform:translateY(-2px)}.grid .product .product-photo:hover .primary-photo{transform:scale(1.05)}.grid .product .product-photo:has(.secondary-photo):hover .primary-photo{opacity:0;transform:scale(1)}.grid .product .product-photo:hover .secondary-photo{opacity:1;transform:scale(1.05)}.grid .product .fav:hover{transform:scale(1.08)}}
@@ -108,7 +108,7 @@ body[data-page="laboratorios"] .labLogo{height:58px}
 @media(prefers-reduced-motion:reduce){.grid .product,.grid .product *{transition:none!important;animation:none!important}}
 
 /* Boton visible en tactil y animado en escritorio */
-body[data-page="laboratorios"] .labLogoCard .labViewButton{display:inline-flex;align-items:center;justify-content:center;background:#181818;color:#fff;border-radius:0;padding:7px 12px;font:500 11px/1.3 Poppins,Arial,sans-serif;white-space:nowrap;transition:transform .25s ease,opacity .25s ease;order:3}
+body[data-page="laboratorios"] .labLogoCard .labViewButton{display:inline-flex;align-items:center;justify-content:center;background:#181818;color:#fff;border-radius:0;padding:7px 12px;font:500 11px/1.3 system-ui,-apple-system,Roboto,Helvetica,Arial,sans-serif;white-space:nowrap;transition:transform .25s ease,opacity .25s ease;order:3}
 body[data-page="laboratorios"] .labLogoCard small{order:2}
 @media(hover:hover){body[data-page="laboratorios"] .labLogoCard .labViewButton{opacity:0;transform:translateY(8px)}body[data-page="laboratorios"] .labLogoCard:hover .labViewButton,body[data-page="laboratorios"] .labLogoCard:focus-visible .labViewButton{opacity:1;transform:translateY(0)}}
 @media(hover:none){body[data-page="laboratorios"] .labLogoCard .labViewButton{opacity:1;transform:none}}

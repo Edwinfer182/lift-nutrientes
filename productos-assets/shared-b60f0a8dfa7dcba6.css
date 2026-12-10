@@ -8,9 +8,9 @@
 #checkoutModal .checkoutProductPrice{font-size:11px!important;align-self:start;padding-top:2px}
 .liftCheckoutItemTools{display:flex;align-items:center;gap:5px;flex-wrap:wrap;margin-top:5px}
 .liftCheckoutQtyCtl{display:inline-flex;align-items:center;border:1px solid #ddd;border-radius:0;overflow:hidden;height:27px;background:#fff}
-.liftCheckoutQtyCtl button{width:27px;height:27px;border:0;background:#fff;cursor:pointer;font:500 14px Poppins,Arial}
+.liftCheckoutQtyCtl button{width:27px;height:27px;border:0;background:#fff;cursor:pointer;font:500 14px system-ui,-apple-system,Roboto,Helvetica,Arial}
 .liftCheckoutQtyCtl span{min-width:25px;text-align:center;font-size:9px;font-weight:500}
-.liftCheckoutItemBtn{height:27px;border:1px solid #ddd;border-radius:0;background:#fff;padding:0 8px;font:500 9px Poppins,Arial;cursor:pointer;color:#111}
+.liftCheckoutItemBtn{height:27px;border:1px solid #ddd;border-radius:0;background:#fff;padding:0 8px;font:500 9px system-ui,-apple-system,Roboto,Helvetica,Arial;cursor:pointer;color:#111}
 .liftCheckoutItemBtn:hover,.liftCheckoutQtyCtl button:hover{background:#f3f3f3}
 .liftCheckoutItemBtn.remove{border-color:#e2caca;color:#8d2222}
 

@@ -6,7 +6,7 @@
 }
 html{background:#fff!important}
 body{background:#fff!important;color:var(--lift-ink)!important;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
-button,input,textarea,select{font-family:"Poppins",sans-serif}
+button,input,textarea,select{font-family:system-ui,-apple-system,Roboto,Helvetica,sans-serif}
 button{transition:transform .16s ease,box-shadow .16s ease,background .16s ease,border-color .16s ease,opacity .16s ease}
 button:active{transform:scale(.98)}
 
@@ -46,7 +46,7 @@ button:active{transform:scale(.98)}
 .body{padding:13px 14px 14px!important;gap:8px!important;min-height:128px!important}
 .name{font-size:13px!important;line-height:1.42!important;font-weight:400!important;color:#202124!important;min-height:38px!important}
 .meta{gap:5px!important}.tag{font-size:9px!important;background:#f2f2f3!important;color:#707278!important;border:1px solid #e9e9eb!important;padding:4px 7px!important}
-.price{font-size:18px!important;font-weight:650!important;letter-spacing:-.025em!important;color:#101114!important}
+.price{font-size:18px!important;font-weight:650!important;letter-spacing:-.01em!important;color:#101114!important}
 .oldPrice{color:#96989d!important}.saving{color:#168451!important}
 .saleBadge{left:10px!important;top:10px!important;background:#111214!important;border-radius:0!important;padding:5px 8px!important;font-size:9px!important;box-shadow:0 4px 10px rgba(0,0,0,.12)!important}
 .giftBadge{border-radius:0!important;background:#fff8e6!important;border-color:#f2dfaa!important}
@@ -59,7 +59,7 @@ button:active{transform:scale(.98)}
 .offhead,.checkoutHead{background:rgba(255,255,255,.96)!important;backdrop-filter:blur(14px)!important}
 .close,.modalClose{background:#f1f1f2!important;color:#222!important}.close:hover,.modalClose:hover{background:#e5e5e7!important}
 .liftMonoImg{border-radius:0!important;border-color:#ededee!important;background:#fcfcfd!important}
-.liftMonoTitle{letter-spacing:-.025em!important}.liftMonoBtns button{border-radius:0!important}
+.liftMonoTitle{letter-spacing:-.01em!important}.liftMonoBtns button{border-radius:0!important}
 .checkoutCard{border-radius:0!important}.checkoutHead{padding:18px 20px!important}.checkoutBody{padding:20px!important}
 .field input,.field textarea{border-radius:0!important;border-color:#dedee1!important;background:#fcfcfd!important;transition:.16s ease!important}
 .field input:focus,.field textarea:focus{background:#fff!important;border-color:#777!important;box-shadow:0 0 0 3px rgba(0,0,0,.05)!important}

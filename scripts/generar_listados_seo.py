@@ -364,7 +364,7 @@ def write_home_block(categories, labs):
         return "".join(f'<a href="{escape(url, quote=True)}">{escape(text)}</a>' for text, url in pairs)
     block = (HOME_START
         + '<section class="seo-explora" aria-labelledby="seo-explora-titulo"><style>'
-        + ".seo-explora{margin:46px 0 10px}.seo-explora h2{font-size:clamp(21px,3vw,28px);letter-spacing:-.04em;margin:0 0 6px}"
+        + ".seo-explora{margin:46px 0 10px}.seo-explora h2{font-size:clamp(21px,3vw,28px);letter-spacing:-.01em;margin:0 0 6px}"
         + ".seo-explora h3{font-size:15px;margin:22px 0 10px}.seo-explora nav{display:flex;flex-wrap:wrap;gap:8px}"
         + ".seo-explora nav a{border:1px solid #e5e5e5;border-radius:0;padding:7px 13px;font-size:12.5px}.seo-explora nav a:hover{border-color:#16a34a;color:#16a34a}"
         + ".seo-explora details{margin-top:22px}.seo-explora summary{cursor:pointer;font-weight:600;font-size:15px;list-style:none;display:flex;align-items:center;gap:8px}.seo-explora summary::-webkit-details-marker{display:none}.seo-explora summary::after{content:'⌄';color:#16a34a}.seo-explora details[open] summary::after{content:'⌃'}.seo-explora details nav{margin-top:10px}"

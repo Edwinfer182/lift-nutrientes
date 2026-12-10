@@ -1,7 +1,7 @@
 
 #liftCourierApp .lcAvailabilityHead{grid-template-columns:minmax(0,1fr) 62px 62px 118px;gap:7px}
 #liftCourierApp .lcAvailabilityIntegrated{grid-template-columns:52px minmax(0,1fr) 62px 62px 118px;gap:7px}
-#liftCourierApp .lcCostInput{width:100%;min-width:0;height:38px;border:1px solid #ccc;border-radius:0;padding:5px 8px;font:500 12px Poppins,Arial;background:#fff}
+#liftCourierApp .lcCostInput{width:100%;min-width:0;height:38px;border:1px solid #ccc;border-radius:0;padding:5px 8px;font:500 12px system-ui,-apple-system,Roboto,Helvetica,Arial;background:#fff}
 #liftCourierApp .lcCostExtras{display:grid;gap:10px;margin-top:14px;border-top:1px solid #e7e7e7;padding-top:12px}
 #liftCourierApp .lcCostLine{display:grid;grid-template-columns:minmax(0,1fr) minmax(120px,55%);gap:10px;align-items:center;font-size:11px}
 #liftCourierApp .lcCostLine input,#liftCourierApp .lcCostLine textarea{width:100%;min-width:0;padding:10px;border:1px solid #ccc;border-radius:0;background:white;font:inherit}

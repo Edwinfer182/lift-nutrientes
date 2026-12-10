@@ -12,7 +12,7 @@
     const css = document.createElement('style');
     css.id = 'supgo-wa-general-style';
     css.textContent = `
-#supgo-wa-general{position:fixed;right:18px;bottom:calc(22px + env(safe-area-inset-bottom,0px));z-index:9000;font-family:Poppins,Arial,sans-serif}
+#supgo-wa-general{position:fixed;right:18px;bottom:calc(22px + env(safe-area-inset-bottom,0px));z-index:9000;font-family:system-ui,-apple-system,Roboto,Helvetica,Arial,sans-serif}
 #supgo-wa-general *{box-sizing:border-box}
 #supgo-wa-general .wa-toggle{display:grid;place-items:center;width:56px;height:56px;border:0;border-radius:50%;color:white;background:#20c767;box-shadow:0 5px 18px #0003;cursor:pointer;margin-left:auto;padding:0}
 #supgo-wa-general .wa-toggle svg{display:block;width:29px;height:29px}
@@ -22,8 +22,8 @@
 #supgo-wa-general .wa-heading strong{font-size:15px;font-weight:650}
 #supgo-wa-general .wa-close{width:28px;height:28px;border:0;background:transparent;color:#555;font-size:21px;cursor:pointer}
 #supgo-wa-general .wa-sub{font-size:12px;line-height:1.4;color:#666;margin:0 0 12px}
-#supgo-wa-general textarea{width:100%;min-height:85px;padding:11px;border:1px solid #dedede;border-radius:0;font:13px/1.45 Poppins,Arial,sans-serif;color:#161616;resize:vertical;background:#fff}
-#supgo-wa-general .wa-send{display:block;width:100%;margin-top:10px;border:0;border-radius:0;padding:11px 12px;background:#1eae5b;color:#fff;font:600 13px Poppins,Arial,sans-serif;cursor:pointer}
+#supgo-wa-general textarea{width:100%;min-height:85px;padding:11px;border:1px solid #dedede;border-radius:0;font:13px/1.45 system-ui,-apple-system,Roboto,Helvetica,Arial,sans-serif;color:#161616;resize:vertical;background:#fff}
+#supgo-wa-general .wa-send{display:block;width:100%;margin-top:10px;border:0;border-radius:0;padding:11px 12px;background:#1eae5b;color:#fff;font:600 13px system-ui,-apple-system,Roboto,Helvetica,Arial,sans-serif;cursor:pointer}
 @media(max-width:600px){#supgo-wa-general{right:15px;bottom:calc(90px + env(safe-area-inset-bottom,0px))}#supgo-wa-general .wa-toggle{width:52px;height:52px}}
 `;
     document.head.appendChild(css);

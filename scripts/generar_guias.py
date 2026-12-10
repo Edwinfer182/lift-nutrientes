@@ -273,8 +273,8 @@ def brand_link(brand_slug):
 
 
 CSS = """
-.g-wrap{max-width:900px;margin:auto}.g-wrap h1{font-size:clamp(27px,5vw,40px);line-height:1.15;letter-spacing:-.03em;margin:8px 0 10px}
-.g-wrap h2{font-size:clamp(20px,3.4vw,25px);letter-spacing:-.02em;margin:34px 0 10px}.g-wrap h3{font-size:16px;margin:20px 0 6px}
+.g-wrap{max-width:900px;margin:auto}.g-wrap h1{font-size:clamp(27px,5vw,40px);line-height:1.15;letter-spacing:-.01em;margin:8px 0 10px}
+.g-wrap h2{font-size:clamp(20px,3.4vw,25px);letter-spacing:-.01em;margin:34px 0 10px}.g-wrap h3{font-size:16px;margin:20px 0 6px}
 .g-wrap p,.g-wrap li{font-size:15px;line-height:1.75;color:#2b2b2b}.g-lead{font-size:16.5px!important;color:#333}
 .g-meta{color:#6b6b6b;font-size:12.5px;margin:0 0 12px}.g-crumb{font-size:12.5px;color:#6b6b6b}.g-crumb a{text-decoration:underline}
 .g-box{background:#f6f7f6;border-radius:0;padding:14px 16px;margin:16px 0}.g-box p{margin:6px 0}

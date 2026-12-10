@@ -22,7 +22,7 @@ async function load(){
 const css=`
 #supgoOffersOverlay .co-add-row{margin:12px 0 20px;background:#f7f7f7;border:1px dashed #c9c9c9;width:100%;padding:13px}
 #supgoOffersOverlay .co-price-source{display:block;color:#555;font-size:11px;margin-top:5px}
-#supgoOffersOverlay{position:fixed;inset:0;z-index:2147483000;background:#fff;display:none;flex-direction:column;font:400 13px Poppins,Arial,sans-serif;color:#151515}
+#supgoOffersOverlay{position:fixed;inset:0;z-index:2147483000;background:#fff;display:none;flex-direction:column;font:400 13px system-ui,-apple-system,Roboto,Helvetica,Arial,sans-serif;color:#151515}
 #supgoOffersOverlay.is-open{display:flex}
 #supgoOffersOverlay *{box-sizing:border-box}
 #supgoOffersOverlay header{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:15px clamp(14px,3vw,36px);border-bottom:1px solid #e6e6e6;flex-wrap:wrap}
@@ -31,7 +31,7 @@ const css=`
 #supgoOffersOverlay input,#supgoOffersOverlay textarea,#supgoOffersOverlay select{font:inherit;background:#fff;border:1px solid #dedede;border-radius:0;padding:9px;min-width:0}
 #supgoOffersOverlay input[type=number]{width:118px}
 #supgoOffersOverlay input[type=date]{width:162px}
-#supgoOffersOverlay button{cursor:pointer;border:1px solid #dcdcdc;background:#fff;border-radius:0;padding:10px 13px;font:500 12px Poppins,Arial,sans-serif}
+#supgoOffersOverlay button{cursor:pointer;border:1px solid #dcdcdc;background:#fff;border-radius:0;padding:10px 13px;font:500 12px system-ui,-apple-system,Roboto,Helvetica,Arial,sans-serif}
 #supgoOffersOverlay .co-primary{background:#111;color:#fff;border-color:#111}
 #supgoOffersOverlay .co-scroll{overflow:auto;flex:1;padding:18px clamp(12px,3vw,36px)}
 #supgoOffersOverlay table{border-collapse:separate;border-spacing:0;width:100%;min-width:1120px}

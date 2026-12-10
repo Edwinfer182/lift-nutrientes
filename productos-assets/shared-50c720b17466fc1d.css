@@ -17,7 +17,7 @@ body.liftAdminUnlocked .liftLabAdminMenuWrap{display:flex}
 .liftAdminDropdown.open{display:grid}
 .liftAdminDropdown button{
   width:100%;min-height:36px;border:0;background:#fff;color:#171717;border-radius:0;padding:7px 10px;
-  text-align:left;white-space:nowrap;font:500 11px Poppins,Arial;cursor:pointer
+  text-align:left;white-space:nowrap;font:500 11px system-ui,-apple-system,Roboto,Helvetica,Arial;cursor:pointer
 }
 .liftAdminDropdown button:hover{background:#f3f3f3}
 .liftAdminDropdown button.danger{color:#b42318}

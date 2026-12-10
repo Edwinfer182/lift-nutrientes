@@ -38,7 +38,7 @@
   padding:0!important;
   font-size:27px!important;
   line-height:1.12!important;
-  letter-spacing:-.025em!important;
+  letter-spacing:-.01em!important;
   font-weight:500!important;
   color:#111!important;
 }
@@ -75,7 +75,7 @@
   font-size:29px!important;
   line-height:1!important;
   font-weight:600!important;
-  letter-spacing:-.03em!important;
+  letter-spacing:-.01em!important;
 }
 .liftMonoDescription{
   margin:12px 0 6px;

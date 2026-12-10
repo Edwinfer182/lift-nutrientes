@@ -4,7 +4,7 @@
 #checkoutModal.liftEditingOrder #liftOrderEditPanel{display:block}
 #checkoutModal.liftEditingOrder .checkoutSummary,#checkoutModal.liftEditingOrder .couponBox,#checkoutModal.liftEditingOrder #liftManualProductBox,#checkoutModal.liftEditingOrder #liftSaveOrderBtnV2,#checkoutModal.liftEditingOrder #liftDirectCreditBtn,#checkoutModal.liftEditingOrder #liftProviderBox{display:none!important}
 .liftEditLine{display:grid;grid-template-columns:minmax(0,1fr) 70px 110px 30px;gap:6px;align-items:center;margin:8px 0}
-.liftEditLine input,.liftEditControls input{width:100%;min-width:0;border:1px solid #ccc;border-radius:0;padding:8px;font:12px Poppins}
+.liftEditLine input,.liftEditControls input{width:100%;min-width:0;border:1px solid #ccc;border-radius:0;padding:8px;font:12px system-ui,-apple-system,Roboto,Helvetica}
 .liftEditLine button{border:0;background:#eee;border-radius:0;height:34px;cursor:pointer}
 .liftEditControls{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin-top:12px}
 .liftEditControls label{font-size:11px;font-weight:500}

@@ -18,12 +18,12 @@ jobs:
           from pathlib import Path
           import re
           css = """<style>
-          #seo-wa-float{position:fixed;right:14px;bottom:calc(110px + env(safe-area-inset-bottom, 0px));z-index:2147482000;font-family:Poppins,Arial,sans-serif}
+          #seo-wa-float{position:fixed;right:14px;bottom:calc(110px + env(safe-area-inset-bottom, 0px));z-index:2147482000;font-family:system-ui,-apple-system,Roboto,Helvetica,Arial,sans-serif}
           #seo-wa-toggle{height:54px;width:54px;padding:0;border:0;border-radius:50%;display:grid;place-items:center;background:#25d366;color:#fff;box-shadow:0 4px 14px #0003;cursor:pointer}
           #seo-wa-panel{position:absolute;right:0;bottom:65px;box-sizing:border-box;width:min(310px,calc(100vw - 28px));background:#fff;border:1px solid #e3e3e3;border-radius:0;padding:12px;box-shadow:0 8px 22px #0003}
           #seo-wa-panel[hidden]{display:none!important}
-          #seo-wa-message{display:block;box-sizing:border-box;width:100%;min-height:78px;border:1px solid #ddd;border-radius:0;padding:10px;font:14px/1.4 Poppins,Arial,sans-serif;background:white;color:#222}
-          #seo-wa-send{width:100%;margin-top:8px;padding:11px;border:0;border-radius:0;background:#25d366;color:white;font:600 14px Poppins,Arial,sans-serif;cursor:pointer}
+          #seo-wa-message{display:block;box-sizing:border-box;width:100%;min-height:78px;border:1px solid #ddd;border-radius:0;padding:10px;font:14px/1.4 system-ui,-apple-system,Roboto,Helvetica,Arial,sans-serif;background:white;color:#222}
+          #seo-wa-send{width:100%;margin-top:8px;padding:11px;border:0;border-radius:0;background:#25d366;color:white;font:600 14px system-ui,-apple-system,Roboto,Helvetica,Arial,sans-serif;cursor:pointer}
           @media(min-width:768px){#seo-wa-float{bottom:24px;right:24px}}
           </style>"""
           widget = """<div id="seo-wa-float">

@@ -4,7 +4,7 @@
 body.liftAdminUnlocked .labAdminActions{display:flex}
 .labAdminBtn{width:25px;height:25px;border:1px solid #ddd;border-radius:0;background:#fff;color:#111;display:grid;place-items:center;cursor:pointer;font:600 11px Arial;box-shadow:0 2px 7px rgba(0,0,0,.08)}
 .labAdminBtn:hover{background:#111;color:#fff;border-color:#111}
-.labAdminNew{display:none;width:100%;min-height:38px;border:1px dashed #aaa;border-radius:0;background:#fff;color:#111;font:600 11px Poppins,Arial;cursor:pointer;margin:0 0 9px}
+.labAdminNew{display:none;width:100%;min-height:38px;border:1px dashed #aaa;border-radius:0;background:#fff;color:#111;font:600 11px system-ui,-apple-system,Roboto,Helvetica,Arial;cursor:pointer;margin:0 0 9px}
 body.liftAdminUnlocked .labAdminNew{display:block}
 .labAdminModal{position:fixed;inset:0;z-index:10050;background:rgba(0,0,0,.52);display:none;place-items:center;padding:18px}
 .labAdminModal.open{display:grid}

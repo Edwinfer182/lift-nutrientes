@@ -27,10 +27,10 @@ jobs:
           snippet=r"""
           <!-- LIFT-TRAINERS-ADMIN-V1 -->
           <style>
-          #lift-trainer-admin-open{margin:8px;padding:10px 16px;background:#111;color:#fff;border:0;border-radius:0;font:600 13px Poppins,Arial,sans-serif;cursor:pointer}
+          #lift-trainer-admin-open{margin:8px;padding:10px 16px;background:#111;color:#fff;border:0;border-radius:0;font:600 13px system-ui,-apple-system,Roboto,Helvetica,Arial,sans-serif;cursor:pointer}
           #lift-trainer-admin-modal{position:fixed;inset:0;background:#0009;z-index:2147483600;display:none;align-items:center;justify-content:center;padding:16px}
           #lift-trainer-admin-modal.lift-open{display:flex}
-          #lift-trainer-admin-box{background:#fff;color:#111;border-radius:0;padding:22px;width:min(650px,100%);max-height:90vh;overflow:auto;font:14px Poppins,Arial,sans-serif}
+          #lift-trainer-admin-box{background:#fff;color:#111;border-radius:0;padding:22px;width:min(650px,100%);max-height:90vh;overflow:auto;font:14px system-ui,-apple-system,Roboto,Helvetica,Arial,sans-serif}
           #lift-trainer-admin-box input{display:block;width:100%;padding:11px;border:1px solid #ccc;border-radius:0;margin:6px 0 12px;box-sizing:border-box}
           #lift-trainer-admin-box button{padding:9px 13px;border-radius:0;border:1px solid #ddd;cursor:pointer;margin:4px}
           #lift-trainer-admin-box .lift-primary{background:#111;color:white}

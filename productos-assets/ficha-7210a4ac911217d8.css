@@ -1,5 +1,5 @@
 
-.product-page .seo-breadcrumb{display:flex;align-items:center;gap:6px;max-width:100%;overflow:hidden;white-space:nowrap;padding:2px 0 11px;margin:0;font:400 11px/1.35 Poppins,Arial,sans-serif;color:#848991}
+.product-page .seo-breadcrumb{display:flex;align-items:center;gap:6px;max-width:100%;overflow:hidden;white-space:nowrap;padding:2px 0 11px;margin:0;font:400 11px/1.35 system-ui,-apple-system,Roboto,Helvetica,Arial,sans-serif;color:#848991}
 .product-page .seo-breadcrumb a{color:#666e79;text-decoration:none;flex-shrink:0}
 .product-page .seo-breadcrumb a:hover{color:#111;text-decoration:underline}
 .product-page .seo-breadcrumb-brand{flex-shrink:0;color:#6c7480}
