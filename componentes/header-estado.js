@@ -18,7 +18,7 @@ function css(){
   '#supgo-global-header .supgo-on svg{stroke:#111!important;color:#111!important}',
   '#supgo-global-header .supgo-on .txt,#supgo-global-header .supgo-on span{color:#111!important}',
   '#supgo-global-header .offersBtn.supgo-on{background:'+LIME+'!important}',
-  '#supgo-global-header .brand.supgo-on a{border-radius:12px;box-shadow:0 0 0 2px '+LIME+',0 0 14px rgba(200,243,75,.45)}',
+  '#supgo-global-header .brand.supgo-on a{border-radius:0;box-shadow:0 0 0 2px '+LIME+',0 0 14px rgba(200,243,75,.45)}',
   '#supgo-global-header .search.supgo-on input{border-color:'+LIME+'!important;box-shadow:0 0 0 3px rgba(200,243,75,.22)!important}',
   '#supgo-global-header .supgo-on::after{content:"";position:absolute;left:50%;bottom:-7px;width:6px;height:6px;margin-left:-3px;border-radius:50%;background:'+LIME+';animation:supgoHeDot .45s ease-out both}',
   '#supgo-global-header .brand.supgo-on::after,#supgo-global-header .search.supgo-on::after{display:none}',
@@ -28,7 +28,7 @@ function css(){
   /* Toque */
   '#supgo-global-header .bar a,#supgo-global-header .bar button{transition:transform .12s ease,background-color .2s,box-shadow .2s;-webkit-tap-highlight-color:transparent}',
   '#supgo-global-header .bar .supgo-press{transform:scale(.92)!important}',
-  '.supgo-ripple-wrap{position:absolute;inset:0;overflow:hidden;border-radius:inherit;pointer-events:none;z-index:0}.supgo-ripple{position:absolute;border-radius:50%;pointer-events:none;background:rgba(200,243,75,.55);transform:scale(0);animation:supgoRipple .55s ease-out forwards;z-index:0}',
+  '.supgo-ripple-wrap{position:absolute;inset:0;overflow:hidden;border-radius:0;pointer-events:none;z-index:0}.supgo-ripple{position:absolute;border-radius:50%;pointer-events:none;background:rgba(200,243,75,.55);transform:scale(0);animation:supgoRipple .55s ease-out forwards;z-index:0}',
   '@keyframes supgoRipple{to{transform:scale(2.6);opacity:0}}',
   /* Favoritos */
   '.supgo-heart-pop{animation:supgoHeart .6s cubic-bezier(.2,.9,.3,1.4)}',

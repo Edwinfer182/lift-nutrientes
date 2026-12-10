@@ -8,7 +8,7 @@
 }
 #liftMonoZoomArea .liftSecondaryThumb{
   flex:0 0 65px!important;width:62px!important;height:65px!important;min-height:65px!important;
-  border:0!important;outline:0!important;border-radius:8px!important;
+  border:0!important;outline:0!important;border-radius:0!important;
   padding:2px!important;background:transparent!important;box-shadow:none!important;
   overflow:visible!important;opacity:.72;transition:opacity .16s ease,transform .16s ease!important;
 }
@@ -20,7 +20,7 @@
 #liftMonoZoomArea .liftSecondaryThumb:hover,
 #liftMonoZoomArea .liftSecondaryThumb.active{opacity:1!important;transform:scale(1.06)!important;border:0!important;box-shadow:none!important}
 #liftMonoZoomArea .liftSecondaryThumb.active:after{
-  content:"";display:block;width:20px;height:2px;background:#111;border-radius:3px;
+  content:"";display:block;width:20px;height:2px;background:#111;border-radius:0;
   margin:2px auto 0;
 }
 #liftMonoZoomArea .liftSecondaryThumb:focus-visible{outline:2px solid #111!important;outline-offset:3px!important}

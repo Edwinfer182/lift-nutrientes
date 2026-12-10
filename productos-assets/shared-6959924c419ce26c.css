@@ -1,6 +1,6 @@
 
 .liftBanners{padding:14px 18px 4px;max-width:1240px;margin:0 auto;width:100%}
-.liftBannerViewport{position:relative;overflow:hidden;border-radius:18px;background:#0b0b0b;box-shadow:0 10px 32px rgba(0,0,0,.12);aspect-ratio:1920/700;touch-action:pan-y;isolation:isolate}
+.liftBannerViewport{position:relative;overflow:hidden;border-radius:0;background:#0b0b0b;box-shadow:0 10px 32px rgba(0,0,0,.12);aspect-ratio:1920/700;touch-action:pan-y;isolation:isolate}
 .liftBannerTrack{height:100%;position:relative}
 .liftBannerSlide{position:absolute;inset:0;opacity:0;transform:translateX(3.5%);transition:opacity .72s ease,transform .72s cubic-bezier(.2,.7,.2,1);pointer-events:none}
 .liftBannerSlide.active{opacity:1;transform:translateX(0);pointer-events:auto;z-index:2}
@@ -8,19 +8,19 @@
 .liftBannerSlide picture,.liftBannerSlide img{display:block;width:100%;height:100%}
 .liftBannerSlide img{object-fit:cover;object-position:center;background:#0b0b0b}
 .liftBannerSlide[data-action]{cursor:pointer}
-.liftBannerArrow{position:absolute;top:50%;transform:translateY(-50%);z-index:5;width:42px;height:42px;border:0;border-radius:999px;background:rgba(0,0,0,.42);color:#fff;font-size:25px;line-height:1;display:grid;place-items:center;cursor:pointer;backdrop-filter:blur(5px);transition:background .2s ease,transform .2s ease}
+.liftBannerArrow{position:absolute;top:50%;transform:translateY(-50%);z-index:5;width:42px;height:42px;border:0;border-radius:0;background:rgba(0,0,0,.42);color:#fff;font-size:25px;line-height:1;display:grid;place-items:center;cursor:pointer;backdrop-filter:blur(5px);transition:background .2s ease,transform .2s ease}
 .liftBannerArrow:hover{background:rgba(0,0,0,.7);transform:translateY(-50%) scale(1.05)}
 .liftBannerPrev{left:14px}.liftBannerNext{right:14px}
 .liftBannerDots{display:flex;justify-content:center;gap:7px;padding:10px 4px 2px}
 .liftBannerDot{width:7px;height:7px;border:0;border-radius:50%;padding:0;background:#c9c9c9;cursor:pointer;transition:width .25s ease,background .25s ease,border-radius .25s ease}
-.liftBannerDot.active{width:24px;border-radius:999px;background:#111}
+.liftBannerDot.active{width:24px;border-radius:0;background:#111}
 .liftBannerProgress{position:absolute;left:0;bottom:0;height:3px;width:100%;z-index:6;background:rgba(255,255,255,.18);overflow:hidden}
 .liftBannerProgressBar{height:100%;width:0;background:rgba(255,255,255,.92)}
 .liftBannerProgressBar.running{animation:liftBannerProgress 7s linear forwards}
 @keyframes liftBannerProgress{from{width:0}to{width:100%}}
 @media(max-width:760px){
  .liftBanners{padding:10px 9px 2px}
- .liftBannerViewport{aspect-ratio:1080/1350;border-radius:15px;box-shadow:0 7px 22px rgba(0,0,0,.12)}
+ .liftBannerViewport{aspect-ratio:1080/1350;border-radius:0;box-shadow:0 7px 22px rgba(0,0,0,.12)}
  .liftBannerArrow{display:none}
  .liftBannerDots{padding-top:8px;gap:6px}
  .liftBannerDot{width:6px;height:6px}.liftBannerDot.active{width:20px}

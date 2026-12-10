@@ -6,7 +6,7 @@
   background:#fff !important;
   filter: brightness(1.42) contrast(.72) saturate(.92) !important;
   opacity:.96;
-  border-radius:10px;
+  border-radius:0;
 }
 
 /* Reduce visualmente el rectángulo negro sin tocar las demás imágenes */

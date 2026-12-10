@@ -37,7 +37,7 @@
       if(cart)cart.before(btn);else bar.append(btn);
     }
     btn.removeAttribute('hidden');
-    btn.style.cssText='display:inline-flex!important;align-items:center;justify-content:center;gap:5px;flex-shrink:0;padding:10px 12px;background:#1c1d20;color:#fff;border:1px solid #424348;border-radius:11px;font:500 12px Poppins,Arial,sans-serif;cursor:pointer';
+    btn.style.cssText='display:inline-flex!important;align-items:center;justify-content:center;gap:5px;flex-shrink:0;padding:10px 12px;background:#1c1d20;color:#fff;border:1px solid #424348;border-radius:0;font:500 12px Poppins,Arial,sans-serif;cursor:pointer';
     btn.onclick=function(e){e.preventDefault();if(typeof window.supgoOpenPedidoCompartido==='function')window.supgoOpenPedidoCompartido();else location.assign('/mi-pedido/');};
   }
   async function mount(){
@@ -69,7 +69,7 @@
         if(!footer||footer.querySelector('#supgoGoCheckout'))return;
         const button=document.createElement('button');
         button.type='button';button.id='supgoGoCheckout';button.textContent='Continuar pedido';
-        button.style.cssText='display:block!important;width:100%;min-height:48px;background:#111;color:#fff;border:0;border-radius:8px;font:600 15px Poppins,Arial,sans-serif;margin:0 0 12px';
+        button.style.cssText='display:block!important;width:100%;min-height:48px;background:#111;color:#fff;border:0;border-radius:0;font:600 15px Poppins,Arial,sans-serif;margin:0 0 12px';
         footer.prepend(button);
         button.onclick=()=>{const cart=document.querySelector('.supgo-cart-drawer');const trigger=cart?.querySelector('#supgoGoCheckout');if(trigger&&trigger!==button)trigger.click();else if(typeof window.supgoOpenSeoCheckout==='function')window.supgoOpenSeoCheckout();};
       }

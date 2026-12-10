@@ -25,7 +25,7 @@
   grid-template-columns:none!important;
   background:#fff!important;
   border:1px solid #ddd!important;
-  border-radius:11px!important;
+  border-radius:0!important;
   box-shadow:0 10px 28px rgba(0,0,0,.24)!important;
 }
 .liftAdminDropdown.open{display:grid!important}
@@ -39,7 +39,7 @@
   place-items:center!important;
   font-size:15px!important;
   line-height:1!important;
-  border-radius:8px!important;
+  border-radius:0!important;
   text-align:center!important;
 }
 

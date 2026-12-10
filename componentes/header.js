@@ -162,7 +162,7 @@ drawer.innerHTML='<div class="supgo-cart-top"><strong>Tu carrito</strong><button
 const checkoutFooter=drawer.querySelector('.supgo-cart-bottom');
 const checkoutButton=drawer.querySelector('#supgoGoCheckout');
 checkoutFooter.style.cssText='display:flex!important;flex-direction:column!important;flex-shrink:0!important;position:absolute!important;left:0!important;right:0!important;bottom:0!important;z-index:10!important;background:#fff!important;padding:12px 16px calc(16px + env(safe-area-inset-bottom))!important;box-shadow:0 -5px 20px #00000012!important';
-checkoutButton.style.cssText='display:block!important;visibility:visible!important;opacity:1!important;position:relative!important;width:100%!important;min-height:48px!important;flex-shrink:0!important;padding:12px 16px!important;border:0!important;border-radius:8px!important;background:#111!important;color:#fff!important;font:600 15px Poppins,Arial,sans-serif!important;cursor:pointer!important';
+checkoutButton.style.cssText='display:block!important;visibility:visible!important;opacity:1!important;position:relative!important;width:100%!important;min-height:48px!important;flex-shrink:0!important;padding:12px 16px!important;border:0!important;border-radius:0!important;background:#111!important;color:#fff!important;font:600 15px Poppins,Arial,sans-serif!important;cursor:pointer!important';
 drawer.querySelector('.supgo-cart-total').style.order='-1';
 document.body.append(backdrop,drawer);
 // La lista nunca puede tapar la zona fija del checkout.

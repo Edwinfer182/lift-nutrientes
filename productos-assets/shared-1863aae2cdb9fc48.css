@@ -32,7 +32,7 @@
   width:100%!important;
   height:44px!important;
   border:1px solid #343434!important;
-  border-radius:13px!important;
+  border-radius:0!important;
   padding:0 14px!important;
   background:#181818!important;
   color:#fff!important;
@@ -46,7 +46,7 @@
   background:#111!important;
   color:#fff!important;
   height:44px!important;
-  border-radius:13px!important;
+  border-radius:0!important;
   padding:0 15px!important;
   font-weight:400!important;
   cursor:pointer!important;
@@ -59,7 +59,7 @@
   background:#16a34a!important;
   color:#fff!important;
   height:44px!important;
-  border-radius:13px!important;
+  border-radius:0!important;
   padding:0 17px!important;
   font-weight:500!important;
   cursor:pointer!important;
@@ -75,7 +75,7 @@
   .bar{padding:9px!important;gap:7px!important;flex-wrap:wrap!important}
   .brand{order:1!important}
   .filterMobile{display:flex!important;order:2!important}
-  .offersBtn{order:3!important;height:40px!important;padding:0 11px!important;border-radius:11px!important;font-size:12px!important}
+  .offersBtn{order:3!important;height:40px!important;padding:0 11px!important;border-radius:0!important;font-size:12px!important}
   .search{order:4!important;flex-basis:100%!important;width:100%!important}
   .liftHeaderLogo{height:38px!important;max-width:145px!important}
 }

@@ -24,7 +24,7 @@
 #liftTrackResult .liftPayMethodsHeading{font-size:14px!important;margin:0 0 8px!important}
 #liftTrackResult .liftPayMethodsGroup{margin:0 0 7px!important}
 #liftTrackResult .liftPayMethodsLabel{display:none!important}
-#liftTrackResult .liftPayMethodRow{min-height:54px!important;padding:8px 11px!important;gap:10px!important;border-radius:10px!important}
+#liftTrackResult .liftPayMethodRow{min-height:54px!important;padding:8px 11px!important;gap:10px!important;border-radius:0!important}
 #liftTrackResult .liftPayMethodIcon{width:34px!important;height:34px!important;flex:0 0 34px!important}
 #liftTrackResult .liftPayMethodCopy strong{font-size:12px!important}
 #liftTrackResult .liftPayMethodCopy small{font-size:9px!important;margin-top:2px!important}

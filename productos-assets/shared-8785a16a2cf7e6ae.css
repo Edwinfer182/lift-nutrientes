@@ -15,7 +15,7 @@
 #checkoutModal .liftCustomerLeft .liftNotesMoved{grid-column:1/-1;grid-row:auto}
 #checkoutModal .liftCustomerLeft .liftCityMoved{grid-column:1/-1}
 #checkoutModal .liftCustomerLeft .liftAddressMoved{grid-column:1/-1}
-#checkoutModal .liftCustomerLeft .liftRememberMoved{grid-column:1/-1;margin-top:0;border:1px solid #e3e3e3;border-radius:11px;background:#fafafa}
+#checkoutModal .liftCustomerLeft .liftRememberMoved{grid-column:1/-1;margin-top:0;border:1px solid #e3e3e3;border-radius:0;background:#fafafa}
 #checkoutModal .liftCustomerLeft .liftRememberMoved .liftPrefRow{padding:11px 12px}
 #checkoutModal .liftCustomerLeft .liftRememberHello{grid-column:1/-1;padding:0 12px 6px 40px}
 #checkoutModal .liftCustomerLeft .liftForgetData{grid-column:1/-1;margin-left:40px}
@@ -25,7 +25,7 @@
 #checkoutModal .liftCustomerRight .liftCheckoutSummaryCard{margin:0}
 #checkoutModal .liftCustomerRight .liftCheckoutPrefs{margin:0}
 #checkoutModal .liftCustomerRight .liftCheckoutActionArea{margin-top:0}
-#checkoutModal .liftCustomerRight .checkoutSend{height:48px;border-radius:10px}
+#checkoutModal .liftCustomerRight .checkoutSend{height:48px;border-radius:0}
 #checkoutModal .liftCustomerRight .liftCheckoutTrust{padding-bottom:0}
 #checkoutModal .liftCheckoutSteps,#checkoutModal .liftCheckoutSectionTitle{display:none}
 #checkoutModal .liftCustomerCheckoutGrid .checkoutSummary{border-top:0;padding-top:0}

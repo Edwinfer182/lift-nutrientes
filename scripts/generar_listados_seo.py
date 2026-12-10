@@ -51,16 +51,16 @@ BASE = "https://supgo.co"
 HIDDEN_BRANDS = {"venom-pharma", "lift-nutrientes"}
 NOINDEX_SLUGS = {"pruebas"}
 LIST_STYLE = (".seo-productos{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:8px}"
-              ".seo-productos a{display:block;border:1px solid #e7e7e7;border-radius:9px;padding:12px 14px;font-weight:500;line-height:1.35}"
+              ".seo-productos a{display:block;border:1px solid #e7e7e7;border-radius:0;padding:12px 14px;font-weight:500;line-height:1.35}"
               ".seo-productos a:hover{border-color:#16a34a}.seo-productos small{display:block;color:#777;font-size:11px;font-weight:400}"
               ".seo-grupo{margin:28px 0 10px;font-size:19px}"
               ".seo-guias{margin:4px 0 18px}.seo-guias h2{font-size:15px;margin:0 0 8px}.seo-guias nav{display:flex;flex-wrap:wrap;gap:8px}"
-              ".seo-guias a{border:1px solid #e2e2e2;border-radius:30px;padding:7px 13px;font-size:13px}.seo-guias a:hover{border-color:#16a34a;color:#16a34a}"
+              ".seo-guias a{border:1px solid #e2e2e2;border-radius:0;padding:7px 13px;font-size:13px}.seo-guias a:hover{border-color:#16a34a;color:#16a34a}"
               ".seo-rel{margin:4px 0 16px}.seo-rel h2{font-size:15px;margin:0 0 8px}.seo-rel nav{display:flex;flex-wrap:wrap;gap:8px}"
-              ".seo-rel a,.seo-rel span{border:1px solid #e2e2e2;border-radius:30px;padding:7px 13px;font-size:13px}.seo-rel a:hover{border-color:#16a34a;color:#16a34a}.seo-rel small{color:#888;margin-left:4px}"
+              ".seo-rel a,.seo-rel span{border:1px solid #e2e2e2;border-radius:0;padding:7px 13px;font-size:13px}.seo-rel a:hover{border-color:#16a34a;color:#16a34a}.seo-rel small{color:#888;margin-left:4px}"
               ".seo-texto{margin:36px 0 10px;padding-top:22px;border-top:1px solid #ececec;line-height:1.7;max-width:820px}.seo-texto h2{font-size:20px;margin:22px 0 8px}"
               ".seo-texto ul{padding-left:20px}.seo-texto li{margin:4px 0}.seo-texto a{color:#15803d;text-decoration:underline}"
-              ".seo-faq details{border:1px solid #e7e7e7;border-radius:10px;padding:12px 14px;margin:8px 0}.seo-faq summary{font-weight:600;cursor:pointer}.seo-faq p{margin:8px 0 0}")
+              ".seo-faq details{border:1px solid #e7e7e7;border-radius:0;padding:12px 14px;margin:8px 0}.seo-faq summary{font-weight:600;cursor:pointer}.seo-faq p{margin:8px 0 0}")
 
 
 def load():
@@ -366,7 +366,7 @@ def write_home_block(categories, labs):
         + '<section class="seo-explora" aria-labelledby="seo-explora-titulo"><style>'
         + ".seo-explora{margin:46px 0 10px}.seo-explora h2{font-size:clamp(21px,3vw,28px);letter-spacing:-.04em;margin:0 0 6px}"
         + ".seo-explora h3{font-size:15px;margin:22px 0 10px}.seo-explora nav{display:flex;flex-wrap:wrap;gap:8px}"
-        + ".seo-explora nav a{border:1px solid #e5e5e5;border-radius:30px;padding:7px 13px;font-size:12.5px}.seo-explora nav a:hover{border-color:#16a34a;color:#16a34a}"
+        + ".seo-explora nav a{border:1px solid #e5e5e5;border-radius:0;padding:7px 13px;font-size:12.5px}.seo-explora nav a:hover{border-color:#16a34a;color:#16a34a}"
         + ".seo-explora details{margin-top:22px}.seo-explora summary{cursor:pointer;font-weight:600;font-size:15px;list-style:none;display:flex;align-items:center;gap:8px}.seo-explora summary::-webkit-details-marker{display:none}.seo-explora summary::after{content:'⌄';color:#16a34a}.seo-explora details[open] summary::after{content:'⌃'}.seo-explora details nav{margin-top:10px}"
         + '</style><h2 id="seo-explora-titulo">Explora el catálogo</h2>'
         + '<p>Encuentra suplementos por categoría, marca o guía de compra. <a href="/productos/"><b>Ver todos los productos →</b></a></p>'

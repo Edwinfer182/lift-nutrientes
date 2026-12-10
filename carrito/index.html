@@ -27,17 +27,17 @@ body{margin:0;background:#fafaf8;color:var(--ink);font:15px/1.5 Poppins,system-u
 .cartPage h1{font-size:clamp(24px,3.4vw,32px);line-height:1.15;letter-spacing:-.035em;margin:0 0 4px}
 .cartPage .lead{color:var(--muted);margin:0 0 20px;font-size:14px}
 .grid{display:grid;grid-template-columns:minmax(0,1fr) 360px;gap:24px;align-items:start}
-.card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:6px 20px}
+.card{background:#fff;border:1px solid var(--line);border-radius:0;padding:6px 20px}
 .item{display:grid;grid-template-columns:84px minmax(0,1fr) auto;gap:16px;padding:18px 0;border-bottom:1px solid var(--line)}
 .item:last-child{border-bottom:0}
-.thumb{width:84px;height:84px;border-radius:12px;background:var(--soft);object-fit:contain;border:1px solid var(--line);display:block}
+.thumb{width:84px;height:84px;border-radius:0;background:var(--soft);object-fit:contain;border:1px solid var(--line);display:block}
 .iname{font-size:14px;font-weight:500;line-height:1.35;margin:0 0 2px;text-decoration:none;display:block}
 .iname:hover{text-decoration:underline}
 .imeta{font-size:12px;color:var(--muted)}
-.tag{display:inline-block;font-size:10px;font-weight:600;background:#fde8e8;color:var(--red);border-radius:4px;padding:1px 6px;margin-top:4px}
+.tag{display:inline-block;font-size:10px;font-weight:600;background:#fde8e8;color:var(--red);border-radius:0;padding:1px 6px;margin-top:4px}
 .unit{font-size:12px;color:var(--muted);margin-top:4px}
 .controls{display:flex;align-items:center;gap:12px;margin-top:10px;flex-wrap:wrap}
-.qty{display:inline-flex;align-items:center;border:1px solid #d6d6d6;border-radius:999px;height:36px;background:#fff}
+.qty{display:inline-flex;align-items:center;border:1px solid #d6d6d6;border-radius:0;height:36px;background:#fff}
 .qty button{width:36px;height:34px;border:0;background:none;cursor:pointer;font-size:18px;line-height:1}
 .qty button:disabled{opacity:.3;cursor:default}
 .qty span{min-width:26px;text-align:center;font-size:14px;font-weight:600}
@@ -47,32 +47,32 @@ body{margin:0;background:#fafaf8;color:var(--ink);font:15px/1.5 Poppins,system-u
 .price b{font-size:15px}
 .price del{display:block;color:var(--muted);font-size:12px}
 .unavailable{opacity:.55}
-.sum{position:sticky;top:90px;background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:20px}
+.sum{position:sticky;top:90px;background:#fff;border:1px solid var(--line);border-radius:0;padding:20px}
 .sum h2{font-size:16px;margin:0 0 12px}
 .line{display:flex;justify-content:space-between;font-size:14px;padding:4px 0}
 .line.save{color:var(--green)}
 .line.total{font-size:18px;font-weight:700;border-top:1px solid var(--line);margin-top:8px;padding-top:12px}
-.ship{background:var(--soft);border-radius:12px;padding:12px 14px;margin:12px 0;font-size:13px}
+.ship{background:var(--soft);border-radius:0;padding:12px 14px;margin:12px 0;font-size:13px}
 .ship b{font-weight:600}
 .ship table{width:100%;border-collapse:collapse;margin-top:8px;font-size:12px}
 .ship td{padding:3px 0}
 .ship td:last-child{text-align:right;font-weight:600}
 .free{color:var(--green)}
-.progress{height:6px;background:#e4e4e4;border-radius:99px;overflow:hidden;margin-top:8px}
-.progress span{display:block;height:100%;background:var(--green);border-radius:99px;transition:width .3s}
-.cta{width:100%;height:54px;border:0;border-radius:12px;background:var(--ink);color:#fff;font-weight:600;font-size:16px;cursor:pointer;display:flex;align-items:center;justify-content:center;text-decoration:none}
+.progress{height:6px;background:#e4e4e4;border-radius:0;overflow:hidden;margin-top:8px}
+.progress span{display:block;height:100%;background:var(--green);border-radius:0;transition:width .3s}
+.cta{width:100%;height:54px;border:0;border-radius:0;background:var(--ink);color:#fff;font-weight:600;font-size:16px;cursor:pointer;display:flex;align-items:center;justify-content:center;text-decoration:none}
 .cartPage a.cta{color:#fff}
 .keep{display:block;text-align:center;font-size:13px;margin-top:12px;color:var(--muted)}
 .trust{list-style:none;margin:14px 0 0;padding:0;font-size:12px;color:var(--muted);display:grid;gap:6px}
-.toast{position:fixed;left:50%;bottom:96px;transform:translateX(-50%);background:var(--ink);color:#fff;border-radius:12px;padding:12px 16px;font-size:14px;display:flex;gap:14px;align-items:center;z-index:60;box-shadow:0 10px 30px rgba(0,0,0,.2);max-width:calc(100% - 32px)}
+.toast{position:fixed;left:50%;bottom:96px;transform:translateX(-50%);background:var(--ink);color:#fff;border-radius:0;padding:12px 16px;font-size:14px;display:flex;gap:14px;align-items:center;z-index:60;box-shadow:0 10px 30px rgba(0,0,0,.2);max-width:calc(100% - 32px)}
 .toast button{background:none;border:0;color:#fff;font-weight:600;text-decoration:underline;cursor:pointer}
-.empty{text-align:center;padding:50px 20px;background:#fff;border:1px solid var(--line);border-radius:var(--radius)}
+.empty{text-align:center;padding:50px 20px;background:#fff;border:1px solid var(--line);border-radius:0}
 .empty .icon{font-size:42px}
 .empty h2{margin:6px 0}
 .links{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:18px}
-.links a{padding:12px 18px;border-radius:12px;border:1px solid var(--line);text-decoration:none;font-weight:500;background:#fff}
+.links a{padding:12px 18px;border-radius:0;border:1px solid var(--line);text-decoration:none;font-weight:500;background:#fff}
 .links a.main{background:var(--ink);color:#fff;border-color:var(--ink)}
-.skeleton{background:linear-gradient(90deg,#f0f0f0,#f8f8f8,#f0f0f0);background-size:200% 100%;animation:sh 1.2s infinite;border-radius:10px;height:84px;margin:18px 0}
+.skeleton{background:linear-gradient(90deg,#f0f0f0,#f8f8f8,#f0f0f0);background-size:200% 100%;animation:sh 1.2s infinite;border-radius:0;height:84px;margin:18px 0}
 @keyframes sh{to{background-position:-200% 0}}
 .stickyBar{display:none}
 @media (max-width:900px){
@@ -86,7 +86,7 @@ body{margin:0;background:#fafaf8;color:var(--ink);font:15px/1.5 Poppins,system-u
   .stickyBar .cta{height:50px}
   body{padding-bottom:84px}
   /* Con la barra inferior del sitio, la barra de compra va justo encima para que no quede tapada. */
-  body.supgo-tabbar-on .stickyBar{bottom:calc(80px + env(safe-area-inset-bottom,0px));left:12px;right:12px;padding:10px 12px;border:1px solid var(--line);border-radius:16px;box-shadow:0 8px 24px rgba(0,0,0,.12);z-index:9400}
+  body.supgo-tabbar-on .stickyBar{bottom:calc(80px + env(safe-area-inset-bottom,0px));left:12px;right:12px;padding:10px 12px;border:1px solid var(--line);border-radius:0;box-shadow:0 8px 24px rgba(0,0,0,.12);z-index:9400}
   html body.supgo-tabbar-on{padding-bottom:calc(160px + env(safe-area-inset-bottom,0px))!important}
 }
 @media (max-width:520px){
@@ -208,7 +208,7 @@ function render(){
   $('totals').innerHTML='<div class="line"><span>Productos ('+q+')</span><span>'+money(s+sv)+'</span></div>'+(sv>0?'<div class="line save"><span>Ahorro en ofertas</span><span>− '+money(sv)+'</span></div>':'')+
     (volDiscount()>0?'<div class="line save"><span>Descuento por cantidad ('+volPct(q)+'%)</span><span>− '+money(volDiscount())+'</span></div>':'')+
     '<div class="line"><span>Envío</span><span style="color:var(--muted);font-size:13px">Se calcula con tu ciudad</span></div><div class="line total"><span>Subtotal</span><span>'+money(s-volDiscount())+'</span></div>'+
-    (volNext(q)&&q>0?'<div class="line" style="display:block;font-size:12.5px;color:#3f6212;background:#f1f8df;border-radius:10px;padding:8px 10px;margin-top:6px">Agrega '+volNext(q).falta+' producto'+(volNext(q).falta>1?'s':'')+' más y ahorras <b>'+volNext(q).pct+'%</b></div>':'');
+    (volNext(q)&&q>0?'<div class="line" style="display:block;font-size:12.5px;color:#3f6212;background:#f1f8df;border-radius:0;padding:8px 10px;margin-top:6px">Agrega '+volNext(q).falta+' producto'+(volNext(q).falta>1?'s':'')+' más y ahorras <b>'+volNext(q).pct+'%</b></div>':'');
   var loc=shipLocal(q),nat=shipNational(q),toFree=Math.max(0,3-q),pct=Math.min(100,q/3*100),msg;
   msg=toFree>0?'Te '+(toFree===1?'falta <b>1 producto</b>':'faltan <b>'+toFree+' productos</b>')+' para el <b>envío gratis</b> en Medellín y su área metropolitana.':'<b class="free">✓ Tienes envío gratis</b> en Medellín y su área metropolitana.';
   $('ship').innerHTML=msg+'<div class="progress" aria-hidden="true"><span style="width:'+pct+'%"></span></div><table><tr><td>Medellín y área metropolitana</td><td class="'+(loc?'':'free')+'">'+(loc?money(loc):'Gratis')+'</td></tr><tr><td>Resto de Colombia</td><td class="'+(nat?'':'free')+'">'+(nat?money(nat):'Gratis')+'</td></tr></table>';

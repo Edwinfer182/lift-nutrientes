@@ -24,7 +24,7 @@ jobs:
           snippet=r"""
           <!-- LIFT-ADMIN-DELETE-ORDER-V1 -->
           <style>
-          #lift-admin-delete-order{background:#262626;color:#fff;border:1px solid #777;border-radius:9px;padding:9px 13px;font:600 12px Poppins,Arial,sans-serif;cursor:pointer;margin:6px}
+          #lift-admin-delete-order{background:#262626;color:#fff;border:1px solid #777;border-radius:0;padding:9px 13px;font:600 12px Poppins,Arial,sans-serif;cursor:pointer;margin:6px}
           #lift-admin-delete-order:disabled{opacity:.55;cursor:wait}
           </style>
           <script>

@@ -43,8 +43,8 @@
   bar.id = 'extraBar';
   bar.innerHTML = '<span class="label" style="margin:2px 0 5px">Agregar al saludo</span><div class="sx-chips"></div>';
   var css = document.createElement('style');
-  css.textContent = '#extraBar{margin:0 0 9px}#extraBar[hidden]{display:none}.sx-chips{display:flex;flex-wrap:wrap;gap:6px}.sx-chips button{border:1px dashed #b9c3cc;background:#fff;border-radius:20px;padding:7px 11px;font-size:12px;font-weight:600;color:#34414a;cursor:pointer}.sx-chips button.on{border-style:solid;border-color:#68ad86;background:#e2f3e9;color:#086f39}' +
-    '#recent{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;margin:8px 0 0}#recent::-webkit-scrollbar{display:none}#recent[hidden]{display:none}#recent button{flex:0 0 auto;border:1px solid #e0e5ec;background:#fff;border-radius:20px;padding:6px 10px;font-size:12px;color:#34414a;cursor:pointer}#recent button b{font-weight:650;text-transform:capitalize}#recent small{color:#8a949e;margin-left:4px}#recent .rx{border:0;background:none;color:#8a949e;padding:6px 4px}';
+  css.textContent = '#extraBar{margin:0 0 9px}#extraBar[hidden]{display:none}.sx-chips{display:flex;flex-wrap:wrap;gap:6px}.sx-chips button{border:1px dashed #b9c3cc;background:#fff;border-radius:0;padding:7px 11px;font-size:12px;font-weight:600;color:#34414a;cursor:pointer}.sx-chips button.on{border-style:solid;border-color:#68ad86;background:#e2f3e9;color:#086f39}' +
+    '#recent{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;margin:8px 0 0}#recent::-webkit-scrollbar{display:none}#recent[hidden]{display:none}#recent button{flex:0 0 auto;border:1px solid #e0e5ec;background:#fff;border-radius:0;padding:6px 10px;font-size:12px;color:#34414a;cursor:pointer}#recent button b{font-weight:650;text-transform:capitalize}#recent small{color:#8a949e;margin-left:4px}#recent .rx{border:0;background:none;color:#8a949e;padding:6px 4px}';
   document.head.appendChild(css);
   var chips = $('chips'); if (chips) chips.insertAdjacentElement('afterend', bar);
   var extras = [];
