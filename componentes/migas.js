@@ -14,7 +14,7 @@
   var EXISTENTES = '.migas,.seo-breadcrumb,.g-crumb,.supgo-migas';
   var FIJAS = {
     '/categorias/': [['Categorías']],
-    '/laboratorios/': [['Marcas']],
+    '/laboratorios/': [['Laboratorios']],
     '/ofertas/': [['Ofertas']],
     '/buscar/': [['Búsqueda']],
     '/favoritos/': [['Favoritos']],
@@ -61,7 +61,7 @@
       return ultimo || !it[1]
         ? '<span' + (ultimo ? ' aria-current="page"' : '') + '>' + esc(it[0]) + '</span>'
         : '<a href="' + esc(it[1]) + '">' + esc(it[0]) + '</a>';
-    }).join('<span class="sep" aria-hidden="true">/</span>');
+    }).join('<span class="sep" aria-hidden="true">›</span>');
 
     var header = document.getElementById('supgo-global-header');
     if (header) header.after(nav);

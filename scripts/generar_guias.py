@@ -314,7 +314,7 @@ def page(slug_name, title, description, h1, body, faq, crumbs_label):
          "dateModified": NOW.date().isoformat(), "mainEntityOfPage": canonical,
          "author": {"@type": "Organization", "name": "SUPGO"}, "publisher": {"@type": "Organization", "name": "SUPGO", "url": BASE}},
         {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
-            {"@type": "ListItem", "position": 1, "name": "SUPGO", "item": BASE + "/"},
+            {"@type": "ListItem", "position": 1, "name": "Inicio", "item": BASE + "/"},
             {"@type": "ListItem", "position": 2, "name": "Guías", "item": BASE + "/guias/"},
             {"@type": "ListItem", "position": 3, "name": crumbs_label, "item": canonical}]},
     ]
@@ -337,7 +337,7 @@ def page(slug_name, title, description, h1, body, faq, crumbs_label):
 <body data-page="guia">
 <script defer src="/componentes/header-loader.js?v=20261022-oculto-inicial6"></script>
 <main class="site"><article class="g-wrap">
-<p class="g-crumb"><a href="/">SUPGO</a> › <a href="/guias/">Guías</a>{' › ' + escape(crumbs_label) if slug_name != 'index' else ''}</p>
+<p class="g-crumb"><a href="/">Inicio</a> › <a href="/guias/">Guías</a>{' › ' + escape(crumbs_label) if slug_name != 'index' else ''}</p>
 <h1>{escape(h1)}</h1><p class="g-meta">Actualizado el {UPDATED} · Precios en pesos colombianos</p>
 {body}
 {faq_block}

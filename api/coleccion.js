@@ -166,7 +166,7 @@ module.exports = async function handler(req, res) {
     const initial = '<ul class="seo-productos">' + enlaces.map(r =>
       '<li><a href="/producto/' + esc(r.slug) + '/">' + esc(r.nombre) + '</a></li>'
     ).join('') + '</ul>';
-    const crumbs = [['Inicio', BASE + '/'], [isCategory ? 'Categorías' : 'Marcas', BASE + '/' + base + '/'], [label, canonical]];
+    const crumbs = [['Inicio', BASE + '/'], [isCategory ? 'Categorías' : 'Laboratorios', BASE + '/' + base + '/'], [label, canonical]];
     const breadcrumb = '<nav class="migas" aria-label="Ruta de navegación">' + crumbs.map(([n, u], i) =>
       i === crumbs.length - 1 ? '<span aria-current="page">' + esc(n) + '</span>' : '<a href="' + esc(u.replace(BASE, '') || '/') + '">' + esc(n) + '</a>'
     ).join('<span aria-hidden="true">›</span>') + '</nav>';
