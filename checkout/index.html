@@ -22,13 +22,13 @@ a{color:inherit}
 button,input,textarea{font:inherit;color:inherit}
 .wrap{max-width:1120px;margin:0 auto;padding:0 18px}
 /* Encabezado */
-.top{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:20}
-.top .wrap{display:flex;align-items:center;gap:14px;min-height:60px}
-.logo{font-weight:700;font-size:20px;letter-spacing:-.01em;text-decoration:none}
-.secure{display:inline-flex;align-items:center;gap:6px;font-size:12px;color:var(--muted)}
-.secure svg{width:14px;height:14px}
-.back{margin-left:auto;font-size:13px;font-weight:500;text-decoration:none;padding:8px 12px;border:1px solid var(--line);border-radius:0;background:#fff}
-.back:hover{border-color:#bdbdbd}
+.supgo-old-hdr{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:20}
+.supgo-old-hdr .wrap{display:flex;align-items:center;gap:14px;min-height:60px}
+.supgo-old-hdr{font-weight:700;font-size:20px;letter-spacing:-.01em;text-decoration:none}
+.supgo-old-hdr{display:inline-flex;align-items:center;gap:6px;font-size:12px;color:var(--muted)}
+.supgo-old-hdr svg{width:14px;height:14px}
+.supgo-old-hdr{margin-left:auto;font-size:13px;font-weight:500;text-decoration:none;padding:8px 12px;border:1px solid var(--line);border-radius:0;background:#fff}
+.supgo-old-hdr:hover{border-color:#bdbdbd}
 /* Rejilla */
 .grid{display:grid;grid-template-columns:minmax(0,1fr) 400px;gap:28px;align-items:start;padding-top:26px;padding-bottom:40px}
 h1{font-size:clamp(24px,3.4vw,32px);line-height:1.15;letter-spacing:-.01em;margin:0 0 6px}
@@ -77,8 +77,7 @@ details.coupon[open] summary::after{content:"−"}
 .cta:active{transform:scale(.99)}
 .cta:disabled{opacity:.55;cursor:default}
 .spin{width:18px;height:18px;border:2px solid rgba(255,255,255,.35);border-top-color:#fff;border-radius:50%;animation:spin .8s linear infinite;display:none}
-.cta.busy .spin{display:inline-block}
-@keyframes spin{to{transform:rotate(360deg)}}
+.cta.busy .spin{display:inline-block}to{transform:rotate(360deg)}
 .formError{display:none;background:var(--red-soft);color:var(--red);border:1px solid #f3c4bd;border-radius:0;padding:12px 14px;font-size:13px;margin-bottom:12px}
 .formError.show{display:block}
 .note{font-size:12px;color:var(--muted);text-align:center;margin-top:10px}
@@ -114,12 +113,10 @@ details.coupon[open] summary::after{content:"−"}
 .empty{text-align:center;padding:60px 20px}
 .empty h1{margin-bottom:10px}
 .empty a{display:inline-block;margin-top:16px;background:var(--ink);color:#fff;text-decoration:none;padding:14px 22px;border-radius:0;font-weight:600}
-.skeleton{background:linear-gradient(90deg,#f0f0f0,#f8f8f8,#f0f0f0);background-size:200% 100%;animation:sh 1.2s infinite;border-radius:0;height:60px;margin:10px 0}
-@keyframes sh{to{background-position:-200% 0}}
+.skeleton{background:linear-gradient(90deg,#f0f0f0,#f8f8f8,#f0f0f0);background-size:200% 100%;animation:sh 1.2s infinite;border-radius:0;height:60px;margin:10px 0}to{background-position:-200% 0}
 /* Resumen plegable y barra fija en móvil */
 .mobileToggle{display:none}
 .stickyBar{display:none}
-@media (max-width:900px){
   .grid{grid-template-columns:minmax(0,1fr);gap:0;padding-top:16px}
   .summary{position:static;order:-1}
   .summary .card{margin-bottom:16px}
@@ -132,8 +129,7 @@ details.coupon[open] summary::after{content:"−"}
   .stickyBar .cta{height:50px}
   body{padding-bottom:calc(24px + env(safe-area-inset-bottom))}
   .row{grid-template-columns:1fr}
-  .secure span{display:none}
-}
+  .supgo-old-hdr span{display:none}
 .acctBar{display:flex;align-items:center;justify-content:space-between;gap:10px;background:#fff;border:1px solid var(--line);border-radius:0;padding:12px 16px;margin-bottom:16px;font-size:13px}
 .acctBar a{font-weight:600;white-space:nowrap}
 .acctBar.in{background:#f3fbe3;border-color:#cfe9a0}
@@ -209,7 +205,6 @@ details.coupon[open] summary::after{content:"−"}
 #payCard.bad .opts{border-color:var(--red)}
 .cta{border-radius:0}
 .check{padding:6px 0}
-@media (max-width:900px){
   .grid{grid-template-columns:minmax(0,1fr);padding-top:14px}
   .grid>section{padding-right:0}
   .grid>aside.summary{border-left:0;padding-left:0}
@@ -219,7 +214,6 @@ details.coupon[open] summary::after{content:"−"}
   .summary:not(.collapsed) .mobileToggle .msLbl::after{content:' ▴'}
   .summary:not(.collapsed) .mobileToggle{border-bottom-left-radius:0;border-bottom-right-radius:0}
   .opt .brands .x{display:none}
-}
 
 /* Minimalista */
 .totals .volTip,.shipTip,.trust,#ctaNote,.sumHead h2{display:none!important}
@@ -236,9 +230,7 @@ details.coupon[open] summary::after{content:"−"}
 .quickInfo small{color:var(--muted);font-size:13px}
 .quickInfo .qv{line-height:1.4;overflow-wrap:anywhere}
 .quickInfo .qv span{display:block;color:var(--muted);font-size:13px}
-.quickInfo button{background:none;border:0;padding:0;color:#1a56db;text-decoration:underline;font-size:13px;cursor:pointer}
-
-@media (max-width:900px){.summary:not(.collapsed) #totalMobile{visibility:hidden}}
+.quickInfo button{background:none;border:0;padding:0;color:#1a56db;text-decoration:underline;font-size:13px;cursor:pointer}.summary:not(.collapsed) #totalMobile{visibility:hidden}
 
 .cta.dim{background:#b9b9b9;color:#fff}
 .logoRow{display:flex;gap:4px;flex-wrap:nowrap;margin-top:7px}
@@ -250,8 +242,7 @@ details.coupon[open] summary::after{content:"−"}
 .morePop{display:none;position:absolute;bottom:calc(100% + 8px);right:-4px;background:#111;border-radius:0;padding:7px;gap:5px;z-index:40;box-shadow:0 8px 24px rgba(0,0,0,.25)}
 .morePop::after{content:"";position:absolute;top:100%;right:14px;border:6px solid transparent;border-top-color:#111}
 .morePop .lgb{border-color:#111}
-.more.open .morePop{display:flex}
-@media (hover:hover){.more:hover .morePop{display:flex}}
+.more.open .morePop{display:flex}.more:hover .morePop{display:flex}
 </style>
 <!-- LIFT-FAVICON-SYNC -->
 <link rel="icon" type="image/png" href="https://supgo.co/favicon.png">
@@ -259,11 +250,7 @@ details.coupon[open] summary::after{content:"−"}
 <!-- /LIFT-FAVICON-SYNC -->
 </head>
 <body>
-<header class="top"><div class="wrap">
-  <a class="logo" href="/">SUPGO</a>
-  <span class="secure"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg><span>Compra segura</span></span>
-  <a class="back" href="/">← Seguir comprando</a>
-</div></header>
+
 
 <main id="app" class="wrap">
   <div class="grid" id="checkout">
@@ -859,5 +846,6 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
 /* "+4": muestra los demás logos en un recuadro negro (toque o pasar el mouse). */
 document.addEventListener('click',function(e){var m=e.target.closest&&e.target.closest('.more');document.querySelectorAll('.more.open').forEach(function(x){if(x!==m)x.classList.remove('open')});if(m){e.preventDefault();e.stopPropagation();m.classList.toggle('open')}},true);
 </script>
+<script defer src="/componentes/header-loader.js?v=20261210-header-min"></script>
 </body>
 </html>

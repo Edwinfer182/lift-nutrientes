@@ -26,10 +26,10 @@ body{margin:0;background:#fafaf8;color:var(--ink);font:15px/1.5 system-ui,-apple
 a{color:inherit}
 button,input{font:inherit;color:inherit}
 .wrap{max-width:760px;margin:0 auto;padding:0 18px}
-.top{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:20}
-.top .wrap{max-width:1120px;display:flex;align-items:center;gap:14px;min-height:60px}
-.logo{font-weight:700;font-size:20px;letter-spacing:-.01em;text-decoration:none}
-.back{margin-left:auto;font-size:13px;font-weight:500;text-decoration:none;padding:8px 12px;border:1px solid var(--line);border-radius:0;background:#fff}
+.supgo-old-hdr{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:20}
+.supgo-old-hdr .wrap{max-width:1120px;display:flex;align-items:center;gap:14px;min-height:60px}
+.supgo-old-hdr{font-weight:700;font-size:20px;letter-spacing:-.01em;text-decoration:none}
+.supgo-old-hdr{margin-left:auto;font-size:13px;font-weight:500;text-decoration:none;padding:8px 12px;border:1px solid var(--line);border-radius:0;background:#fff}
 main{padding:26px 0 60px}
 h1{font-size:clamp(24px,4vw,30px);line-height:1.15;letter-spacing:-.01em;margin:0 0 4px}
 .lead{color:var(--muted);margin:0 0 20px;font-size:14px}
@@ -46,8 +46,7 @@ h1{font-size:clamp(24px,4vw,30px);line-height:1.15;letter-spacing:-.01em;margin:
 .msg{font-size:13px;margin-top:10px}
 .msg.bad{color:var(--red)}
 .loading{display:flex;align-items:center;gap:12px;color:var(--muted);font-size:14px;padding:30px 0;justify-content:center}
-.spin{width:20px;height:20px;border:2px solid #ddd;border-top-color:var(--ink);border-radius:50%;animation:spin .8s linear infinite}
-@keyframes spin{to{transform:rotate(360deg)}}
+.spin{width:20px;height:20px;border:2px solid #ddd;border-top-color:var(--ink);border-radius:50%;animation:spin .8s linear infinite}to{transform:rotate(360deg)}
 /* Encabezado del pedido */
 .success{background:var(--green-soft);border:1px solid #bfe5cb;color:#14532d;border-radius:0;padding:16px 18px;margin-bottom:14px;display:flex;gap:12px;align-items:flex-start}
 .success b{display:block;font-size:16px}
@@ -118,8 +117,7 @@ h1{font-size:clamp(24px,4vw,30px);line-height:1.15;letter-spacing:-.01em;margin:
 .morePop{display:none;position:absolute;bottom:calc(100% + 8px);right:-4px;background:#111;border-radius:0;padding:7px;gap:5px;z-index:40;box-shadow:0 8px 24px rgba(0,0,0,.25)}
 .morePop::after{content:"";position:absolute;top:100%;right:14px;border:6px solid transparent;border-top-color:#111}
 .morePop .lgb{border-color:#111}
-.more.open .morePop{display:flex}
-@media (hover:hover){.more:hover .morePop{display:flex}}
+.more.open .morePop{display:flex}.more:hover .morePop{display:flex}
 .dsc,.sName .dsc{display:block;color:#15803d!important;font-size:12px}
 .old{display:block;color:#9a9a9a;font-size:12px;font-weight:400}
 /* Checkout en dos columnas */
@@ -161,7 +159,6 @@ h1{font-size:clamp(24px,4vw,30px);line-height:1.15;letter-spacing:-.01em;margin:
 .mSum{display:none}
 .ckFoot{display:flex;flex-wrap:wrap;gap:8px 18px;font-size:13px;margin:4px 0 20px}
 .ckFoot a,.linkBtn{color:var(--muted);text-decoration:underline;background:none;border:0;padding:0;cursor:pointer;font-size:13px}
-@media(max-width:860px){
  .ck{grid-template-columns:1fr}.ckMain{padding-right:0}.ckSide{display:none}
  .mSum{display:block;background:#fff;border:1px solid var(--line);border-radius:0;padding:0 16px;margin-bottom:14px}
  .mSum summary{display:flex;justify-content:space-between;align-items:center;padding:14px 0;cursor:pointer;font-size:14px;list-style:none;color:#1a56db}
@@ -171,7 +168,6 @@ h1{font-size:clamp(24px,4vw,30px);line-height:1.15;letter-spacing:-.01em;margin:
  .mSum summary b{color:var(--ink);font-size:16px}
  .mSum[open]{padding-bottom:14px}
  .opt .brands .x{display:none}
-}
 /* Selector de medio de pago (estilo checkout) */
 .payHint{font-size:13px;color:var(--muted);margin:-8px 0 12px}
 .ck .pay{border:0;background:none;padding:0;margin-top:22px}
@@ -224,8 +220,7 @@ h1{font-size:clamp(24px,4vw,30px);line-height:1.15;letter-spacing:-.01em;margin:
 .link code{font-size:12px;color:var(--muted);overflow:hidden;text-overflow:ellipsis;white-space:nowrap;min-width:0}
 .ghost{border:1px solid var(--line);background:#fff;border-radius:0;padding:10px 14px;font-size:13px;font-weight:500;cursor:pointer;white-space:nowrap}
 .evidence img{width:100%;border-radius:0;margin-top:12px}
-.other{display:block;text-align:center;font-size:13px;color:var(--muted);margin-top:18px}
-@media (max-width:560px){.data{grid-template-columns:1fr}.choices{grid-template-columns:1fr}.stepNames{font-size:9px}}
+.other{display:block;text-align:center;font-size:13px;color:var(--muted);margin-top:18px}.data{grid-template-columns:1fr}.choices{grid-template-columns:1fr}.stepNames{font-size:9px}
 </style>
 <!-- LIFT-FAVICON-SYNC -->
 <link rel="icon" type="image/png" href="https://supgo.co/favicon.png">
@@ -233,10 +228,7 @@ h1{font-size:clamp(24px,4vw,30px);line-height:1.15;letter-spacing:-.01em;margin:
 <!-- /LIFT-FAVICON-SYNC -->
 </head>
 <body>
-<header class="top"><div class="wrap">
-  <a class="logo" href="/">SUPGO</a>
-  <a class="back" href="/">← Seguir comprando</a>
-</div></header>
+
 <main class="wrap" id="app">
   <div class="loading" id="loading"><span class="spin"></span>Cargando tu pedido…</div>
 
@@ -556,5 +548,6 @@ else{$('ref').value=ref||String(x.ref||'').replace(/\D/g,'');$('phone').value=x.
 /* "+4": muestra los demás logos en un recuadro negro (toque o pasar el mouse). */
 document.addEventListener('click',function(e){var m=e.target.closest&&e.target.closest('.more');document.querySelectorAll('.more.open').forEach(function(x){if(x!==m)x.classList.remove('open')});if(m){e.preventDefault();e.stopPropagation();m.classList.toggle('open')}},true);
 </script>
+<script defer src="/componentes/header-loader.js?v=20261210-header-min"></script>
 </body>
 </html>
