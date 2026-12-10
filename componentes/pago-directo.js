@@ -1,4 +1,4 @@
-/* SUPGO · Distintivo "⚡ Disponible ya" para productos con pago directo
+/* SUPGO · Distintivo "Disponible ya" para productos con pago directo
    (no requieren confirmar disponibilidad: el cliente paga al hacer el pedido).
    Funciona en el inicio, listados, búsqueda, favoritos y fichas de producto. */
 (function(){
@@ -17,8 +17,8 @@ function load(){
 function css(){
   if(document.getElementById('supgo-pd-css'))return;
   var s=document.createElement('style');s.id='supgo-pd-css';
-  s.textContent='.supgo-pd{position:absolute;left:8px;bottom:8px;z-index:2;display:inline-flex;align-items:center;gap:3px;background:#c8f34b;color:#111;font:600 10px/1 Poppins,Arial,sans-serif;padding:5px 8px;border-radius:999px;box-shadow:0 2px 8px rgba(0,0,0,.12);pointer-events:none;letter-spacing:.01em}'
-   +'.supgo-pd-note{display:flex;gap:10px;align-items:flex-start;margin:12px 0 0;padding:12px 14px;border-radius:12px;background:#f3fbe3;border:1px solid #cfe9a0;font:13px/1.45 Poppins,Arial,sans-serif;color:#1f2d06}'
+  s.textContent='.supgo-pd{position:absolute;left:8px;bottom:8px;z-index:2;display:inline-flex;align-items:center;gap:3px;background:#c8f34b;color:#111;font:600 10px/1 system-ui,-apple-system,Roboto,Helvetica,Arial,sans-serif;padding:5px 8px;border-radius:0;box-shadow:0 2px 8px rgba(0,0,0,.12);pointer-events:none;letter-spacing:.01em}'
+   +'.supgo-pd-note{display:flex;gap:10px;align-items:flex-start;margin:12px 0 0;padding:12px 14px;border-radius:0;background:#f3fbe3;border:1px solid #cfe9a0;font:13px/1.45 system-ui,-apple-system,Roboto,Helvetica,Arial,sans-serif;color:#1f2d06}'
    +'.supgo-pd-note b{display:block;font-size:13px;margin-bottom:2px}';
   document.head.appendChild(s);
 }
@@ -29,7 +29,7 @@ function badgeCards(root){
     var card=b.closest('article,.pcard,.product');if(!card)return;
     var media=card.querySelector('.product-media')||card.querySelector('.product-photo');if(!media||media.querySelector('.supgo-pd'))return;
     if(getComputedStyle(media).position==='static')media.style.position='relative';
-    var t=document.createElement('span');t.className='supgo-pd';t.textContent='⚡ Disponible ya';t.title='Disponible para pago inmediato';media.appendChild(t);
+    var t=document.createElement('span');t.className='supgo-pd';t.textContent='Disponible ya';t.title='Disponible para pago inmediato';media.appendChild(t);
   });
 }
 function productPageId(){
@@ -42,7 +42,7 @@ function productNote(){
   var id=productPageId();if(!id||!ids.has(id)||document.querySelector('.supgo-pd-note'))return;
   var actions=document.getElementById('add').closest('.actions')||document.getElementById('add').parentNode;
   var n=document.createElement('div');n.className='supgo-pd-note';
-  n.innerHTML='<span style="font-size:18px">⚡</span><div><b>Disponible ya</b>Pagas al hacer el pedido, sin esperar confirmación, y lo despachamos más rápido.</div>';
+  n.innerHTML='<span style="font-size:18px"></span><div><b>Disponible ya</b>Pagas al hacer el pedido, sin esperar confirmación, y lo despachamos más rápido.</div>';
   actions.parentNode.insertBefore(n,actions.nextSibling);
 }
 function run(){

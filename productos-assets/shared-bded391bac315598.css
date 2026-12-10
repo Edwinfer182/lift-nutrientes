@@ -5,7 +5,7 @@ body.liftAdminUnlocked #liftOrderFold{
   display:block!important;
   margin:0 0 12px!important;
   border:1px solid #dedede!important;
-  border-radius:13px!important;
+  border-radius:0!important;
   padding:12px!important;
   background:#fafafa!important;
 }

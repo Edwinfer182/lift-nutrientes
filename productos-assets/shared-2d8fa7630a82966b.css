@@ -5,7 +5,7 @@
 .pdfFlavorSelected{font-size:12px;color:#666;text-align:right}
 .pdfFlavorStrip{display:flex;flex-wrap:wrap;gap:8px}
 .pdfFlavorChip{
-  appearance:none;border:1px solid #d4d4d4;border-radius:999px;background:#fff;color:#111;
+  appearance:none;border:1px solid #d4d4d4;border-radius:0;background:#fff;color:#111;
   padding:9px 13px;font:inherit;font-size:12px;line-height:1;cursor:pointer;
   transition:border-color .15s ease,background .15s ease,color .15s ease,transform .15s ease;
 }

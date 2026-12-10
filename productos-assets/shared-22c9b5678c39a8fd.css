@@ -4,7 +4,7 @@
   width:100%;
   min-height:44px;
   border:1px solid #d8d8d8;
-  border-radius:999px;
+  border-radius:0;
   background:#fff;
   color:#111;
   display:flex;

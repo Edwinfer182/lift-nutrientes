@@ -5,13 +5,13 @@ header.top .bar{max-width:1540px!important;gap:12px!important;padding:13px 20px!
 header.top .brand{flex:0 0 auto!important;min-width:0!important}
 header.top .liftHeaderLogo{height:53px!important;max-width:180px!important;width:auto!important;transition:none!important}
 header.top .search{flex:1 1 280px!important;min-width:120px!important;max-width:none!important}
-header.top #q{height:46px!important;background:#1b1c1f!important;border:1px solid #37393e!important;border-radius:12px!important;color:#fff!important;font-size:13px!important;transition:background .2s,border-color .2s,box-shadow .2s!important}
+header.top #q{height:46px!important;background:#1b1c1f!important;border:1px solid #37393e!important;border-radius:0!important;color:#fff!important;font-size:13px!important;transition:background .2s,border-color .2s,box-shadow .2s!important}
 header.top #q::placeholder{color:#a4a6aa!important}
 header.top #q:focus{border-color:#858991!important;background:#23252a!important;box-shadow:0 0 0 3px rgba(255,255,255,.06)!important}
-header.top .offersBtn{height:44px!important;min-height:44px!important;border-radius:12px!important;background:#159c50!important;box-shadow:none!important;letter-spacing:.01em!important;transition:background .2s,transform .2s!important}
+header.top .offersBtn{height:44px!important;min-height:44px!important;border-radius:0!important;background:#159c50!important;box-shadow:none!important;letter-spacing:.01em!important;transition:background .2s,transform .2s!important}
 header.top .offersBtn:hover{background:#117d40!important;transform:translateY(-1px)!important}
 header.top .offersCount{min-width:21px!important;height:21px!important;background:#e8fff0!important;color:#117d40!important;font-weight:700!important}
-header.top .iconbtn,header.top .liftHeaderIcon{border:1px solid #34363a!important;border-radius:12px!important;background:#191a1d!important;color:#fff!important;transition:background .2s,border-color .2s,transform .2s!important}
+header.top .iconbtn,header.top .liftHeaderIcon{border:1px solid #34363a!important;border-radius:0!important;background:#191a1d!important;color:#fff!important;transition:background .2s,border-color .2s,transform .2s!important}
 header.top .iconbtn:hover,header.top .liftHeaderIcon:hover{background:#2a2c31!important;border-color:#696b70!important;transform:translateY(-1px)!important}
 header.top .iconbtn:active,header.top .liftHeaderIcon:active,header.top .offersBtn:active{transform:scale(.96)!important}
 header.top .liftFilterLink{opacity:.8!important}

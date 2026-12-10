@@ -83,11 +83,11 @@ def main():
 <link rel="preconnect" href="{G.URL}" crossorigin>
 {estilos}
 <style id="ficha-dinamica-css">
-.fd-cargando{{min-height:60vh;display:grid;place-items:center;color:#737373;font:500 14px Poppins,Arial,sans-serif}}
+.fd-cargando{{min-height:60vh;display:grid;place-items:center;color:#737373;font:500 14px system-ui,-apple-system,Roboto,Helvetica,Arial,sans-serif}}
 .fd-cargando i{{display:block;width:34px;height:34px;margin:0 auto 12px;border:3px solid #e5e5e5;border-top-color:#111;border-radius:50%;animation:fdgiro .8s linear infinite}}
 @keyframes fdgiro{{to{{transform:rotate(360deg)}}}}
-.fd-error{{max-width:520px;margin:12vh auto;text-align:center;font-family:Poppins,Arial,sans-serif}}.fd-error h1{{font-size:24px}}.fd-error p{{color:#555}}
-.fd-error a{{display:inline-block;margin-top:10px;background:#111;color:#fff;text-decoration:none;font-weight:600;padding:12px 22px;border-radius:12px}}
+.fd-error{{max-width:520px;margin:12vh auto;text-align:center;font-family:system-ui,-apple-system,Roboto,Helvetica,Arial,sans-serif}}.fd-error h1{{font-size:24px}}.fd-error p{{color:#555}}
+.fd-error a{{display:inline-block;margin-top:10px;background:#111;color:#fff;text-decoration:none;font-weight:600;padding:12px 22px;border-radius:0}}
 </style>
 </head><body>
 {header_loader}

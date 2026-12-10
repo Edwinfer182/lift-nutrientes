@@ -169,7 +169,7 @@ function renderGoogle(box){
   ['Historias destacadas: no cuentan','Las historias y destacadas no aparecen en Google. Lo que posiciona son posts, carruseles y reels.']];
  const KEY='supgo-ig-google-checks';let done={};try{done=JSON.parse(localStorage.getItem(KEY)||'{}')}catch(e){}
  const list=el('div',{style:'display:grid;gap:8px;margin-top:10px'},...checks.map(([t,d],i)=>{const cb=el('input',{type:'checkbox'});cb.checked=!!done[i];cb.onchange=()=>{done[i]=cb.checked;try{localStorage.setItem(KEY,JSON.stringify(done))}catch(e){}};
-  return el('label',{style:'display:flex;gap:10px;align-items:flex-start;padding:10px;border:1px solid #e5e7eb;border-radius:12px;cursor:pointer'},cb,el('span',{},el('b',{text:t}),el('div',{class:'muted',text:d})))}));
+  return el('label',{style:'display:flex;gap:10px;align-items:flex-start;padding:10px;border:1px solid #e5e7eb;border-radius:0;cursor:pointer'},cb,el('span',{},el('b',{text:t}),el('div',{class:'muted',text:d})))}));
  box.append(card('1 · Revisa tu cuenta','Desde julio de 2025 Google muestra publicaciones de Instagram en sus resultados. Marca lo que ya tengas listo.',list));
  // 2. Nombre y bio
  const names=['SUPGO · Suplementos '+city,'SUPGO Suplementos '+city,'SUPGO | Tienda de suplementos'].filter(n=>n.length<=30);
@@ -177,7 +177,7 @@ function renderGoogle(box){
   'Suplementos deportivos en '+city+' · Proteína, creatina, vitaminas.\nEntregas rápidas en '+city+' · Envíos a Colombia\n👇 supgo.co',
   '💪 Suplementos en '+city+' y toda Colombia\nAsesoría por WhatsApp · Pagos seguros\n👇 Pide aquí'];
  const link='https://supgo.co/?utm_source=instagram&utm_medium=bio&utm_campaign=perfil';
- const opts=(arr,lim)=>el('div',{style:'display:grid;gap:8px;margin-top:8px'},...arr.map(t=>el('div',{style:'display:flex;gap:8px;align-items:flex-start;border:1px solid #e5e7eb;border-radius:12px;padding:10px'},el('pre',{style:'flex:1;margin:0;white-space:pre-wrap;font:inherit',text:t}),el('small',{class:'muted',text:t.length+'/'+lim}),el('button',{class:'btn',text:'Copiar',onclick:()=>r.copy(t)}))));
+ const opts=(arr,lim)=>el('div',{style:'display:grid;gap:8px;margin-top:8px'},...arr.map(t=>el('div',{style:'display:flex;gap:8px;align-items:flex-start;border:1px solid #e5e7eb;border-radius:0;padding:10px'},el('pre',{style:'flex:1;margin:0;white-space:pre-wrap;font:inherit',text:t}),el('small',{class:'muted',text:t.length+'/'+lim}),el('button',{class:'btn',text:'Copiar',onclick:()=>r.copy(t)}))));
  box.append(card('2 · Nombre del perfil y bio','El nombre (máx. 30 caracteres) y la bio (máx. 150) son lo primero que lee Google de tu cuenta.',
   el('b',{text:'Nombre del perfil',style:'display:block;margin-top:10px'}),opts(names,30),el('b',{text:'Bio',style:'display:block;margin-top:12px'}),opts(bios,150),
   el('b',{text:'Enlace de la bio',style:'display:block;margin-top:12px'}),opts([link],999)));
@@ -193,7 +193,7 @@ function renderGoogle(box){
  const out=el('div',{style:'display:grid;gap:8px;margin-top:8px'});
  const draw=()=>{const t=r.norm(q.value).split(/\s+/).filter(Boolean);const top=new Set(r.top());
   const L=(t.length?rows.filter(x=>t.every(w=>r.norm(x.name+' '+x.brand+' '+x.flavor).includes(w))):(rows.filter(x=>top.has(String(x.id))||x.onOffer).length?rows.filter(x=>top.has(String(x.id))||x.onOffer):rows)).slice(0,12);
-  out.replaceChildren(...(L.length?L.map(x=>{const a=r.altText(x),l=r.seoLine(x);return el('div',{style:'border:1px solid #e5e7eb;border-radius:12px;padding:10px'},el('b',{text:x.name}),
+  out.replaceChildren(...(L.length?L.map(x=>{const a=r.altText(x),l=r.seoLine(x);return el('div',{style:'border:1px solid #e5e7eb;border-radius:0;padding:10px'},el('b',{text:x.name}),
    el('div',{class:'muted',text:'Primera línea del texto: '+l,style:'margin-top:4px'}),el('div',{class:'muted',text:'Texto alternativo: '+a,style:'margin-top:4px'}),
    el('div',{class:'row',style:'margin-top:6px'},el('button',{class:'btn',text:'Copiar primera línea',onclick:()=>r.copy(l)}),el('button',{class:'btn dark',text:'Copiar texto alternativo',onclick:()=>r.copy(a)})))}):[el('div',{class:'muted',text:'Sin resultados.'})]))};
  q.oninput=draw;draw();

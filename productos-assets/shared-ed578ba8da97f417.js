@@ -25,7 +25,7 @@
    const images=[['Imagen principal',main],['Imagen SEO',seo],...extras.slice(0,12).map((x,i)=>['Imagen secundaria '+(i+1),x])];
    $('liftSeoImagePreviews').innerHTML=images.map(([name,src])=>{
      let safe='';try{const u=new URL(src);if(['https:','http:'].includes(u.protocol))safe=u.href;}catch(e){}
-     return '<div style="width:120px;max-width:46%;font-size:10px;color:#555"><div style="height:110px;background:white;border:1px solid #ddd;border-radius:8px;display:grid;place-items:center;overflow:hidden">'+(safe?'<img loading="lazy" src="'+esc(safe)+'" alt="'+esc(name)+'" style="max-width:100%;max-height:100%;object-fit:contain" onerror="this.style.display=\'none\';this.parentNode.textContent=\'Imagen no disponible\'">':'Sin imagen')+'</div><b>'+esc(name)+'</b></div>';
+     return '<div style="width:120px;max-width:46%;font-size:10px;color:#555"><div style="height:110px;background:white;border:1px solid #ddd;border-radius:0;display:grid;place-items:center;overflow:hidden">'+(safe?'<img loading="lazy" src="'+esc(safe)+'" alt="'+esc(name)+'" style="max-width:100%;max-height:100%;object-fit:contain" onerror="this.style.display=\'none\';this.parentNode.textContent=\'Imagen no disponible\'">':'Sin imagen')+'</div><b>'+esc(name)+'</b></div>';
    }).join('');
    const p=current(),url=urlFor(p);
    $('liftSeoPublicUrl').value=url;

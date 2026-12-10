@@ -9,7 +9,7 @@
   .isoFlavorChip{
     flex:0 0 68px;
     padding:4px;
-    border-radius:9px;
+    border-radius:0;
     box-shadow:none!important;
     contain:layout paint;
   }

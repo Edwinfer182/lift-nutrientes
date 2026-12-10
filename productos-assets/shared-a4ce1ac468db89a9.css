@@ -4,7 +4,7 @@
 #cartBody .liftCartSuggestions{margin-top:16px!important;padding-top:12px!important;border-top:1px solid #e5e7eb!important;overflow:visible!important}
 #cartBody .liftSuggestionsBar{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:36px}
 #cartBody .liftSuggestionsBar .relatedTitle{font-size:13px!important;font-weight:650!important;color:#171717!important;margin:0!important}
-#cartBody .liftSuggestionsToggle{width:34px;height:34px;min-width:34px;border:1px solid #d9dce2!important;background:#fff!important;color:#171717!important;border-radius:10px!important;display:flex;align-items:center;justify-content:center;cursor:pointer;transition:background .18s ease,transform .18s ease,border-color .18s ease!important}
+#cartBody .liftSuggestionsToggle{width:34px;height:34px;min-width:34px;border:1px solid #d9dce2!important;background:#fff!important;color:#171717!important;border-radius:0!important;display:flex;align-items:center;justify-content:center;cursor:pointer;transition:background .18s ease,transform .18s ease,border-color .18s ease!important}
 #cartBody .liftSuggestionsToggle:hover{background:#f0f1f3!important;border-color:#b8bdc6!important}
 #cartBody .liftSuggestionsToggle:active{transform:scale(.93)!important;background:#e5e7eb!important}
 #cartBody .liftSuggestionsX{font-size:23px;line-height:1;font-weight:400}

@@ -21,7 +21,7 @@ header .headerLogo img{
 .offersBtn,#offersBtn,.offerBtn{
   min-height:42px!important;
   height:42px!important;
-  border-radius:13px!important;
+  border-radius:0!important;
   padding:0 13px!important;
   gap:7px!important;
   box-shadow:0 4px 14px rgba(0,180,90,.16)!important;
@@ -30,7 +30,7 @@ header .headerLogo img{
   min-width:21px!important;
   height:21px!important;
   padding:0 5px!important;
-  border-radius:999px!important;
+  border-radius:0!important;
   display:grid!important;
   place-items:center!important;
   font-size:9px!important;
@@ -44,7 +44,7 @@ header .headerLogo img{
 header input[type="search"],
 header #q{
   height:42px!important;
-  border-radius:13px!important;
+  border-radius:0!important;
   border:1px solid #343434!important;
   background:#1a1a1a!important;
   color:#fff!important;
@@ -85,7 +85,7 @@ header .cartBtn{
   min-width:42px!important;
   min-height:42px!important;
   padding:0!important;
-  border-radius:13px!important;
+  border-radius:0!important;
   border:1px solid #343434!important;
   background:#111!important;
   color:#fff!important;
@@ -109,7 +109,7 @@ header .favCount{
   min-width:18px!important;
   height:18px!important;
   padding:0 4px!important;
-  border-radius:999px!important;
+  border-radius:0!important;
   font-size:9px!important;
   line-height:18px!important;
   text-align:center!important;
@@ -141,7 +141,7 @@ header .favCount{
   header input[type="search"],
   header #q{
     height:40px!important;
-    border-radius:12px!important;
+    border-radius:0!important;
     padding-left:36px!important;
     font-size:11px!important;
   }
@@ -155,7 +155,7 @@ header .favCount{
     height:40px!important;
     min-width:40px!important;
     min-height:40px!important;
-    border-radius:12px!important;
+    border-radius:0!important;
   }
 }
 @media(max-width:430px){

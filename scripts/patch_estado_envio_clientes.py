@@ -11,18 +11,18 @@ if MARKER in html:
 patch = r'''
 <!-- LIFT_ESTADO_ENVIO_CLIENTES_V1 -->
 <style id="lift-estado-envio-clientes-css">
-#chShippingBox{margin:0 0 14px;background:#fff;border:1px solid #e5e8f1;border-radius:16px;padding:14px;box-shadow:0 8px 24px rgba(23,43,114,.05)}
+#chShippingBox{margin:0 0 14px;background:#fff;border:1px solid #e5e8f1;border-radius:0;padding:14px;box-shadow:0 8px 24px rgba(23,43,114,.05)}
 #chShippingBox .ship-head{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:10px}
 #chShippingBox .ship-head h2{margin:0;color:#102b78;font-size:16px;font-weight:900}
 #chShippingBox .ship-head small{color:#70778e;font-size:11px}
 #chShippingBox .ship-metrics{display:flex;gap:7px;flex-wrap:wrap;margin-bottom:10px}
-#chShippingBox .ship-chip{border:1px solid #e0e4ee;background:#f7f9ff;border-radius:999px;padding:6px 9px;font-size:10px;font-weight:900;color:#40507c}
+#chShippingBox .ship-chip{border:1px solid #e0e4ee;background:#f7f9ff;border-radius:0;padding:6px 9px;font-size:10px;font-weight:900;color:#40507c}
 #chShippingBox .ship-list{display:grid;gap:7px;max-height:300px;overflow:auto}
-#chShippingBox .ship-row{display:grid;grid-template-columns:minmax(170px,1fr) auto auto;gap:8px;align-items:center;border:1px solid #edf0f5;border-radius:12px;padding:9px 10px}
+#chShippingBox .ship-row{display:grid;grid-template-columns:minmax(170px,1fr) auto auto;gap:8px;align-items:center;border:1px solid #edf0f5;border-radius:0;padding:9px 10px}
 #chShippingBox .ship-client strong{display:block;font-size:12px;color:#0d1533}
 #chShippingBox .ship-client small{display:block;margin-top:2px;color:#777e91;font-size:10px}
 #chShippingBox .ship-total{font-size:11px;font-weight:900;color:#102b78;white-space:nowrap}
-#chShippingBox select{height:34px;border:1px solid #dfe3ee;border-radius:10px;background:#fff;padding:0 8px;font:inherit;font-size:11px;font-weight:800;outline:none}
+#chShippingBox select{height:34px;border:1px solid #dfe3ee;border-radius:0;background:#fff;padding:0 8px;font:inherit;font-size:11px;font-weight:800;outline:none}
 #chShippingBox select.pending{background:#fff8e7;color:#8a6400;border-color:#f3df9d}
 #chShippingBox select.sent{background:#eef3ff;color:#173a91;border-color:#cbd8fb}
 #chShippingBox select.delivered{background:#eaf8f0;color:#147346;border-color:#bee8cf}

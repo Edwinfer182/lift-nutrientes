@@ -3,7 +3,7 @@
  'use strict';
  const el=id=>document.getElementById(id);
  const cleanUrl=v=>{try{const u=new URL(String(v||''),location.href);return /^https?:$/.test(u.protocol)?u.href:'';}catch{return '';}};
- function image(url,label){const src=cleanUrl(url);if(!src)return;const wrap=document.createElement('div');wrap.style.cssText='width:112px;min-width:90px';const img=document.createElement('img');img.src=src;img.alt=label;img.loading='lazy';img.style.cssText='width:112px;height:112px;max-width:100%;object-fit:contain;border:1px solid #ddd;border-radius:8px;background:white';img.onerror=()=>{wrap.style.display='none'};const cap=document.createElement('small');cap.textContent=label;cap.style.cssText='display:block;color:#666;font-size:10px';wrap.append(img,cap);el('liftAdminImageGallery')?.append(wrap);}
+ function image(url,label){const src=cleanUrl(url);if(!src)return;const wrap=document.createElement('div');wrap.style.cssText='width:112px;min-width:90px';const img=document.createElement('img');img.src=src;img.alt=label;img.loading='lazy';img.style.cssText='width:112px;height:112px;max-width:100%;object-fit:contain;border:1px solid #ddd;border-radius:0;background:white';img.onerror=()=>{wrap.style.display='none'};const cap=document.createElement('small');cap.textContent=label;cap.style.cssText='display:block;color:#666;font-size:10px';wrap.append(img,cap);el('liftAdminImageGallery')?.append(wrap);}
  let ticket=0;
  async function refresh(){
    const t=++ticket,id=el('lafEditId')?.value;

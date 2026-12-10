@@ -2,9 +2,12 @@
    Nunca copia el HTML al generador ni modifica el index. */
 (function(){
   'use strict';
+  // Estilo minimalista compartido (íconos y etiquetas sin cajas).
+  if(!document.querySelector('link[data-supgo-minimal]')){var mini=document.createElement('link');mini.rel='stylesheet';mini.dataset.supgoMinimal='1';mini.href='/componentes/minimal.css?v=20261210-7';(document.head||document.documentElement).appendChild(mini);}
+  if(!document.querySelector('script[data-supgo-migas]')){var mg=document.createElement('script');mg.src='/componentes/migas.js?v=20261210-1';mg.defer=true;mg.dataset.supgoMigas='1';(document.head||document.documentElement).appendChild(mg);}
   if(window.__supgoHeaderMountPromise)return;
   const path='/componentes/';
-  const VERSION='20261109-header-pv1';
+  const VERSION='20261210-header-min';
   // Reserva el alto del header desde el primer pintado: evita que la página "salte".
   if(!document.querySelector('header.top,#supgo-global-header,#supgo-header-placeholder')&&document.body){
     const holder=document.createElement('div');holder.id='supgo-header-placeholder';holder.setAttribute('aria-hidden','true');
@@ -37,7 +40,7 @@
       if(cart)cart.before(btn);else bar.append(btn);
     }
     btn.removeAttribute('hidden');
-    btn.style.cssText='display:inline-flex!important;align-items:center;justify-content:center;gap:5px;flex-shrink:0;padding:10px 12px;background:#1c1d20;color:#fff;border:1px solid #424348;border-radius:11px;font:500 12px Poppins,Arial,sans-serif;cursor:pointer';
+    btn.style.cssText='display:inline-flex!important;align-items:center;justify-content:center;gap:5px;flex-shrink:0;padding:10px 12px;background:#1c1d20;color:#fff;border:1px solid #424348;border-radius:0;font:500 12px system-ui,-apple-system,Roboto,Helvetica,Arial,sans-serif;cursor:pointer';
     btn.onclick=function(e){e.preventDefault();if(typeof window.supgoOpenPedidoCompartido==='function')window.supgoOpenPedidoCompartido();else location.assign('/mi-pedido/');};
   }
   async function mount(){
@@ -69,7 +72,7 @@
         if(!footer||footer.querySelector('#supgoGoCheckout'))return;
         const button=document.createElement('button');
         button.type='button';button.id='supgoGoCheckout';button.textContent='Continuar pedido';
-        button.style.cssText='display:block!important;width:100%;min-height:48px;background:#111;color:#fff;border:0;border-radius:8px;font:600 15px Poppins,Arial,sans-serif;margin:0 0 12px';
+        button.style.cssText='display:block!important;width:100%;min-height:48px;background:#111;color:#fff;border:0;border-radius:0;font:600 15px system-ui,-apple-system,Roboto,Helvetica,Arial,sans-serif;margin:0 0 12px';
         footer.prepend(button);
         button.onclick=()=>{const cart=document.querySelector('.supgo-cart-drawer');const trigger=cart?.querySelector('#supgoGoCheckout');if(trigger&&trigger!==button)trigger.click();else if(typeof window.supgoOpenSeoCheckout==='function')window.supgoOpenSeoCheckout();};
       }

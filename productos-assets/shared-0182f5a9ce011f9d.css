@@ -5,9 +5,9 @@
 }
 #liftNativeShareReady.open{display:grid}
 .liftNativeShareReadyCard{
-  width:min(100%,440px);background:#fff;border-radius:20px;padding:20px;
+  width:min(100%,440px);background:#fff;border-radius:0;padding:20px;
   box-shadow:0 24px 70px rgba(0,0,0,.28);position:relative;text-align:center;
-  font-family:"Poppins",Arial,sans-serif;
+  font-family:system-ui,-apple-system,Roboto,Helvetica,Arial,sans-serif;
 }
 .liftNativeShareReadyClose{
   position:absolute;right:12px;top:10px;width:36px;height:36px;border:0;
@@ -20,7 +20,7 @@
 .liftNativeShareReadyTitle{font-size:18px;font-weight:600;color:#111}
 .liftNativeShareReadyText{font-size:12px;line-height:1.45;color:#666;margin:6px 20px 16px}
 .liftNativeShareReadyBtn,.liftNativeShareDownloadBtn{
-  width:100%;min-height:48px;border-radius:12px;font:600 13px "Poppins",Arial;
+  width:100%;min-height:48px;border-radius:0;font:600 13px system-ui,-apple-system,Roboto,Helvetica,Arial;
   cursor:pointer;
 }
 .liftNativeShareReadyBtn{border:0;background:#111;color:#fff}

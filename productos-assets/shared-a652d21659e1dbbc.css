@@ -9,7 +9,7 @@
   .liftMonoVariantsBelow .isoFlavorBlock,.liftMonoVariantsBelow .pdfFlavorBlock{margin:0!important}
   .liftMonoVariantsBelow .isoFlavorHead,.liftMonoVariantsBelow .pdfFlavorHead{margin:0 0 10px!important;padding:0!important;border:0!important;font-size:13px!important}
   .liftMonoVariantsBelow .isoFlavorStrip{display:flex!important;flex-wrap:nowrap!important;gap:8px!important;overflow-x:auto!important;overflow-y:hidden!important;max-height:none!important;padding:2px 2px 9px!important}
-  .liftMonoVariantsBelow .isoFlavorChip{flex:0 0 74px!important;padding:5px!important;border-radius:10px!important}
+  .liftMonoVariantsBelow .isoFlavorChip{flex:0 0 74px!important;padding:5px!important;border-radius:0!important}
   .liftMonoVariantsBelow .isoFlavorChip img{display:block!important;height:54px!important}
   .liftMonoVariantsBelow .isoFlavorChip span{font-size:8.5px!important;line-height:1.1!important;min-height:19px!important;margin-top:4px!important}
   .liftMonoVariantsBelow .pdfFlavorStrip{display:flex!important;flex-wrap:wrap!important;gap:7px!important;max-height:none!important;overflow:visible!important}

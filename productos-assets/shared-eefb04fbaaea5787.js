@@ -15,7 +15,7 @@
     modal.innerHTML = `
       <div class="liftNativeShareReadyCard">
         <button type="button" class="liftNativeShareReadyClose" aria-label="Cerrar">×</button>
-        <div class="liftNativeShareReadyIcon">↗</div>
+        <div class="liftNativeShareReadyIcon"></div>
         <div class="liftNativeShareReadyTitle">Imagen lista</div>
         <div class="liftNativeShareReadyText">Toca el botón para abrir las opciones de compartir del celular.</div>
         <button type="button" class="liftNativeShareReadyBtn">Compartir imagen</button>

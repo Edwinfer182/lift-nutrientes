@@ -68,7 +68,7 @@ function refCode(){var r=read(REF);if(!r||!r.codigo)return '';if(Date.now()-Numb
 
 function toast(msg){
   function show(){var t=document.createElement('div');t.textContent=msg;t.setAttribute('role','status');
-    t.style.cssText='position:fixed;left:50%;bottom:22px;transform:translateX(-50%);z-index:2147483000;background:#111;color:#fff;font:500 13px Poppins,Arial,sans-serif;padding:12px 16px;border-radius:12px;box-shadow:0 10px 30px rgba(0,0,0,.25);max-width:min(92vw,420px);text-align:center';
+    t.style.cssText='position:fixed;left:50%;bottom:22px;transform:translateX(-50%);z-index:2147483000;background:#111;color:#fff;font:500 13px system-ui,-apple-system,Roboto,Helvetica,Arial,sans-serif;padding:12px 16px;border-radius:0;box-shadow:0 10px 30px rgba(0,0,0,.25);max-width:min(92vw,420px);text-align:center';
     document.body.appendChild(t);setTimeout(function(){t.style.transition='opacity .4s';t.style.opacity='0';setTimeout(function(){t.remove()},450)},5200)}
   if(document.body)show();else document.addEventListener('DOMContentLoaded',show);
 }

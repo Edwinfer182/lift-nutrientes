@@ -119,7 +119,7 @@ function suggest(){
  const note=(text,cls)=>{const d=document.createElement('div');d.className='supgo-search-note '+(cls||'');d.textContent=text;results.append(d);return d};
  if(!catalogReady&&!catalog.length){note('Buscando…','is-loading');results.hidden=false;results.style.setProperty('--supgo-sr-top',Math.round(search.getBoundingClientRect().bottom+6)+'px');search.setAttribute('aria-expanded','true');return;}
  const {products,groups,total}=searchCatalog(raw,6);
- for(const g of groups){const a=document.createElement('a');a.className='supgo-search-item supgo-search-group';a.href=g.href;a.setAttribute('role','option');const ic=document.createElement('span');ic.className='supgo-search-icon';ic.textContent=g.type==='Laboratorio'?'🏷️':'📂';const c=document.createElement('span');c.className='supgo-search-content';const t=document.createElement('span');t.className='supgo-search-title';t.textContent=g.label;const sm=document.createElement('small');sm.className='supgo-search-type';sm.textContent=g.type+' · '+g.count+' productos';c.append(t,sm);a.append(ic,c);results.append(a)}
+ for(const g of groups){const a=document.createElement('a');a.className='supgo-search-item supgo-search-group';a.href=g.href;a.setAttribute('role','option');const ic=document.createElement('span');ic.className='supgo-search-icon';ic.textContent=g.type==='Laboratorio'?'':'';const c=document.createElement('span');c.className='supgo-search-content';const t=document.createElement('span');t.className='supgo-search-title';t.textContent=g.label;const sm=document.createElement('small');sm.className='supgo-search-type';sm.textContent=g.type+' · '+g.count+' productos';c.append(t,sm);a.append(ic,c);results.append(a)}
  for(const {item,name} of products){
   const p=item.product||{};const a=document.createElement('a');a.className='supgo-search-item';a.href=productHref(item);a.setAttribute('role','option');
   const src=field(p,'image','imagen','image_url','imagen_url','foto','url_imagen');const photo=document.createElement('img');photo.className='supgo-search-photo';photo.alt='';photo.loading='lazy';if(typeof src==='string'&&/^https?:\/\//i.test(src))photo.src=src;else photo.style.visibility='hidden';photo.onerror=()=>{photo.style.visibility='hidden'};a.append(photo);
@@ -133,7 +133,7 @@ function suggest(){
   else if(regular>0){const now=document.createElement('strong');now.className='is-regular';now.textContent=money(regular);price.append(now)}
   content.append(price);a.append(content);results.append(a);
  }
- if(total){const all=document.createElement('a');all.className='supgo-search-item supgo-search-all';all.href='/buscar/?q='+encodeURIComponent(raw);all.setAttribute('role','option');all.textContent=total>products.length?'Ver los '+total+' resultados para “'+raw+'” →':'Ver resultados para “'+raw+'” →';results.append(all)}
+ if(total){const all=document.createElement('a');all.className='supgo-search-item supgo-search-all';all.href='/buscar/?q='+encodeURIComponent(raw);all.setAttribute('role','option');all.textContent=total>products.length?'Ver los '+total+' resultados para “'+raw+'”':'Ver resultados para “'+raw+'”';results.append(all)}
  else if(!groups.length){const d=note('No encontramos “'+raw+'”.','is-empty');const wa=document.createElement('a');wa.className='supgo-search-wa';wa.href='https://wa.me/573137380766?text='+encodeURIComponent('Hola, ¿tienen '+raw+'?');wa.target='_blank';wa.rel='noopener';wa.textContent='Pregúntanos por WhatsApp';d.append(document.createElement('br'),wa)}
  results.hidden=!results.childElementCount;search.setAttribute('aria-expanded',String(!results.hidden));
  if(!results.hidden)results.style.setProperty('--supgo-sr-top',Math.round(search.getBoundingClientRect().bottom+6)+'px');
@@ -162,7 +162,7 @@ drawer.innerHTML='<div class="supgo-cart-top"><strong>Tu carrito</strong><button
 const checkoutFooter=drawer.querySelector('.supgo-cart-bottom');
 const checkoutButton=drawer.querySelector('#supgoGoCheckout');
 checkoutFooter.style.cssText='display:flex!important;flex-direction:column!important;flex-shrink:0!important;position:absolute!important;left:0!important;right:0!important;bottom:0!important;z-index:10!important;background:#fff!important;padding:12px 16px calc(16px + env(safe-area-inset-bottom))!important;box-shadow:0 -5px 20px #00000012!important';
-checkoutButton.style.cssText='display:block!important;visibility:visible!important;opacity:1!important;position:relative!important;width:100%!important;min-height:48px!important;flex-shrink:0!important;padding:12px 16px!important;border:0!important;border-radius:8px!important;background:#111!important;color:#fff!important;font:600 15px Poppins,Arial,sans-serif!important;cursor:pointer!important';
+checkoutButton.style.cssText='display:block!important;visibility:visible!important;opacity:1!important;position:relative!important;width:100%!important;min-height:48px!important;flex-shrink:0!important;padding:12px 16px!important;border:0!important;border-radius:0!important;background:#111!important;color:#fff!important;font:600 15px system-ui,-apple-system,Roboto,Helvetica,Arial,sans-serif!important;cursor:pointer!important';
 drawer.querySelector('.supgo-cart-total').style.order='-1';
 document.body.append(backdrop,drawer);
 // La lista nunca puede tapar la zona fija del checkout.
@@ -213,7 +213,7 @@ function renderCart(){
 const checkoutLayer=document.createElement('section');
 checkoutLayer.hidden=true;
 checkoutLayer.setAttribute('aria-label','Finalizar pedido');
-checkoutLayer.style.cssText='position:fixed;inset:0;z-index:2147483647;background:#fff;display:none;flex-direction:column;font-family:Poppins,Arial,sans-serif';
+checkoutLayer.style.cssText='position:fixed;inset:0;z-index:2147483647;background:#fff;display:none;flex-direction:column;font-family:system-ui,-apple-system,Roboto,Helvetica,Arial,sans-serif';
 checkoutLayer.innerHTML='<div style="display:flex;align-items:center;justify-content:space-between;padding:10px 16px;border-bottom:1px solid #ddd"><strong>Finalizar pedido</strong><button type="button" data-close-checkout style="border:0;background:#171717;color:#fff;padding:10px 14px;cursor:pointer">Cerrar ×</button></div><div class="supgo-checkout-status" style="padding:12px 16px;font-size:13px">Cargando checkout…</div><iframe title="Checkout de SUPGO" style="border:0;width:100%;flex:1;min-height:0"></iframe>';
 document.body.appendChild(checkoutLayer);
 const checkoutFrame=checkoutLayer.querySelector('iframe'),checkoutStatus=checkoutLayer.querySelector('.supgo-checkout-status');

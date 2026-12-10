@@ -24,17 +24,17 @@ jobs:
           widget=r"""
           <!-- LIFT-WA-INDEX-V1 -->
           <style>
-          #lift-wa-index{position:fixed;right:24px;bottom:calc(28px + env(safe-area-inset-bottom,0px));z-index:2147483600;font-family:Poppins,Arial,sans-serif}
+          #lift-wa-index{position:fixed;right:24px;bottom:calc(28px + env(safe-area-inset-bottom,0px));z-index:2147483600;font-family:system-ui,-apple-system,Roboto,Helvetica,Arial,sans-serif}
           #lift-wa-index *{box-sizing:border-box}
           #lift-wa-index-toggle{width:60px;height:60px;border-radius:50%;border:0;background:#20c765;color:white;display:grid;place-items:center;cursor:pointer;box-shadow:0 5px 20px #0003}
-          #lift-wa-index-panel{position:absolute;right:0;bottom:74px;width:min(330px,calc(100vw - 28px));background:#fff;color:#222;border-radius:16px;padding:15px;box-shadow:0 9px 35px #0004;border:1px solid #eee}
+          #lift-wa-index-panel{position:absolute;right:0;bottom:74px;width:min(330px,calc(100vw - 28px));background:#fff;color:#222;border-radius:0;padding:15px;box-shadow:0 9px 35px #0004;border:1px solid #eee}
           #lift-wa-index-panel[hidden]{display:none!important}
           #lift-wa-index-panel header{display:flex;align-items:center;justify-content:space-between;background:none!important;padding:0!important;color:#202020!important;position:static!important;min-height:0!important}
           #lift-wa-index-panel header strong{font-size:15px}
           #lift-wa-index-close{background:transparent;border:0;font-size:23px;cursor:pointer;color:#333;line-height:1}
           #lift-wa-index-panel p{font-size:13px;line-height:1.5;margin:10px 0}
-          #lift-wa-index-message{display:block;width:100%;min-height:85px;background:#fff;color:#222;border:1px solid #ddd;border-radius:10px;padding:10px;font:14px/1.45 Poppins,Arial,sans-serif;resize:vertical}
-          #lift-wa-index-send{width:100%;padding:12px;margin-top:11px;border:0;border-radius:10px;background:#20c765;color:white;font:600 14px Poppins,Arial,sans-serif;cursor:pointer}
+          #lift-wa-index-message{display:block;width:100%;min-height:85px;background:#fff;color:#222;border:1px solid #ddd;border-radius:0;padding:10px;font:14px/1.45 system-ui,-apple-system,Roboto,Helvetica,Arial,sans-serif;resize:vertical}
+          #lift-wa-index-send{width:100%;padding:12px;margin-top:11px;border:0;border-radius:0;background:#20c765;color:white;font:600 14px system-ui,-apple-system,Roboto,Helvetica,Arial,sans-serif;cursor:pointer}
           @media(max-width:767px){#lift-wa-index{right:18px;bottom:calc(22px + env(safe-area-inset-bottom,0px))}#lift-wa-index-toggle{width:56px;height:56px}}
           </style>
           <div id="lift-wa-index">

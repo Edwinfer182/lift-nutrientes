@@ -218,7 +218,7 @@ function renderMovs(){
   S.mList=list;
   let mk='',html='';
   list.forEach(m=>{const k=monthKey(m.fecha);if(k!==mk){mk=k;html+=`<p class="mh">${monthName(k)}</p>`}const v=signed(m),t=TIPOS[m.tipo]||{ic:'•',label:m.tipo,bg:'#f1f4f0'},p=prov(m.proveedor_id);
-    html+=`<div class="mv card" style="padding:10px 12px;margin-bottom:6px;border-radius:14px;box-shadow:none"><div class="ic" style="background:${t.bg}">${t.ic}</div><div style="min-width:0"><b><span class="who">${esc(p?p.nombre:'#'+m.proveedor_id)}</span>${esc(t.label)}</b><p>${fdate(m.fecha)}${m.referencia?' · '+esc(m.referencia):''}${m.nota?'\n'+esc(m.nota):''}</p></div><div class="r"><strong class="${v>0?'plus':'minus'}">${v>0?'+':'−'}${money(Math.abs(v))}</strong></div></div>`});
+    html+=`<div class="mv card" style="padding:10px 12px;margin-bottom:6px;border-radius:0;box-shadow:none"><div class="ic" style="background:${t.bg}">${t.ic}</div><div style="min-width:0"><b><span class="who">${esc(p?p.nombre:'#'+m.proveedor_id)}</span>${esc(t.label)}</b><p>${fdate(m.fecha)}${m.referencia?' · '+esc(m.referencia):''}${m.nota?'\n'+esc(m.nota):''}</p></div><div class="r"><strong class="${v>0?'plus':'minus'}">${v>0?'+':'−'}${money(Math.abs(v))}</strong></div></div>`});
   $('movList').innerHTML=html||'<div class="empty"><b>Sin movimientos</b>con estos filtros.</div>';
 }
 function exportCSV(){

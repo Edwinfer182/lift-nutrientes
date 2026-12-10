@@ -1,5 +1,5 @@
 
-.lafBulkTools{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin:0 0 10px;padding:10px;border:1px solid #e5e5e5;border-radius:11px;background:#fafafa}
+.lafBulkTools{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin:0 0 10px;padding:10px;border:1px solid #e5e5e5;border-radius:0;background:#fafafa}
 .lafBulkSelectAll{display:flex;align-items:center;gap:6px;font-size:11px;font-weight:600;cursor:pointer}
 #lafBulkCount{font-size:11px;min-width:100px}
 .lafBulkTools .lafSelect{min-width:180px}

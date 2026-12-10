@@ -22,16 +22,16 @@ async function load(){
 const css=`
 #supgoOffersOverlay .co-add-row{margin:12px 0 20px;background:#f7f7f7;border:1px dashed #c9c9c9;width:100%;padding:13px}
 #supgoOffersOverlay .co-price-source{display:block;color:#555;font-size:11px;margin-top:5px}
-#supgoOffersOverlay{position:fixed;inset:0;z-index:2147483000;background:#fff;display:none;flex-direction:column;font:400 13px Poppins,Arial,sans-serif;color:#151515}
+#supgoOffersOverlay{position:fixed;inset:0;z-index:2147483000;background:#fff;display:none;flex-direction:column;font:400 13px system-ui,-apple-system,Roboto,Helvetica,Arial,sans-serif;color:#151515}
 #supgoOffersOverlay.is-open{display:flex}
 #supgoOffersOverlay *{box-sizing:border-box}
 #supgoOffersOverlay header{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:15px clamp(14px,3vw,36px);border-bottom:1px solid #e6e6e6;flex-wrap:wrap}
 #supgoOffersOverlay h2{font-size:18px;font-weight:600;margin:0}
 #supgoOffersOverlay .co-controls{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
-#supgoOffersOverlay input,#supgoOffersOverlay textarea,#supgoOffersOverlay select{font:inherit;background:#fff;border:1px solid #dedede;border-radius:9px;padding:9px;min-width:0}
+#supgoOffersOverlay input,#supgoOffersOverlay textarea,#supgoOffersOverlay select{font:inherit;background:#fff;border:1px solid #dedede;border-radius:0;padding:9px;min-width:0}
 #supgoOffersOverlay input[type=number]{width:118px}
 #supgoOffersOverlay input[type=date]{width:162px}
-#supgoOffersOverlay button{cursor:pointer;border:1px solid #dcdcdc;background:#fff;border-radius:9px;padding:10px 13px;font:500 12px Poppins,Arial,sans-serif}
+#supgoOffersOverlay button{cursor:pointer;border:1px solid #dcdcdc;background:#fff;border-radius:0;padding:10px 13px;font:500 12px system-ui,-apple-system,Roboto,Helvetica,Arial,sans-serif}
 #supgoOffersOverlay .co-primary{background:#111;color:#fff;border-color:#111}
 #supgoOffersOverlay .co-scroll{overflow:auto;flex:1;padding:18px clamp(12px,3vw,36px)}
 #supgoOffersOverlay table{border-collapse:separate;border-spacing:0;width:100%;min-width:1120px}
@@ -39,7 +39,7 @@ const css=`
 #supgoOffersOverlay td{padding:8px;border-bottom:1px solid #eee;vertical-align:top}
 #supgoOffersOverlay td input{width:100%}
 #supgoOffersOverlay td .co-final{font-weight:600;background:#f7f7f7}
-#supgoOffersOverlay .co-search-results{position:absolute;top:100%;left:0;right:0;z-index:20;max-height:240px;overflow:auto;background:#fff;border:1px solid #ddd;border-radius:8px;box-shadow:0 8px 20px #0002;display:none}
+#supgoOffersOverlay .co-search-results{position:absolute;top:100%;left:0;right:0;z-index:20;max-height:240px;overflow:auto;background:#fff;border:1px solid #ddd;border-radius:0;box-shadow:0 8px 20px #0002;display:none}
 #supgoOffersOverlay .co-search-results button{display:block;width:100%;text-align:left;border:0;border-bottom:1px solid #eee;border-radius:0;padding:9px}
 #supgoOffersOverlay .co-search-results button:hover{background:#f2f2f2}
 #supgoOffersOverlay .co-search{position:relative}
@@ -121,15 +121,15 @@ function installAdminToolTheme(){
  body.liftAdminUnlocked #supgoOffersOverlay .co-search-results button:hover{background:#243728!important;color:#a5ff53!important}
  body.liftAdminUnlocked #supgoOffersOverlay .co-add-row{background:#14231a!important;border:1px dashed #a5ff53!important;color:#a5ff53!important}
  body.liftAdminUnlocked #lift-instagram-seo-modal{background:#080c12ee!important}
- body.liftAdminUnlocked #lift-instagram-seo-modal section[role="dialog"]{background:#111a26!important;color:#edf5ff!important;border:1px solid #33445a!important;border-radius:18px!important;box-shadow:0 20px 60px #0009!important}
+ body.liftAdminUnlocked #lift-instagram-seo-modal section[role="dialog"]{background:#111a26!important;color:#edf5ff!important;border:1px solid #33445a!important;border-radius:0!important;box-shadow:0 20px 60px #0009!important}
  body.liftAdminUnlocked #lift-instagram-seo-modal h2,
  body.liftAdminUnlocked #lift-instagram-seo-modal h3{color:#a5ff53!important}
  body.liftAdminUnlocked #lift-instagram-seo-modal input,
  body.liftAdminUnlocked #lift-instagram-seo-modal textarea,
- body.liftAdminUnlocked #lift-instagram-seo-modal select{background:#1a2737!important;color:#edf5ff!important;border:1px solid #3a4c62!important;border-radius:9px!important}
- body.liftAdminUnlocked #lift-instagram-seo-modal button{border-radius:9px!important;border:1px solid #3d5067!important;background:#233347!important;color:#edf5ff!important}
+ body.liftAdminUnlocked #lift-instagram-seo-modal select{background:#1a2737!important;color:#edf5ff!important;border:1px solid #3a4c62!important;border-radius:0!important}
+ body.liftAdminUnlocked #lift-instagram-seo-modal button{border-radius:0!important;border:1px solid #3d5067!important;background:#233347!important;color:#edf5ff!important}
  body.liftAdminUnlocked #lift-instagram-seo-modal button:hover{border-color:#a5ff53!important;color:#a5ff53!important}
- body.liftAdminUnlocked #liftCalcPanel{border:1px solid #35475b!important;border-radius:14px!important;box-shadow:0 18px 50px #0008!important}
+ body.liftAdminUnlocked #liftCalcPanel{border:1px solid #35475b!important;border-radius:0!important;box-shadow:0 18px 50px #0008!important}
  @media(max-width:700px){body.liftAdminUnlocked #supgoOffersOverlay table{min-width:1050px!important}body.liftAdminUnlocked #supgoOffersOverlay td{padding:7px!important}}
  `;
  document.head.append(style);
@@ -143,17 +143,17 @@ function mountAdminHub(){
  #supgoAdminHub *{box-sizing:border-box}
  #supgoAdminHub .hub-sidebar{width:235px;flex-shrink:0;background:#0e141d;border-right:1px solid #263143;padding:24px 13px;display:flex;flex-direction:column;gap:8px}
  #supgoAdminHub .hub-logo{font-size:21px;font-weight:850;letter-spacing:-.8px;margin:4px 9px 27px}
- #supgoAdminHub .hub-nav{background:transparent;border:0;color:#a5b7d3;text-align:left;padding:13px 15px;border-radius:11px;cursor:pointer;font:600 13px system-ui}
+ #supgoAdminHub .hub-nav{background:transparent;border:0;color:#a5b7d3;text-align:left;padding:13px 15px;border-radius:0;cursor:pointer;font:600 13px system-ui}
  #supgoAdminHub .hub-nav:hover,#supgoAdminHub .hub-nav.active{background:#203127;color:#a5ff53}
  #supgoAdminHub .hub-main{flex:1;overflow:auto;padding:35px clamp(16px,4vw,54px)}
  #supgoAdminHub .hub-eyebrow{font-size:11px;letter-spacing:2px;font-weight:800;color:#a5ff53}
  #supgoAdminHub h1{font-size:clamp(27px,3vw,39px);margin:12px 0 8px;letter-spacing:-1.3px}
  #supgoAdminHub .hub-muted{color:#8da3c2}
  #supgoAdminHub .hub-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(235px,1fr));gap:15px;margin-top:27px}
- #supgoAdminHub .hub-card{background:#121a26;border:1px solid #2a3648;border-radius:15px;padding:21px;min-height:158px}
+ #supgoAdminHub .hub-card{background:#121a26;border:1px solid #2a3648;border-radius:0;padding:21px;min-height:158px}
  #supgoAdminHub .hub-card h3{margin:0 0 10px;font-size:17px}
  #supgoAdminHub .hub-card p{font-size:13px;line-height:1.5;color:#9bb0ca}
- #supgoAdminHub .hub-card button,#supgoAdminHub .hub-close{background:#a5ff53;color:#111;border:0;border-radius:9px;padding:11px 15px;font-weight:750;cursor:pointer}
+ #supgoAdminHub .hub-card button,#supgoAdminHub .hub-close{background:#a5ff53;color:#111;border:0;border-radius:0;padding:11px 15px;font-weight:750;cursor:pointer}
  #supgoAdminHub .hub-top{display:flex;justify-content:space-between;align-items:center;gap:10px}
  #supgoAdminHub .hub-close{background:#1e2938;color:white;border:1px solid #334155}
  #supgoAdminHub .hub-status{margin-top:22px;color:#a5ff53;font-size:12px}
@@ -171,7 +171,7 @@ function mountAdminHub(){
  ['Instagram SEO','Prepara contenido y publicaciones.','lift-ig-seo-launcher'],
  ['Herramientas','Accede a las funciones adicionales del catálogo.','liftAdminToolsMain']
  ];
- root.innerHTML='<aside class="hub-sidebar"><div class="hub-logo">SUPGO<span style="color:#a5ff53">.CONTROL</span></div><button class="hub-nav active" data-hub-home>⌂ Inicio</button>'+tools.map((t,i)=>'<button class="hub-nav" data-hub-tool="'+i+'">'+t[0]+'</button>').join('')+'<div style="margin-top:auto;color:#74849a;font-size:11px;padding:10px">Solo administración</div></aside><main class="hub-main"><div class="hub-top"><span class="hub-eyebrow">TU CENTRO DE OPERACIONES</span><button class="hub-close" id="hubClose">✕ Cerrar</button></div><h1>Dashboard comercial</h1><p class="hub-muted">Tus herramientas internas en un solo lugar, sin alterar el catálogo público.</p><div class="hub-grid">'+tools.map((t,i)=>'<section class="hub-card"><h3>'+t[0]+'</h3><p>'+t[1]+'</p><button data-hub-tool="'+i+'">Abrir herramienta ↗</button></section>').join('')+'</div><p class="hub-status" id="hubStatus">Selecciona una herramienta para trabajar.</p></main>';
+ root.innerHTML='<aside class="hub-sidebar"><div class="hub-logo">SUPGO<span style="color:#a5ff53">.CONTROL</span></div><button class="hub-nav active" data-hub-home>⌂ Inicio</button>'+tools.map((t,i)=>'<button class="hub-nav" data-hub-tool="'+i+'">'+t[0]+'</button>').join('')+'<div style="margin-top:auto;color:#74849a;font-size:11px;padding:10px">Solo administración</div></aside><main class="hub-main"><div class="hub-top"><span class="hub-eyebrow">TU CENTRO DE OPERACIONES</span><button class="hub-close" id="hubClose">✕ Cerrar</button></div><h1>Dashboard comercial</h1><p class="hub-muted">Tus herramientas internas en un solo lugar, sin alterar el catálogo público.</p><div class="hub-grid">'+tools.map((t,i)=>'<section class="hub-card"><h3>'+t[0]+'</h3><p>'+t[1]+'</p><button data-hub-tool="'+i+'">Abrir herramienta</button></section>').join('')+'</div><p class="hub-status" id="hubStatus">Selecciona una herramienta para trabajar.</p></main>';
  document.body.append(root);
  const launcher=document.createElement('button');launcher.id='supgoAdminLaunch';launcher.textContent='⚙';launcher.title='Abrir SUPGO Control';launcher.setAttribute('aria-label','Abrir SUPGO Control');document.body.append(launcher);
  const close=()=>{root.classList.remove('open');document.body.style.overflow=''};

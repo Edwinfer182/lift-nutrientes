@@ -1,7 +1,7 @@
 
 /* FASE 1: tarjetas y detalle inspirados en la versión final de Vitaness */
 .grid{align-items:start!important}
-.liftVitanessCard{position:relative!important;background:#fff!important;border:1px solid #ddd!important;border-radius:13px!important;overflow:hidden!important;transition:.18s ease!important;box-shadow:none!important}
+.liftVitanessCard{position:relative!important;background:#fff!important;border:1px solid #ddd!important;border-radius:0!important;overflow:hidden!important;transition:.18s ease!important;box-shadow:none!important}
 .liftVitanessCard:hover{transform:translateY(-2px)!important;box-shadow:0 8px 24px rgba(0,0,0,.08)!important}
 .liftVitanessCard .pic{height:210px!important;padding:14px!important;border-bottom:0!important;position:relative!important;background:#fff!important}
 .liftVitanessCard .pic img{max-width:100%!important;max-height:100%!important;object-fit:contain!important}
@@ -11,13 +11,13 @@
 .liftCardPresentation{font-size:11px;color:#666;line-height:1.35;min-height:14px;margin-top:-1px}
 .liftCardFlavor{font-size:10px;color:#777;line-height:1.3;min-height:13px}
 .liftVitanessCard .prices{display:grid!important;grid-template-columns:1fr!important;gap:7px!important;margin-top:auto}
-.liftVitanessCard .priceBox{background:#f6f6f6;border-radius:9px;padding:8px}
+.liftVitanessCard .priceBox{background:#f6f6f6;border-radius:0;padding:8px}
 .liftVitanessCard .priceBox small{display:block;color:#777;font-size:10px;margin-bottom:3px}
 .liftVitanessCard .priceBox .price{font-size:16px!important;font-weight:650!important}
 .liftVitanessCard .priceBox .offerPrices{gap:6px!important}
 .cardQuickBuy{display:flex!important;justify-content:flex-end!important;align-items:center!important;padding:4px 12px 12px!important}
 .cardQuickActions{gap:7px!important}
-.cardQuickBuyBtn,.cardShareImageBtn{width:40px!important;height:40px!important;min-width:40px!important;min-height:40px!important;padding:0!important;margin:0!important;border-radius:10px!important;display:grid!important;place-items:center!important;cursor:pointer!important}
+.cardQuickBuyBtn,.cardShareImageBtn{width:40px!important;height:40px!important;min-width:40px!important;min-height:40px!important;padding:0!important;margin:0!important;border-radius:0!important;display:grid!important;place-items:center!important;cursor:pointer!important}
 .cardQuickBuyBtn{border:0!important;background:#111!important;color:#fff!important}
 .cardQuickBuyBtn svg,.cardShareImageBtn svg{width:19px;height:19px;display:block;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round;pointer-events:none}
 .cardShareImageBtn{border:1px solid #dedede!important;background:#fff!important;color:#111!important;box-shadow:0 2px 8px rgba(0,0,0,.06)!important}
@@ -37,7 +37,7 @@
 .liftMonoBrand{margin-top:10px!important}
 .detailShareBelowImage{display:flex;justify-content:flex-start;align-items:center;padding:8px 0 2px}
 .detailShareImageBtn{position:static!important;margin:0!important;box-shadow:none!important}
-.productShareToast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,12px);z-index:999999;background:#111;color:#fff;padding:10px 14px;border-radius:10px;font-size:12px;font-weight:700;opacity:0;pointer-events:none;transition:.18s ease;box-shadow:0 8px 28px rgba(0,0,0,.2)}
+.productShareToast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,12px);z-index:999999;background:#111;color:#fff;padding:10px 14px;border-radius:0;font-size:12px;font-weight:700;opacity:0;pointer-events:none;transition:.18s ease;box-shadow:0 8px 28px rgba(0,0,0,.2)}
 .productShareToast.show{opacity:1;transform:translate(-50%,0)}
 @media(max-width:760px){
  .liftVitanessCard .pic{height:145px!important;padding:10px!important}.liftVitanessCard .body{padding:9px!important;min-height:132px!important}.liftVitanessCard .name{font-size:12px!important;min-height:49px!important}.cardQuickBuy{padding:3px 9px 9px!important}.cardQuickBuyBtn,.cardShareImageBtn{width:36px!important;height:36px!important;min-width:36px!important;min-height:36px!important}.liftCardFav{top:8px;right:8px;width:32px;height:32px}
