@@ -1,0 +1,48 @@
+/* SUPGO · Estilo minimalista
+   Regla: solo llevan recuadro los botones que llevan a algún lugar
+   (Explorar productos, Ver ofertas, Ver todos, Buscar, Comprar...).
+   Textos, números, etiquetas, logos e íconos van sin caja.
+   Se carga al final para ganar a los estilos anteriores. */
+
+/* ---------- Encabezado: íconos sin caja ---------- */
+#supgo-global-header .iconbtn,
+#supgo-global-header .myOrder,
+#supgo-global-header .supgo-account-link,
+#supgo-global-header .supgo-fav-link,
+#supgo-global-header .cartDesktop,
+#supgo-global-header .supgo-menu-btn,
+#supgo-global-header .supgo-v2 .supgo-menu-btn,
+#supgo-global-header .iconbtn:hover,
+#supgo-global-header .myOrder:hover,
+#supgo-global-header .supgo-menu-btn:hover{
+  background:transparent!important;
+  border-color:transparent!important;
+  box-shadow:none!important;
+}
+#supgo-global-header .iconbtn:hover,
+#supgo-global-header .myOrder:hover,
+#supgo-global-header .supgo-menu-btn:hover{color:#c6f432!important}
+#supgo-global-header .brand,
+#supgo-global-header .brand a,
+#supgo-global-header .liftHeaderLogo{background:transparent!important;border:0!important;box-shadow:none!important;outline:0!important}
+/* Contador del carrito: solo el número */
+#supgo-global-header .badge{
+  background:transparent!important;
+  color:#c6f432!important;
+  padding:0!important;
+  box-shadow:none!important;
+  font-weight:700!important;
+}
+
+/* ---------- Tarjetas de producto (todas las páginas) ---------- */
+.pgrid .pcard,
+.pgrid .pcard:hover{border-color:transparent!important;box-shadow:none!important;transform:none!important}
+/* Etiquetas de descuento / envío: solo texto */
+.pgrid .pcard .badge-off,
+.pgrid .pcard .badge-ship{background:transparent!important;box-shadow:none!important;padding:0!important;font-weight:700!important}
+.pgrid .pcard .badge-off{color:#e11d48!important}
+.pgrid .pcard .badge-ship{color:var(--accent,#0f8a47)!important}
+/* Corazón de favoritos: ícono sin círculo */
+.pgrid .pcard .fav{background:transparent!important;box-shadow:none!important}
+/* Cantidad en el botón: número sin cajita */
+.pgrid .pcard .buy .in-cart{background:transparent!important;color:inherit!important;padding:0 0 0 2px!important}

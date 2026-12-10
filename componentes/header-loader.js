@@ -2,6 +2,8 @@
    Nunca copia el HTML al generador ni modifica el index. */
 (function(){
   'use strict';
+  // Estilo minimalista compartido (íconos y etiquetas sin cajas).
+  if(!document.querySelector('link[data-supgo-minimal]')){var mini=document.createElement('link');mini.rel='stylesheet';mini.dataset.supgoMinimal='1';mini.href='/componentes/minimal.css?v=20261210-1';(document.head||document.documentElement).appendChild(mini);}
   if(window.__supgoHeaderMountPromise)return;
   const path='/componentes/';
   const VERSION='20261109-header-pv1';
