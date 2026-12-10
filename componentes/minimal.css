@@ -53,3 +53,11 @@
 
 /* Huecos que quedaban donde había emojis */
 .seo-info-icon:empty,.pi-vol-ico:empty,.empty .icon:empty{display:none!important}
+
+/* ---------- Migas de pan (mismo estilo en todo el sitio) ---------- */
+.supgo-migas{display:flex;flex-wrap:wrap;align-items:center;gap:8px;padding:12px clamp(16px,3vw,48px);font-size:13px;line-height:1.4;color:#777;background:#fff;border-bottom:1px solid #eee}
+.supgo-migas a,.migas a,.seo-breadcrumb a,.g-crumb a{color:#555!important;text-decoration:none!important}
+.supgo-migas a:hover,.migas a:hover,.seo-breadcrumb a:hover,.g-crumb a:hover{color:#111!important;text-decoration:underline!important}
+.supgo-migas [aria-current],.migas [aria-current],.seo-breadcrumb-current{color:#111!important;font-weight:600!important}
+.supgo-migas .sep{color:#bbb}
+.migas,.seo-breadcrumb,.g-crumb{font-size:13px!important;color:#777!important;background:transparent!important;border:0!important;padding-left:0!important;box-shadow:none!important}

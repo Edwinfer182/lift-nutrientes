@@ -3,7 +3,8 @@
 (function(){
   'use strict';
   // Estilo minimalista compartido (íconos y etiquetas sin cajas).
-  if(!document.querySelector('link[data-supgo-minimal]')){var mini=document.createElement('link');mini.rel='stylesheet';mini.dataset.supgoMinimal='1';mini.href='/componentes/minimal.css?v=20261210-4';(document.head||document.documentElement).appendChild(mini);}
+  if(!document.querySelector('link[data-supgo-minimal]')){var mini=document.createElement('link');mini.rel='stylesheet';mini.dataset.supgoMinimal='1';mini.href='/componentes/minimal.css?v=20261210-5';(document.head||document.documentElement).appendChild(mini);}
+  if(!document.querySelector('script[data-supgo-migas]')){var mg=document.createElement('script');mg.src='/componentes/migas.js?v=20261210-1';mg.defer=true;mg.dataset.supgoMigas='1';(document.head||document.documentElement).appendChild(mg);}
   if(window.__supgoHeaderMountPromise)return;
   const path='/componentes/';
   const VERSION='20261210-header-min';
