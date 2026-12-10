@@ -1,4 +1,4 @@
-/* SUPGO · Distintivo "⚡ Disponible ya" para productos con pago directo
+/* SUPGO · Distintivo "Disponible ya" para productos con pago directo
    (no requieren confirmar disponibilidad: el cliente paga al hacer el pedido).
    Funciona en el inicio, listados, búsqueda, favoritos y fichas de producto. */
 (function(){
@@ -29,7 +29,7 @@ function badgeCards(root){
     var card=b.closest('article,.pcard,.product');if(!card)return;
     var media=card.querySelector('.product-media')||card.querySelector('.product-photo');if(!media||media.querySelector('.supgo-pd'))return;
     if(getComputedStyle(media).position==='static')media.style.position='relative';
-    var t=document.createElement('span');t.className='supgo-pd';t.textContent='⚡ Disponible ya';t.title='Disponible para pago inmediato';media.appendChild(t);
+    var t=document.createElement('span');t.className='supgo-pd';t.textContent='Disponible ya';t.title='Disponible para pago inmediato';media.appendChild(t);
   });
 }
 function productPageId(){
@@ -42,7 +42,7 @@ function productNote(){
   var id=productPageId();if(!id||!ids.has(id)||document.querySelector('.supgo-pd-note'))return;
   var actions=document.getElementById('add').closest('.actions')||document.getElementById('add').parentNode;
   var n=document.createElement('div');n.className='supgo-pd-note';
-  n.innerHTML='<span style="font-size:18px">⚡</span><div><b>Disponible ya</b>Pagas al hacer el pedido, sin esperar confirmación, y lo despachamos más rápido.</div>';
+  n.innerHTML='<span style="font-size:18px"></span><div><b>Disponible ya</b>Pagas al hacer el pedido, sin esperar confirmación, y lo despachamos más rápido.</div>';
   actions.parentNode.insertBefore(n,actions.nextSibling);
 }
 function run(){

@@ -264,7 +264,7 @@ def template(kind, title, url_slug, count, image_url='', items=(), related=()):
 <link rel="stylesheet" href="/paginas/supgo-pages.css?v={ASSET_V}"><style>{LIST_STYLE}</style></head>
 <body data-page="{kind}" data-slug="{escape(url_slug, quote=True)}">
 <header class="topbar"><div class="topinner"><a class="logo" href="/">SUPGO</a>
-<nav class="nav"><a href="/categorias/">Categorías</a><a href="/laboratorios/">Laboratorios</a><a href="/buscar/">Buscar</a><a href="/favoritos/">♡ Favoritos</a><a href="/carrito/">🛒 <span id="cartcount">0</span></a><a href="/mi-pedido/">Mi pedido</a></nav></div></header>
+<nav class="nav"><a href="/categorias/">Categorías</a><a href="/laboratorios/">Laboratorios</a><a href="/buscar/">Buscar</a><a href="/favoritos/">♡ Favoritos</a><a href="/carrito/">Carrito <span id="cartcount">0</span></a><a href="/mi-pedido/">Mi pedido</a></nav></div></header>
 <main class="site"><h1>{h1}</h1><p class="muted">{escape(intro)}</p>\n{extra_content}{related_html}{guides_block(kind, url_slug)}
 <div class="toolbar"><label for="sort">Ordenar:</label><select id="sort" onchange="window.supgoPages?.render()"><option value="">Nombre</option><option value="asc">Menor precio</option><option value="desc">Mayor precio</option></select></div>
 <div id="content"><p class="loading">Cargando {count} productos…</p>{product_list(items, kind == "categoria")}</div>{after_content}</main>
@@ -285,7 +285,7 @@ def page_shell(title, description, canonical, body):
 <link rel="stylesheet" href="/paginas/supgo-pages.css?v={ASSET_V}"><style>{LIST_STYLE}</style></head>
 <body data-page="listado-estatico">
 <header class="topbar"><div class="topinner"><a class="logo" href="/">SUPGO</a>
-<nav class="nav"><a href="/categorias/">Categorías</a><a href="/laboratorios/">Laboratorios</a><a href="/buscar/">Buscar</a><a href="/ofertas/">Ofertas</a><a href="/carrito/">🛒 Carrito</a></nav></div></header>
+<nav class="nav"><a href="/categorias/">Categorías</a><a href="/laboratorios/">Laboratorios</a><a href="/buscar/">Buscar</a><a href="/ofertas/">Ofertas</a><a href="/carrito/">Carrito</a></nav></div></header>
 <main class="site">{body}</main></body></html>
 """
 

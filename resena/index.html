@@ -95,17 +95,17 @@ async function send(){
   try{
     await api({action:'submit',resenas,nombre_publico:$('nombre').value.trim(),autoriza:$('auth').checked});
     window.scrollTo(0,0);
-    msg('🙌','¡Gracias por tu opinión!','La revisamos y la publicamos en la página del producto en los próximos días.',{href:'/',label:'Volver a la tienda'});
+    msg('','¡Gracias por tu opinión!','La revisamos y la publicamos en la página del producto en los próximos días.',{href:'/',label:'Volver a la tienda'});
   }catch(e){$('err').textContent=e.message;b.disabled=false;b.textContent='Enviar mi opinión'}
 }
 async function load(){
-  if(!pedido||token.length<16)return msg('🔗','Enlace incompleto','Abre de nuevo el enlace que te enviamos por correo o WhatsApp.');
+  if(!pedido||token.length<16)return msg('','Enlace incompleto','Abre de nuevo el enlace que te enviamos por correo o WhatsApp.');
   try{
     data=await api({action:'view'});
-    if(!data.pedido.listo)return msg('📦','Tu pedido aún no ha sido entregado','Podrás calificarlo cuando lo recibas.',{href:'/?pedido='+pedido+'&token='+encodeURIComponent(token),label:'Ver mi pedido'});
-    if(!data.items.length)return msg('📦','Este pedido no tiene productos para calificar','');
+    if(!data.pedido.listo)return msg('','Tu pedido aún no ha sido entregado','Podrás calificarlo cuando lo recibas.',{href:'/?pedido='+pedido+'&token='+encodeURIComponent(token),label:'Ver mi pedido'});
+    if(!data.items.length)return msg('','Este pedido no tiene productos para calificar','');
     render();
-  }catch(e){msg('⚠️','No pudimos abrir tu pedido',e.message)}
+  }catch(e){msg('','No pudimos abrir tu pedido',e.message)}
 }
 load();
 })();

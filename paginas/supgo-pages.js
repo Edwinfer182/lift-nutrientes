@@ -174,7 +174,7 @@ if(meta.childNodes.length)info.append(meta);
 if(active&&page==='ofertas'){
  const details=document.createElement('div');details.className='offer-card-extras';
  if(Number.isFinite(end)){const date=document.createElement('span');date.className='offer-card-date';date.textContent='Hasta el '+new Intl.DateTimeFormat('es-CO',{day:'numeric',month:'short',timeZone:'America/Bogota'}).format(new Date(end));details.append(date)}
- if(offer.gift){const giftProduct=state.rows.find(p=>String(p.id)===String(offer.giftProductId));const giftName=String(offer.giftName||(giftProduct?name(giftProduct):'')).trim();if(giftName){const gift=document.createElement('div');gift.className='offer-card-gift';if(giftProduct&&image(giftProduct)){const img=document.createElement('img');img.src=image(giftProduct);img.alt='';img.loading='lazy';gift.append(img)}const label=document.createElement('span');const qtyGift=Math.max(1,Number(offer.giftQty)||1);label.textContent='🎁 Regalo: '+(qtyGift>1?qtyGift+' × ':'')+giftName;gift.append(label);details.append(gift)}}
+ if(offer.gift){const giftProduct=state.rows.find(p=>String(p.id)===String(offer.giftProductId));const giftName=String(offer.giftName||(giftProduct?name(giftProduct):'')).trim();if(giftName){const gift=document.createElement('div');gift.className='offer-card-gift';if(giftProduct&&image(giftProduct)){const img=document.createElement('img');img.src=image(giftProduct);img.alt='';img.loading='lazy';gift.append(img)}const label=document.createElement('span');const qtyGift=Math.max(1,Number(offer.giftQty)||1);label.textContent='Regalo: '+(qtyGift>1?qtyGift+' × ':'')+giftName;gift.append(label);details.append(gift)}}
  if(details.childNodes.length)info.append(details);
 }
 const actions=document.createElement('div');actions.className='actions';
@@ -205,7 +205,7 @@ function favBar(rows,shared){
  const mk=(label,cls,fn)=>{const b=document.createElement('button');b.type='button';b.className='fav-act '+cls;b.innerHTML=label;b.onclick=()=>fn(b);bar.append(b);return b};
  if(shared){
   const mine=favorites(),missing=rows.filter(r=>!mine.has(String(r.id)));
-  mk('🛒 Agregar todo al carrito','dark',()=>{const n=addAllToCart(rows);favToast(n?(n===1?'Se agregó 1 producto al carrito':'Se agregaron '+n+' productos al carrito'):'Estos productos se consultan por WhatsApp')});
+  mk('Agregar todo al carrito','dark',()=>{const n=addAllToCart(rows);favToast(n?(n===1?'Se agregó 1 producto al carrito':'Se agregaron '+n+' productos al carrito'):'Estos productos se consultan por WhatsApp')});
   mk(missing.length?'♡ Guardar en mis favoritos':'✓ Ya están en tus favoritos','',b=>{const f=favorites();rows.forEach(r=>f.add(String(r.id)));save('liftFavoritesV1',[...f].map(Number));render();favToast('Guardados en tus favoritos')});
   const own=document.createElement('a');own.className='fav-link';own.href='/favoritos/';own.textContent='Ver mis favoritos';bar.append(own);
  }else{
@@ -215,7 +215,7 @@ function favBar(rows,shared){
    favToast(await copyText(url)?'Enlace copiado. Pégalo en WhatsApp o donde quieras.':url);
   });
   const wa=document.createElement('a');wa.className='fav-act wa';wa.target='_blank';wa.rel='noopener';wa.href='https://wa.me/?text='+encodeURIComponent('Mira mi lista de favoritos en SUPGO: https://supgo.co/favoritos/?lista='+rows.map(r=>r.id).join(','));wa.textContent='Enviar por WhatsApp';bar.append(wa);
-  if(state.canCreate)mk('☑ Enviar selección','',b=>createSelection(rows,b));
+  if(state.canCreate)mk('Enviar selección','',b=>createSelection(rows,b));
  }
  root.prepend(bar);
 }

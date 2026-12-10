@@ -238,7 +238,7 @@ function renderCoupons(){
         <span class="pill">${discount}</span>
         <span class="pill">Mín. ${money(c.min_subtotal)}</span>
         <span class="pill">${scope}</span>
-        ${c.assigned_phone?`<span class="pill">📱 ${esc(c.assigned_phone)}</span>`:''}
+        ${c.assigned_phone?`<span class="pill">${esc(c.assigned_phone)}</span>`:''}
         <span class="pill">Usos ${c.used_count}${c.max_total_uses?'/'+c.max_total_uses:''}</span>
         <span class="pill">Vence ${dateText(c.expires_at)}</span>
       </div>

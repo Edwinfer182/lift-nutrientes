@@ -181,3 +181,12 @@ body[data-page="laboratorio"] .supgo-lab-heading-logo{height:44px;max-width:160p
 .coleccion-info p{margin:0 0 8px}
 .coleccion-info ul{margin:0 0 8px;padding-left:18px}
 .coleccion-info a{text-decoration:underline;text-underline-offset:2px}
+
+/* ===== Colecciones a ancho completo ===== */
+body:is([data-page="categoria"],[data-page="categorias"],[data-page="laboratorio"],[data-page="laboratorios"],[data-page="ofertas"],[data-page="buscar"],[data-page="favoritos"],[data-page="seleccion"]) .site{max-width:none!important;padding-left:clamp(16px,3vw,48px)!important;padding-right:clamp(16px,3vw,48px)!important}
+body:is([data-page="categoria"],[data-page="categorias"],[data-page="laboratorio"],[data-page="laboratorios"],[data-page="ofertas"],[data-page="buscar"],[data-page="favoritos"],[data-page="seleccion"]) .topinner{max-width:none!important;padding-left:clamp(16px,3vw,48px)!important;padding-right:clamp(16px,3vw,48px)!important}
+body:is([data-page="categoria"],[data-page="laboratorio"]) .coleccion-info{max-width:none!important}
+/* En pantallas anchas caben más productos por fila en vez de tarjetas gigantes */
+@media(min-width:1200px){
+  body:is([data-page="categoria"],[data-page="laboratorio"],[data-page="ofertas"],[data-page="buscar"],[data-page="favoritos"],[data-page="seleccion"]) .pgrid{grid-template-columns:repeat(auto-fill,minmax(230px,1fr))!important}
+}

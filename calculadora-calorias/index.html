@@ -160,9 +160,9 @@ details.more summary::before{content:"+ "}details.more[open] summary::before{con
   <div class="field">
     <span class="label">Objetivo</span>
     <div class="seg" role="radiogroup">
-      <input type="radio" name="objetivo" id="ob-b" value="bajar"><label for="ob-b">🔥 Bajar<small>déficit</small></label>
-      <input type="radio" name="objetivo" id="ob-m" value="mantener"><label for="ob-m">⚖️ Mantener<small>mismo peso</small></label>
-      <input type="radio" name="objetivo" id="ob-g" value="ganar" checked><label for="ob-g">💪 Ganar masa<small>superávit</small></label>
+      <input type="radio" name="objetivo" id="ob-b" value="bajar"><label for="ob-b">Bajar<small>déficit</small></label>
+      <input type="radio" name="objetivo" id="ob-m" value="mantener"><label for="ob-m">Mantener<small>mismo peso</small></label>
+      <input type="radio" name="objetivo" id="ob-g" value="ganar" checked><label for="ob-g">Ganar masa<small>superávit</small></label>
     </div>
   </div>
   <div class="field" id="ritmoBox">
@@ -334,7 +334,7 @@ function show(d,scroll){
   $('mPk').textContent=fmt(kp)+' kcal · '+Math.round(kp/tot*100)+'%';$('mCk').textContent=fmt(kc)+' kcal · '+Math.round(kc/tot*100)+'%';$('mGk').textContent=fmt(kg)+' kcal · '+Math.round(kg/tot*100)+'%';
   $('mPb').style.width=(kp/tot*100)+'%';$('mCb').style.width=(kc/tot*100)+'%';$('mGb').style.width=(kg/tot*100)+'%';
   var n=p.calorias>=3000?5:4;
-  $('meals').innerHTML='<span>🍽️ En '+n+' comidas: <b>~'+fmt(p.calorias/n)+' kcal</b> y <b>'+Math.round(p.proteina_g/n)+' g</b> de proteína cada una</span><span>💧 Agua: <b>'+(Math.round(d.peso*.035*10)/10).toLocaleString('es-CO')+' L</b> al día</span>';
+  $('meals').innerHTML='<span>En '+n+' comidas: <b>~'+fmt(p.calorias/n)+' kcal</b> y <b>'+Math.round(p.proteina_g/n)+' g</b> de proteína cada una</span><span>Agua: <b>'+(Math.round(d.peso*.035*10)/10).toLocaleString('es-CO')+' L</b> al día</span>';
   products(d,p);
   $('result').hidden=false;
   paintSave();
@@ -415,23 +415,23 @@ function load(){
 }
 function render(j){
   state=j;paintSave();
-  (j.avisos||[]).forEach(function(a,i){setTimeout(function(){toast('🎉 '+a)},i*2600)});
+  (j.avisos||[]).forEach(function(a,i){setTimeout(function(){toast(''+a)},i*2600)});
   var n=(j.cuenta.nombre||'').split(/\s+/)[0];
   $('helloName').textContent=n?'Tu progreso, '+n:'Tu progreso';
   var regs=j.registros||[],m=j.meta,saldo=j.puntos.saldo,ult=regs[0];
   var h='';
   h+='<div class="stats"><div class="stat dark"><small>Puntos SUPGO</small><div class="n">'+fmt(saldo)+'</div><small>'+nextLevel(saldo,j.niveles)+'</small></div>'
     +'<div class="stat"><small>Peso actual</small><div class="n">'+(ult?String(ult.peso_kg).replace('.',',')+'<span style="font-size:14px"> kg</span>':'—')+'</div><small>'+(ult?fdate(ult.fecha):'Sin registros')+'</small></div>'
-    +'<div class="stat"><small>Racha</small><div class="n">'+j.racha+'<span style="font-size:14px"> sem</span></div><small>'+(j.racha?'¡Sigue así! 🔥':'Registra tu peso')+'</small></div></div>';
+    +'<div class="stat"><small>Racha</small><div class="n">'+j.racha+'<span style="font-size:14px"> sem</span></div><small>'+(j.racha?'¡Sigue así! ':'Registra tu peso')+'</small></div></div>';
   // Meta
   if(m){
     var ini=Number(m.peso_inicial),meta=Number(m.peso_meta),act=ult?ult.peso_kg:ini;
     var pct=m.objetivo==='mantener'?100:Math.max(0,Math.min(100,(act-ini)/(meta-ini)*100));
     var dif=Math.round((act-ini)*10)/10;
-    h+='<div class="card goal"><div style="display:flex;justify-content:space-between;gap:10px;align-items:flex-start"><div><h2 style="margin:0">'+(m.objetivo==='ganar'?'💪 Meta: llegar a '+String(meta).replace('.',',')+' kg':m.objetivo==='bajar'?'🔥 Meta: bajar a '+String(meta).replace('.',',')+' kg':'⚖️ Meta: mantener '+String(meta).replace('.',',')+' kg')+'</h2><small style="color:var(--muted)">Desde el '+fdate(m.created_at)+(m.fecha_limite?' · hasta el '+fdate(m.fecha_limite):'')+'</small></div><button class="link" type="button" id="cancelMeta">Cancelar</button></div>';
+    h+='<div class="card goal"><div style="display:flex;justify-content:space-between;gap:10px;align-items:flex-start"><div><h2 style="margin:0">'+(m.objetivo==='ganar'?'Meta: llegar a '+String(meta).replace('.',',')+' kg':m.objetivo==='bajar'?'Meta: bajar a '+String(meta).replace('.',',')+' kg':'Meta: mantener '+String(meta).replace('.',',')+' kg')+'</h2><small style="color:var(--muted)">Desde el '+fdate(m.created_at)+(m.fecha_limite?' · hasta el '+fdate(m.fecha_limite):'')+'</small></div><button class="link" type="button" id="cancelMeta">Cancelar</button></div>';
     if(m.objetivo!=='mantener')h+='<div class="track"><i style="width:'+pct+'%"></i></div><div class="ends"><span>Inicio <b>'+String(ini).replace('.',',')+' kg</b></span><span><b>'+(dif>0?'+':'')+String(dif).replace('.',',')+' kg</b> · '+Math.round(pct)+'%</span><span>Meta <b>'+String(meta).replace('.',',')+' kg</b></span></div>';
     else h+='<p style="font-size:13px;color:var(--muted);margin:10px 0 0">Mantente a ±1,5 kg durante 4 semanas con registros para cumplirla. Vas '+(dif>0?'+':'')+String(dif).replace('.',',')+' kg.</p>';
-    h+='<div class="chips"><span class="chip">🔥 <b>'+fmt(m.calorias)+'</b> kcal</span><span class="chip">🥩 '+m.proteina_g+' g proteína</span><span class="chip">🍚 '+m.carbos_g+' g carbos</span><span class="chip">🥑 '+m.grasa_g+' g grasas</span></div></div>';
+    h+='<div class="chips"><span class="chip"><b>'+fmt(m.calorias)+'</b> kcal</span><span class="chip">'+m.proteina_g+' g proteína</span><span class="chip">'+m.carbos_g+' g carbos</span><span class="chip">'+m.grasa_g+' g grasas</span></div></div>';
   }else{
     h+='<div class="card empty">Aún no tienes una meta activa. Calcula arriba y toca <b>Guardar mi meta</b>.</div>';
   }

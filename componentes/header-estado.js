@@ -100,7 +100,7 @@ function favCount(){try{var x=JSON.parse(localStorage.getItem('liftFavoritesV1')
 function burst(btn){
   var r=btn.getBoundingClientRect(),cx=r.left+r.width/2,cy=r.top+r.height/2;
   for(var i=0;i<6;i++){
-    var h=document.createElement('span');h.className='supgo-mini-heart';h.textContent='❤';
+    var h=document.createElement('span');h.className='supgo-mini-heart';h.textContent='♥';
     var a=(Math.PI*2/6)*i-Math.PI/2,d=26+Math.random()*14;
     h.style.left=(cx-7)+'px';h.style.top=(cy-7)+'px';h.style.setProperty('--dx',Math.cos(a)*d+'px');h.style.setProperty('--dy',Math.sin(a)*d+'px');
     document.body.appendChild(h);setTimeout(function(n){return function(){n.remove()}}(h),850);

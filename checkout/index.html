@@ -359,9 +359,9 @@ details.coupon[open] summary::after{content:"−"}
         <div class="totals" id="totals"></div>
         <div id="shipTip"></div>
         <ul class="trust">
-          <li>🚚 <span><b>Medellín:</b> pedidos confirmados antes de las 2:00 p. m. pueden salir el mismo día hábil.</span></li>
-          <li>📦 <span><b>Resto del país:</b> 1 día hábil a ciudades principales y 2 a 3 días a otras zonas.</span></li>
-          <li>💳 <span>Paga en línea con tarjeta, PSE, Nequi o por transferencia.</span></li>
+          <li><span><b>Medellín:</b> pedidos confirmados antes de las 2:00 p. m. pueden salir el mismo día hábil.</span></li>
+          <li><span><b>Resto del país:</b> 1 día hábil a ciudades principales y 2 a 3 días a otras zonas.</span></li>
+          <li><span>Paga en línea con tarjeta, PSE, Nequi o por transferencia.</span></li>
         </ul>
       </div>
     </aside>
@@ -741,7 +741,7 @@ function bind(){
   window.addEventListener('storage',function(e){if(e.key===CART){buildLines();render()}});
   [].forEach.call(document.querySelectorAll('input[name="pago"]'),function(r){r.addEventListener('change',renderPay)});
   $('payCard').addEventListener('click',function(e){var b=e.target.closest('button[data-copy]');if(!b)return;e.preventDefault();var v=b.getAttribute('data-copy');copyText(v==='total'?String(Math.round(total())):v,b)});
-  $('proof').addEventListener('change',function(){var f=this.files[0];$('pickLabel').classList.toggle('has',!!f);$('pickText').textContent=f?'✓ '+(f.name.length>34?f.name.slice(0,31)+'…':f.name)+' · cambiar':'📎 Adjuntar comprobante (opcional)'});
+  $('proof').addEventListener('change',function(){var f=this.files[0];$('pickLabel').classList.toggle('has',!!f);$('pickText').textContent=f?'✓ '+(f.name.length>34?f.name.slice(0,31)+'…':f.name)+' · cambiar':'Adjuntar comprobante (opcional)'});
 }
 /* ---------- Cuenta del cliente ---------- */
 var account=null;

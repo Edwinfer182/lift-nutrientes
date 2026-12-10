@@ -112,8 +112,8 @@ body{margin:0;background:#fafaf8;color:var(--ink);font:15px/1.5 system-ui,-apple
       <a class="cta" href="/checkout/" id="go">Continuar con el pedido</a>
       <a class="keep" href="/">← Seguir comprando</a>
       <ul class="trust">
-        <li>🔒 Compra segura: eliges cómo pagar al finalizar.</li>
-        <li>💳 Paga en línea con tarjeta, PSE, Nequi o por transferencia.</li>
+        <li>Compra segura: eliges cómo pagar al finalizar.</li>
+        <li>Paga en línea con tarjeta, PSE, Nequi o por transferencia.</li>
       </ul>
     </aside>
   </div>
@@ -187,7 +187,7 @@ function toast(){
 function render(){
   if(!state.lines.length){
     $('lead').hidden=true;
-    $('grid').outerHTML='<div class="empty" id="grid"><div class="icon">🛒</div><h2>Tu carrito está vacío</h2><p class="lead" style="margin:0">Encuentra proteínas, creatinas y más con envío a toda Colombia.</p><div class="links"><a class="main" href="/">Ver productos</a><a href="/ofertas/">Ofertas</a><a href="/categorias/">Categorías</a></div></div>';
+    $('grid').outerHTML='<div class="empty" id="grid"><div class="icon"></div><h2>Tu carrito está vacío</h2><p class="lead" style="margin:0">Encuentra proteínas, creatinas y más con envío a toda Colombia.</p><div class="links"><a class="main" href="/">Ver productos</a><a href="/ofertas/">Ofertas</a><a href="/categorias/">Categorías</a></div></div>';
     $('sticky').hidden=true;return;
   }
   var q=units(),s=subtotal(),sv=savings();

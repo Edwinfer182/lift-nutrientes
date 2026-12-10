@@ -491,7 +491,7 @@
       st.textContent = '.pi-vol{display:flex;align-items:center;gap:10px;margin:10px 0 4px;padding:10px 12px;border:1px dashed #a3c94a;border-radius:0;background:#fbfef3;font-family:system-ui,-apple-system,Roboto,Helvetica,Arial,sans-serif}.pi-vol-ico{width:34px;height:34px;flex:none;display:grid;place-items:center;border-radius:0;background:#c6f432;font-size:16px}.pi-vol-t{flex:1;min-width:0;font-size:12.5px;line-height:1.35;color:#374151}.pi-vol-t b{color:#111}.pi-vol-tiers{display:flex;gap:6px;flex:none}.pi-vol-tiers span{display:grid;text-align:center;border-radius:0;background:#fff;border:1px solid #e3eccb;padding:4px 8px;font-size:10.5px;color:#4b5563;line-height:1.2}.pi-vol-tiers span b{font-size:15px;color:#111}.pi-vol-tiers span.hot{background:#111;border-color:#111;color:#d9dcd9}.pi-vol-tiers span.hot b{color:#c6f432}@media(max-width:420px){.pi-vol{flex-wrap:wrap}.pi-vol-tiers{width:100%}.pi-vol-tiers span{flex:1}}';
       document.head.appendChild(st);
     }
-    return '<div class="pi-vol" role="note"><span class="pi-vol-ico" aria-hidden="true">🛒</span><div class="pi-vol-t"><b>Lleva más y ahorra</b><br>Mezcla los productos que quieras. El descuento se aplica solo en el carrito.</div><div class="pi-vol-tiers"><span><b>3%</b>3 productos</span><span class="hot"><b>7%</b>6 productos</span></div></div>';
+    return '<div class="pi-vol" role="note"><span class="pi-vol-ico" aria-hidden="true"></span><div class="pi-vol-t"><b>Lleva más y ahorra</b><br>Mezcla los productos que quieras. El descuento se aplica solo en el carrito.</div><div class="pi-vol-tiers"><span><b>3%</b>3 productos</span><span class="hot"><b>7%</b>6 productos</span></div></div>';
   }
   /* Compra, envíos y pagos (reemplaza la pieza estática con emojis). */
   var ICO = {
