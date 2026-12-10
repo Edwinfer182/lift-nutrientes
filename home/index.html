@@ -246,7 +246,7 @@ body{-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
 </section>
 </main>
 <script defer src="/componentes/header-loader.js?v=20261022-unificado"></script>
-<script defer src="/home/home.js?v=20261109-pv1"></script>
+<script defer src="/home/home.js?v=20261210-marcas"></script>
 <script defer src="/home/efectos.js?v=20261103-1"></script>
 <style id="supgo-minimal-home">
 /* ---------- Portada ---------- */
@@ -342,5 +342,10 @@ main>section.vol-banner{margin:0!important;padding:0!important}
 /* Bloque "Tienda aliada": ancho completo, sin caja */
 main>section[aria-label="Tienda aliada de suplementos"]{max-width:none!important;margin:30px 0 0!important;border:0!important;border-top:1px solid #e6e6e6!important;background:#fff!important}
 .footer{padding-left:clamp(16px,3vw,48px)!important;padding-right:clamp(16px,3vw,48px)!important}
+
+/* Carrusel de marcas: siempre en movimiento (se pausa al pasar el mouse) */
+.brands.marquee{overflow:hidden!important}
+.brands.marquee .brand-track{animation:supgo-marcas var(--dur,40s) linear infinite!important}
+.brands.marquee:hover .brand-track,.brands.marquee.paused .brand-track{animation-play-state:paused!important}
 </style>
 </body></html>
