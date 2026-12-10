@@ -80,3 +80,15 @@
 .product-gallery .product-share-btn svg{width:18px!important;height:18px!important}
 /* Galería sin marco */
 .product-card .product-gallery,.product-card .product-media{border:0!important;box-shadow:none!important;background:transparent!important}
+
+/* Ficha: "Más de esta categoría" y "Guías de compra" de borde a borde */
+body:has(.pi-related){overflow-x:clip}
+.product-page .pi-related,
+.product-page .pi-guides{
+  width:100vw!important;max-width:100vw!important;
+  margin-left:calc(50% - 50vw)!important;margin-right:calc(50% - 50vw)!important;
+  padding-left:clamp(16px,3vw,48px)!important;padding-right:clamp(16px,3vw,48px)!important;
+  box-sizing:border-box!important;
+}
+/* Más productos por fila en vez de tarjetas grandes, sin recuadro */
+.product-page .pi-related .rel-card{flex:0 0 clamp(160px,13vw,230px)!important;border-color:transparent!important;box-shadow:none!important}
