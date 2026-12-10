@@ -61,3 +61,22 @@
 .supgo-migas [aria-current],.migas [aria-current],.seo-breadcrumb-current{color:#111!important;font-weight:600!important}
 .supgo-migas .sep{color:#bbb}
 .migas,.seo-breadcrumb,.g-crumb{font-size:13px!important;color:#777!important;background:transparent!important;border:0!important;padding-left:0!important;box-shadow:none!important}
+
+/* ---------- Ficha de producto: solo lo esencial ----------
+   Queda: migas, fotos, marca, nombre, precio, sabores, cantidad,
+   Agregar al carrito, favoritos, logos de pago, descripción,
+   reseñas y productos relacionados. */
+.product-info .pi-tags,            /* etiqueta "Categoría ..." (ya está en las migas) */
+.product-info .pp-t,               /* "Paga con tarjeta de crédito..." (los logos lo dicen) */
+.product-info .sg-info,            /* Compra con confianza / Envíos / Pagos seguros */
+.seo-buy-assurance,
+.product-info .pi-ship,            /* recuadro verde de envío gratis */
+.product-info .pi-vol,             /* "Lleva más y ahorra" */
+.product-info .pi-guides,          /* enlaces a guías */
+.product-info .pi-offer-meta,
+.product-gallery .zoom-hint{display:none!important}
+/* Compartir: solo el ícono */
+.product-gallery .product-share-btn{font-size:0!important;gap:0!important;padding:8px!important;background:transparent!important;border:0!important;box-shadow:none!important}
+.product-gallery .product-share-btn svg{width:18px!important;height:18px!important}
+/* Galería sin marco */
+.product-card .product-gallery,.product-card .product-media{border:0!important;box-shadow:none!important;background:transparent!important}
