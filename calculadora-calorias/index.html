@@ -349,7 +349,7 @@ function products(d,p){
   if(d.objetivo==='bajar')list.push({h:'/categorias/proteinas-iso/',t:'Proteína aislada (ISO)',s:'Más proteína con menos calorías: ideal para cuidar tu músculo en el déficit.'});
   list.push({h:'/categorias/creatinas/',t:'Creatina',s:d.objetivo==='bajar'?'Te ayuda a mantener la fuerza mientras bajas de peso. 3 a 5 g al día.':'La más estudiada para ganar fuerza y músculo. 3 a 5 g al día.'});
   if(list.length<3)list.push({h:'/categorias/vitaminas-y-minerales/',t:'Vitaminas y minerales',s:'Para cubrir lo que a veces falta en la dieta.'});
-  $('prods').innerHTML=list.map(function(x){return '<a class="prod" href="'+x.h+'"><b>'+x.t+'</b><small>'+esc(x.s)+'</small><span class="go">Ver productos →</span></a>'}).join('');
+  $('prods').innerHTML=list.map(function(x){return '<a class="prod" href="'+x.h+'"><b>'+x.t+'</b><small>'+esc(x.s)+'</small><span class="go">Ver productos</span></a>'}).join('');
 }
 $('calc').addEventListener('submit',function(e){
   e.preventDefault();var d=readForm(),err=validate(d);$('calcMsg').textContent=err;if(err){$('result').hidden=true;return}show(d,true);

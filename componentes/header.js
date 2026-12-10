@@ -133,7 +133,7 @@ function suggest(){
   else if(regular>0){const now=document.createElement('strong');now.className='is-regular';now.textContent=money(regular);price.append(now)}
   content.append(price);a.append(content);results.append(a);
  }
- if(total){const all=document.createElement('a');all.className='supgo-search-item supgo-search-all';all.href='/buscar/?q='+encodeURIComponent(raw);all.setAttribute('role','option');all.textContent=total>products.length?'Ver los '+total+' resultados para “'+raw+'” →':'Ver resultados para “'+raw+'” →';results.append(all)}
+ if(total){const all=document.createElement('a');all.className='supgo-search-item supgo-search-all';all.href='/buscar/?q='+encodeURIComponent(raw);all.setAttribute('role','option');all.textContent=total>products.length?'Ver los '+total+' resultados para “'+raw+'”':'Ver resultados para “'+raw+'”';results.append(all)}
  else if(!groups.length){const d=note('No encontramos “'+raw+'”.','is-empty');const wa=document.createElement('a');wa.className='supgo-search-wa';wa.href='https://wa.me/573137380766?text='+encodeURIComponent('Hola, ¿tienen '+raw+'?');wa.target='_blank';wa.rel='noopener';wa.textContent='Pregúntanos por WhatsApp';d.append(document.createElement('br'),wa)}
  results.hidden=!results.childElementCount;search.setAttribute('aria-expanded',String(!results.hidden));
  if(!results.hidden)results.style.setProperty('--supgo-sr-top',Math.round(search.getBoundingClientRect().bottom+6)+'px');

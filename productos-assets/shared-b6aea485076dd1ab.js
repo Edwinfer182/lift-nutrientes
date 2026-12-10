@@ -16,7 +16,7 @@
      const current=stages[idx]||'Pedido', next=stages[idx+1]||'Completado';
      const flow=document.createElement('div');
      flow.className='liftNextFlow';
-     flow.innerHTML=`<div><small>ESTÁ PASANDO</small><b>${current}</b></div><div class="liftNextArrow">→</div><div><small>DESPUÉS</small><b>${next}</b></div>`;
+     flow.innerHTML=`<div><small>ESTÁ PASANDO</small><b>${current}</b></div><div class="liftNextArrow"></div><div><small>DESPUÉS</small><b>${next}</b></div>`;
      card.appendChild(flow);
    }
    return r;

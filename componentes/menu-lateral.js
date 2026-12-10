@@ -108,7 +108,7 @@ function render(){
  var html=
  '<div class="supgo-side-head"><strong>'+(logo?'<img src="'+esc(logo)+'" alt="">':'')+'MENÚ</strong><button type="button" class="supgo-side-x" aria-label="Cerrar menú">×</button></div>'+
  '<div class="supgo-side-body">'+
-  '<button type="button" class="supgo-row lead" data-act="cart"><span>Ver mi carrito</span><span class="r"><span class="n">'+esc(cartN)+'</span><span class="ar">→</span></span></button>'+
+  '<button type="button" class="supgo-row lead" data-act="cart"><span>Ver mi carrito</span><span class="r"><span class="n">'+esc(cartN)+'</span><span class="ar"></span></span></button>'+
   '<a class="supgo-row'+(/^\/(home\/?)?$/.test(p)?' on':'')+'" href="/"><span>Inicio</span></a>'+
   '<a class="supgo-row hot'+(/^\/ofertas/.test(p)?' on':'')+'" href="/ofertas/"><span>🔥 Ofertas</span></a>'+
   '<button type="button" class="supgo-row'+(/^\/categorias/.test(p)?' on':'')+'" data-toggle="cats"><span>Todas las categorías</span><span class="r"><span class="plus">'+plus('cats')+'</span></span></button>'+
@@ -117,12 +117,12 @@ function render(){
     '<div class="supgo-sub2'+(openSet.has('f:'+f.key)?' open':'')+'" data-sub="f:'+f.key+'">'+
     g.list.map(function(x){return '<a class="supgo-leaf" href="/categorias/'+slug(x[0])+'/"><span>'+esc(x[0])+'</span><small>'+x[1]+'</small></a>'}).join('')+'</div>'}).join('')
     :'<a class="supgo-leaf all" href="/categorias/">Ver todas las categorías</a>')+
-   '<a class="supgo-leaf all" href="/categorias/" style="padding-left:30px">Ver todas las categorías →</a>'+
+   '<a class="supgo-leaf all" href="/categorias/" style="padding-left:30px">Ver todas las categorías</a>'+
   '</div>'+
   '<button type="button" class="supgo-row'+(/^\/laboratorios/.test(p)?' on':'')+'" data-toggle="brands"><span>Laboratorios</span><span class="r"><span class="plus">'+plus('brands')+'</span></span></button>'+
   '<div class="supgo-sub'+(openSet.has('brands')?' open':'')+'" data-sub="brands">'+
    (brandList.length?'<input type="search" class="supgo-side-search" placeholder="Buscar laboratorio…" aria-label="Buscar laboratorio">'+brandList.map(function(x){return '<a class="supgo-leaf" data-brand href="/laboratorios/'+slug(x[0])+'/" style="padding-left:30px"><span>'+esc(x[0])+'</span><small>'+x[1]+'</small></a>'}).join(''):'')+
-   '<a class="supgo-leaf all" href="/laboratorios/" style="padding-left:30px">Ver todos los laboratorios →</a>'+
+   '<a class="supgo-leaf all" href="/laboratorios/" style="padding-left:30px">Ver todos los laboratorios</a>'+
   '</div>'+
   '<button type="button" class="supgo-row myOrder'+(/^\/mi-pedido/.test(p)?' on':'')+'" data-act="order"><span>Mi pedido</span></button>'+
   '<a class="supgo-row'+(/^\/cuenta/.test(p)?' on':'')+'" href="/cuenta/"><span>Mi cuenta</span></a>'+

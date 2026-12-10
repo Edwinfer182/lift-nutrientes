@@ -46,3 +46,7 @@
 .pgrid .pcard .fav{background:transparent!important;box-shadow:none!important}
 /* Cantidad en el botón: número sin cajita */
 .pgrid .pcard .buy .in-cart{background:transparent!important;color:inherit!important;padding:0 0 0 2px!important}
+
+/* Menos indicaciones en las tarjetas: fuera "Ahorras $..." y "N sabores"
+   (el descuento ya se ve con el % y el precio tachado) */
+.pgrid .pcard .card-meta{display:none!important}

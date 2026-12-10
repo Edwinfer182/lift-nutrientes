@@ -328,7 +328,7 @@ def write_hub(plural, groups, logos):
         if plural == "laboratorios":
             logo = logos.get(key) or logos.get(LAB_ALIAS.get(key, ""), "")
             img = (f'<img class="labLogo" src="{escape(logo, quote=True)}" alt="Logo de {label}" loading="lazy" decoding="async" onerror="this.remove()">' if logo else "")
-            cards.append(f'<a class="labLogoCard" href="/{plural}/{key}/">{img}{label}<span class="labViewButton">Ver productos →</span>{count}</a>')
+            cards.append(f'<a class="labLogoCard" href="/{plural}/{key}/">{img}{label}<span class="labViewButton">Ver productos</span>{count}</a>')
         else:
             cards.append(f'<a href="/{plural}/{key}/">{label}{count}</a>')
     block = '<div id="content"><div class="links">' + "".join(cards) + "</div></div>"
@@ -369,7 +369,7 @@ def write_home_block(categories, labs):
         + ".seo-explora nav a{border:1px solid #e5e5e5;border-radius:0;padding:7px 13px;font-size:12.5px}.seo-explora nav a:hover{border-color:#16a34a;color:#16a34a}"
         + ".seo-explora details{margin-top:22px}.seo-explora summary{cursor:pointer;font-weight:600;font-size:15px;list-style:none;display:flex;align-items:center;gap:8px}.seo-explora summary::-webkit-details-marker{display:none}.seo-explora summary::after{content:'⌄';color:#16a34a}.seo-explora details[open] summary::after{content:'⌃'}.seo-explora details nav{margin-top:10px}"
         + '</style><h2 id="seo-explora-titulo">Explora el catálogo</h2>'
-        + '<p>Encuentra suplementos por categoría, marca o guía de compra. <a href="/productos/"><b>Ver todos los productos →</b></a></p>'
+        + '<p>Encuentra suplementos por categoría, marca o guía de compra. <a href="/productos/"><b>Ver todos los productos</b></a></p>'
         + f'<details><summary>Categorías ({len(categories)})</summary><nav aria-label="Categorías">{links(categories)}</nav></details>'
         + f'<details><summary>Marcas ({len(labs)})</summary><nav aria-label="Marcas">{links(labs)}</nav></details>'
         + f'<details open><summary>Guías de compra</summary><nav aria-label="Guías">{links(guide_links())}</nav></details>'
