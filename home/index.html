@@ -216,7 +216,7 @@ body{-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
 @keyframes supgo-marcas{to{transform:translateX(calc(-50% - 4.5px))}}
 }
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.brands{overflow-x:auto!important}}
-</style><link rel="stylesheet" data-supgo-minimal="1" href="/componentes/minimal.css?v=20261210-1">
+</style><link rel="stylesheet" data-supgo-minimal="1" href="/componentes/minimal.css?v=20261210-2">
 </head><body>
 <main>
 <section class="hero" aria-label="Promociones destacadas">
@@ -325,5 +325,22 @@ body{-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
 .product .discount{background:transparent!important;color:#e11d48!important;padding:0!important;font-weight:700!important}
 /* Sin "saltos" de sombra en los botones */
 .btn:hover,.btn.alt:hover{box-shadow:none!important}
+
+/* ===== Ancho completo y colores sólidos ===== */
+html,body{background:#fff!important}
+main{max-width:none!important;margin:0!important;padding:0 0 60px!important}
+main>section{padding-left:clamp(16px,3vw,48px)!important;padding-right:clamp(16px,3vw,48px)!important}
+/* Banner y franja de descuento de borde a borde, pegados */
+main>section.hero{margin:0!important;padding:0!important;width:100%!important;background:#0d2a1b!important;border:0!important;box-shadow:none!important}
+.hero .product-lineup:before,.hero .product-lineup:after{display:none!important}
+.hero .slide{padding-left:clamp(16px,4vw,64px)!important;padding-right:clamp(16px,4vw,64px)!important}
+main>section.vol-banner{margin:0!important;padding:0!important}
+.vol-card{background:#111!important;padding-left:clamp(16px,4vw,64px)!important;padding-right:clamp(16px,4vw,64px)!important}
+.hero-art img,.hero .product-lineup img{filter:none!important}
+/* Categorías: un color plano */
+.category,.category:nth-child(n){background:#111!important}
+/* Bloque "Tienda aliada": ancho completo, sin caja */
+main>section[aria-label="Tienda aliada de suplementos"]{max-width:none!important;margin:30px 0 0!important;border:0!important;border-top:1px solid #e6e6e6!important;background:#fff!important}
+.footer{padding-left:clamp(16px,3vw,48px)!important;padding-right:clamp(16px,3vw,48px)!important}
 </style>
 </body></html>

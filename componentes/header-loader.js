@@ -3,10 +3,10 @@
 (function(){
   'use strict';
   // Estilo minimalista compartido (íconos y etiquetas sin cajas).
-  if(!document.querySelector('link[data-supgo-minimal]')){var mini=document.createElement('link');mini.rel='stylesheet';mini.dataset.supgoMinimal='1';mini.href='/componentes/minimal.css?v=20261210-1';(document.head||document.documentElement).appendChild(mini);}
+  if(!document.querySelector('link[data-supgo-minimal]')){var mini=document.createElement('link');mini.rel='stylesheet';mini.dataset.supgoMinimal='1';mini.href='/componentes/minimal.css?v=20261210-2';(document.head||document.documentElement).appendChild(mini);}
   if(window.__supgoHeaderMountPromise)return;
   const path='/componentes/';
-  const VERSION='20261109-header-pv1';
+  const VERSION='20261210-header-min';
   // Reserva el alto del header desde el primer pintado: evita que la página "salte".
   if(!document.querySelector('header.top,#supgo-global-header,#supgo-header-placeholder')&&document.body){
     const holder=document.createElement('div');holder.id='supgo-header-placeholder';holder.setAttribute('aria-hidden','true');
