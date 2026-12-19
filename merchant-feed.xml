@@ -1787,17 +1787,6 @@
       <g:brand>Varias marcas</g:brand>
     </item>
     <item>
-      <g:id>1077</g:id>
-      <g:title>Natural Crema</g:title>
-      <g:description>Natural Crema</g:description>
-      <g:link>https://supgo.co/productos/natural-crema-1077.html</g:link>
-      <g:image_link>https://supgo.co/img/web/e77f4e55cfb30f393387.jpg</g:image_link>
-      <g:price>17000.00 COP</g:price>
-      <g:availability>in_stock</g:availability>
-      <g:condition>new</g:condition>
-      <g:brand>Anabolic Cream</g:brand>
-    </item>
-    <item>
       <g:id>1079</g:id>
       <g:title>Maniac</g:title>
       <g:description>Maniac</g:description>
@@ -11828,6 +11817,17 @@
       <g:availability>in_stock</g:availability>
       <g:condition>new</g:condition>
       <g:brand>Nutricost</g:brand>
+    </item>
+    <item>
+      <g:id>2000000005</g:id>
+      <g:title>NAC 600 mg 150 Caps</g:title>
+      <g:description>NAC (N-acetil L-cisteína) vegano Primaforce. 600 mg por cápsula, 150 porciones y 150 cápsulas por envase.</g:description>
+      <g:link>https://supgo.co/productos/nac-600-mg-150-caps-2000000005.html</g:link>
+      <g:image_link>https://cdn.shopify.com/s/files/1/0799/4061/6382/files/nac-600-mg-primaforce-150-capsulas.webp?v=1797008582</g:image_link>
+      <g:price>115000.00 COP</g:price>
+      <g:availability>in_stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:brand>Primaforce</g:brand>
     </item>
   </channel>
 </rss>
