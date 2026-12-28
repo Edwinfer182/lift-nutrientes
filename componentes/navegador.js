@@ -137,7 +137,7 @@ function labDe(marca){var s=slug(marca);if(OCULTAS.test(s)||!labs)return null;if
 function logoHTML(p,l){return '<a class="sn-logo" data-lab="'+esc(p)+'" href="/laboratorios/'+esc(p)+'/" title="'+esc(l.nombre)+'">'+(l.logo?'<img loading="lazy" decoding="async" src="'+esc(l.logo)+'" alt="'+esc(l.nombre)+'">':esc(l.nombre))+'</a>'}
 function tarjeta(r){
  var p=r.product,reg=Number(p.price),sale=ofertaDe(r),pct=sale?Math.round((1-sale/reg)*100):0;
- return '<li><a class="sn-card" href="'+esc(href(r))+'"><span class="sn-img">'+(pct>0?'<span class="sn-off">-'+pct+'%</span>':'')+'<img loading="lazy" decoding="async" src="'+esc(p.image)+'" alt=""></span><span class="sn-name">'+esc(p.name)+'</span><span class="sn-price"><b>'+money(sale||reg)+'</b>'+(sale?'<s>'+money(reg)+'</s>':'')+'</span></a></li>';
+ return '<li><a class="sn-card" href="'+esc(href(r))+'"><span class="sn-img">'+(pct>0?'<span class="sn-off">-'+pct+'%</span>':'')+'<img loading="lazy" decoding="async" src="'+esc(p.image)+'" alt=""></span><span class="sn-name">'+esc(String(p.name).replace(/\s*-\s*copia\s*$/i,''))+'</span><span class="sn-price"><b>'+money(sale||reg)+'</b>'+(sale?'<s>'+money(reg)+'</s>':'')+'</span></a></li>';
 }
 function vista(titulo,lista,url){
  lista=lista.filter(conFoto);
