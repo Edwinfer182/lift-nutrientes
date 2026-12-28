@@ -7,11 +7,11 @@
   if(!document.querySelector('script[data-supgo-migas]')){var mg=document.createElement('script');mg.src='/componentes/migas.js?v=20261210-1';mg.defer=true;mg.dataset.supgoMigas='1';(document.head||document.documentElement).appendChild(mg);}
   if(window.__supgoHeaderMountPromise)return;
   const path='/componentes/';
-  const VERSION='20261210-header-min';
+  const VERSION='20261228-navegador';
   // Reserva el alto del header desde el primer pintado: evita que la página "salte".
   if(!document.querySelector('header.top,#supgo-global-header,#supgo-header-placeholder')&&document.body){
     const holder=document.createElement('div');holder.id='supgo-header-placeholder';holder.setAttribute('aria-hidden','true');
-    holder.style.cssText='background:#111315;border-bottom:1px solid #171717;height:'+(window.matchMedia('(max-width:760px)').matches?'130px':'73px');
+    holder.style.cssText='background:#111315;border-bottom:1px solid #171717;height:'+(window.matchMedia('(max-width:760px)').matches?'130px':'114px');
     document.body.insertBefore(holder,document.body.firstChild);
   }
   function loadScript(src){
@@ -63,6 +63,8 @@
     host.innerHTML=html;
     const holder=document.getElementById('supgo-header-placeholder');
     if(holder)holder.replaceWith(host);else document.body.insertBefore(host,document.body.firstChild);
+    // Barra de categorías con panel (tablet y escritorio); en celular queda solo MENÚ.
+    if(host.querySelector('.supgo-v2')&&!window.__supgoNavegador)loadScript(path+'navegador.js?v='+VERSION).catch(function(){});
     try{
       await loadScript(path+'header.js?v='+VERSION);
       // Refuerzo para fichas que conservan en caché el marcado antiguo.

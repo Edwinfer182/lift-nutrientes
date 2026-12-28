@@ -139,7 +139,8 @@ function suggest(){
  if(!results.hidden)results.style.setProperty('--supgo-sr-top',Math.round(search.getBoundingClientRect().bottom+6)+'px');
 }
 let activeSearchOffers={};
-async function loadSearchOffers(){try{const u=new URL('https://vdxkknftyssjyfbdieqa.supabase.co/rest/v1/lift_catalog_config');u.searchParams.set('select','valor');u.searchParams.set('clave','eq.weekly_offers');u.searchParams.set('limit','1');const response=await fetch(u,{headers:{apikey:'sb_publishable_ECuhXuKIb85kj9fgdEjrAw_O7uNpZsh'}});if(!response.ok)return;const rows=await response.json();let value=rows[0]?.valor||{};if(typeof value==='string')value=JSON.parse(value);activeSearchOffers=value&&typeof value==='object'?value:{};if(search?.value.trim().length>=2)suggest();}catch(error){console.warn('Ofertas no disponibles en el buscador',error);}}
+window.supgoOffers=()=>activeSearchOffers;/* lo usa navegador.js */
+async function loadSearchOffers(){try{const u=new URL('https://vdxkknftyssjyfbdieqa.supabase.co/rest/v1/lift_catalog_config');u.searchParams.set('select','valor');u.searchParams.set('clave','eq.weekly_offers');u.searchParams.set('limit','1');const response=await fetch(u,{headers:{apikey:'sb_publishable_ECuhXuKIb85kj9fgdEjrAw_O7uNpZsh'}});if(!response.ok)return;const rows=await response.json();let value=rows[0]?.valor||{};if(typeof value==='string')value=JSON.parse(value);activeSearchOffers=value&&typeof value==='object'?value:{};try{document.dispatchEvent(new Event('supgo:offers'))}catch(e){}if(search?.value.trim().length>=2)suggest();}catch(error){console.warn('Ofertas no disponibles en el buscador',error);}}
 loadSearchOffers();
 // Botón flotante sobre el input, visible incluso si CSS antiguo oculta botones del header.
 const clearButton=clearSearch||(search?document.createElement('button'):null);
@@ -320,6 +321,7 @@ function loadSearchFams(){if(famsLoaded)return;famsLoaded=true;try{const c=JSON.
  const u=new URL(url.replace('/lift_productos','/lift_familias_publicas'));u.searchParams.set('select','producto_id,slug,principal_id');u.searchParams.set('limit','5000');
  fetch(u.href,{headers:{apikey:apiKey}}).then(r=>r.ok?r.json():[]).then(d=>{d.forEach(f=>SEARCH_FAMS.set(String(f.producto_id),f));try{localStorage.setItem('supgoFamsV1',JSON.stringify({t:Date.now(),d}))}catch{}}).catch(()=>{})}
 function productHref(item){const f=SEARCH_FAMS.get(String(item.id));return f?'/producto/'+f.slug+'/'+(String(f.principal_id)===String(item.id)?'':'?v='+item.id):'/producto/'+item.slug+'/'}
+window.supgoProductHref=productHref;window.supgoEnsureCatalog=ensureCatalog;/* los usa navegador.js */
 function ensureCatalog(){
  loadSearchFams();
  if(catalogPromise)return catalogPromise;
