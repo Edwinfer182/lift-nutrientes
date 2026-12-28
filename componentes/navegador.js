@@ -228,6 +228,8 @@ function montar(){
  nav.addEventListener('focusout',function(e){if(e.relatedTarget&&!nav.contains(e.relatedTarget))mostrar(null)});
  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&cur){var b=cur.querySelector('.sn-c'),dentro=nav.contains(document.activeElement);mostrar(null);if(dentro)b.focus()}});
  document.addEventListener('pointerdown',function(e){if(cur&&!nav.contains(e.target))mostrar(null)});
+ /* Logo o foto que no carga: el nombre de la marca en texto, o la tarjeta sin foto. */
+ nav.addEventListener('error',function(e){var i=e.target;if(i.tagName!=='IMG')return;if(i.closest('.sn-logo'))i.replaceWith(i.alt);else i.remove()},true);
  document.addEventListener('supgo:catalog',repintar);
  document.addEventListener('supgo:offers',repintar);
 }
