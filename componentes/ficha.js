@@ -63,26 +63,36 @@
   pintarFav();
 
   /* ---------- Fotos ---------- */
-  var foto = $('fp-foto'), img = foto && foto.querySelector('img'), minis = [].slice.call(document.querySelectorAll('[data-foto]')), n = 0;
-  function mostrar(i) {
-    if (!img) return;
-    n = (i + D.galeria.length) % D.galeria.length; img.src = D.galeria[n];
+  var pista = $('fp-pista'), fotos = pista ? [].slice.call(pista.children) : [], puntos = $('fp-puntos'), n = 0;
+  var minis = [].slice.call(document.querySelectorAll('[data-foto]'));
+  function deslizable() { return pista.scrollWidth > pista.clientWidth + 1; }
+  function marcar(i) {
+    n = i;
+    fotos.forEach(function (b, k) { b.toggleAttribute('data-activa', k === n); });
     minis.forEach(function (b, k) { if (k === n) b.setAttribute('aria-current', 'true'); else b.removeAttribute('aria-current'); });
+    if (!puntos) return;
+    if (puntos.children.length) [].forEach.call(puntos.children, function (p, k) { p.classList.toggle('fp-aqui', k === n); });
+    else puntos.textContent = n + 1 + ' / ' + fotos.length;
+  }
+  function mostrar(i) {
+    if (!pista) return;
+    marcar((i + fotos.length) % fotos.length);
+    if (deslizable()) pista.scrollTo({ left: n * pista.clientWidth, behavior: 'instant' });
   }
   minis.forEach(function (b, i) { b.onclick = function () { mostrar(i); }; });
-  if (foto) {
-    if (matchMedia('(hover:hover) and (pointer:fine)').matches) {
-      foto.addEventListener('mousemove', function (e) { var r = foto.getBoundingClientRect(); img.style.transformOrigin = (e.clientX - r.left) / r.width * 100 + '% ' + (e.clientY - r.top) / r.height * 100 + '%'; foto.classList.add('fp-lupa'); });
+  if (pista) {
+    pista.addEventListener('scroll', function () {
+      var i = Math.round(pista.scrollLeft / pista.clientWidth);
+      if (deslizable() && i !== n && fotos[i]) marcar(i);
+    }, { passive: true });
+    // Al girar el celular, la pista cambia de ancho: conservar la misma foto.
+    var ancho = innerWidth;
+    window.addEventListener('resize', function () { if (innerWidth === ancho) return; ancho = innerWidth; if (deslizable()) pista.scrollTo({ left: n * pista.clientWidth, behavior: 'instant' }); });
+    pista.addEventListener('click', function (e) { if (e.target.closest('.fp-foto')) abrirZoom(); });
+    if (matchMedia('(hover:hover) and (pointer:fine)').matches) fotos.forEach(function (foto) {
+      foto.addEventListener('mousemove', function (e) { var r = foto.getBoundingClientRect(); foto.firstElementChild.style.transformOrigin = (e.clientX - r.left) / r.width * 100 + '% ' + (e.clientY - r.top) / r.height * 100 + '%'; foto.classList.add('fp-lupa'); });
       foto.addEventListener('mouseleave', function () { foto.classList.remove('fp-lupa'); });
-    }
-    var x0 = null, y0 = 0;
-    foto.addEventListener('touchstart', function (e) { x0 = e.touches.length === 1 ? e.touches[0].clientX : null; y0 = e.touches[0].clientY; }, { passive: true });
-    foto.addEventListener('touchend', function (e) {
-      if (x0 === null || D.galeria.length < 2) return;
-      var dx = e.changedTouches[0].clientX - x0, dy = e.changedTouches[0].clientY - y0; x0 = null;
-      if (Math.abs(dx) > 50 && Math.abs(dx) > Math.abs(dy) * 1.4) { e.preventDefault(); mostrar(n + (dx < 0 ? 1 : -1)); }
     });
-    foto.onclick = abrirZoom;
   }
 
   /* Foto ampliada: pellizcar, doble toque o clic para acercar; deslizar o flechas para cambiar. */

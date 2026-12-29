@@ -27,7 +27,8 @@ button.fp-foto{cursor:zoom-in}
 .fp-minis button{flex:none;width:48px;height:48px;padding:4px;border:1px solid #ddd;background:#fff}
 .fp-minis button[aria-current]{padding:3px;border:2px solid #111}
 .fp-minis img{display:block;width:100%;height:100%;object-fit:contain}
-.fp-minis+.fp-foto{padding-left:64px}
+.fp-foto:not([data-activa]):not(.fp-sin-foto),.fp-puntos{display:none}
+.fp-minis+.fp-pista .fp-foto{padding-left:64px}
 .fp-compartir{position:absolute;left:6px;bottom:6px;z-index:2;width:44px;height:44px;display:grid;place-items:center;padding:0;border:0;background:none}
 .fp-compartir svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
 
@@ -141,9 +142,16 @@ button.fp-foto{cursor:zoom-in}
  .fp{padding:10px 12px 24px}
  .fp-ficha{display:block}
  .fp-galeria{position:relative;top:auto}
- .fp-foto{height:min(80vw,340px);padding:12px}
- .fp-minis button{width:42px;height:42px;padding:3px}.fp-minis button[aria-current]{padding:2px}
- .fp-minis+.fp-foto{padding-left:54px}
+ /* Fotos: pista deslizable de borde a borde, con puntos en lugar de miniaturas. */
+ .fp-minis{display:none}
+ .fp-pista{display:flex;margin:0 -12px;overflow-x:auto;scroll-snap-type:x mandatory;overscroll-behavior-x:contain;scrollbar-width:none}
+ .fp-pista::-webkit-scrollbar{display:none}
+ .fp-foto,.fp-foto:not([data-activa]):not(.fp-sin-foto),.fp-minis+.fp-pista .fp-foto{display:block;flex:0 0 100%;height:min(94vw,430px);padding:6px 12px;scroll-snap-align:center;scroll-snap-stop:always}
+ .fp-foto.fp-sin-foto{display:grid}
+ .fp-puntos{display:flex;align-items:center;justify-content:center;gap:7px;height:24px;font-size:12px;color:#555}
+ .fp-puntos i{width:7px;height:7px;border-radius:50%;background:#cfcfcf;transition:background .15s,transform .15s}
+ .fp-puntos .fp-aqui{background:#111;transform:scale(1.25)}
+ .fp-compartir{left:auto;right:-6px;top:0;bottom:auto}
  .fp-info{padding:12px 2px 6px}
  .fp-info h1{font-size:18px;line-height:1.35}
  .fp-precio strong{font-size:26px}
