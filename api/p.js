@@ -23,7 +23,7 @@ module.exports = async function p(req, res) {
   res.setHeader('Cache-Control', 'private, no-store');
   if (!o || !o.id || !o.token) {
     res.statusCode = 404;
-    res.end('<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Pedido no encontrado | SUPGO</title><meta name="robots" content="noindex"><meta http-equiv="refresh" content="0;url=/mi-pedido/"></head><body><p><a href="/mi-pedido/">Consultar mi pedido</a></p></body></html>');
+    res.end('<!doctype html><html lang="es"><head><meta charset="utf-8"><link rel="preload" href="/componentes/fuentes/outfit-1.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="/componentes/fuente.css"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Pedido no encontrado | SUPGO</title><meta name="robots" content="noindex"><meta http-equiv="refresh" content="0;url=/mi-pedido/"></head><body><p><a href="/mi-pedido/">Consultar mi pedido</a></p></body></html>');
     return;
   }
   const dest = '/mi-pedido/?pedido=' + encodeURIComponent(o.id) + '&token=' + encodeURIComponent(o.token);
@@ -34,7 +34,7 @@ module.exports = async function p(req, res) {
     : 'Toca para ver el estado de tu pedido.';
   const img = /^https:\/\//.test(String(o.imagen || '')) ? o.imagen : 'https://supgo.co/favicon.png';
   res.statusCode = 200;
-  res.end('<!doctype html><html lang="es"><head><meta charset="utf-8">' +
+  res.end('<!doctype html><html lang="es"><head><meta charset="utf-8"><link rel="preload" href="/componentes/fuentes/outfit-1.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="/componentes/fuente.css">' +
     '<meta name="viewport" content="width=device-width,initial-scale=1">' +
     '<title>' + esc(title) + '</title><meta name="robots" content="noindex, nofollow">' +
     '<meta name="description" content="' + esc(desc) + '">' +
@@ -43,5 +43,5 @@ module.exports = async function p(req, res) {
     '<meta property="og:image" content="' + esc(img) + '"><meta name="twitter:card" content="summary">' +
     '<meta http-equiv="refresh" content="0;url=' + esc(dest) + '">' +
     '<script>location.replace(' + JSON.stringify(dest) + ')</script>' +
-    '</head><body style="font-family:system-ui;padding:24px"><a href="' + esc(dest) + '">Ver mi pedido #' + esc(o.id) + '</a></body></html>');
+    '</head><body style="font-family:Supgo,SupgoRespaldo,system-ui;padding:24px"><a href="' + esc(dest) + '">Ver mi pedido #' + esc(o.id) + '</a></body></html>');
 };

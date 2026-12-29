@@ -1,7 +1,7 @@
 /* SUPGO · Ficha de producto. Todas las clases empiezan por fp- para no mezclarse con otros estilos. */
 *{box-sizing:border-box}
 body{margin:0;background:#fff;color:#111;overflow-x:clip}
-body,.fp button,.fp-aviso,.fp-zoom{font-family:system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+body,.fp button,.fp-aviso,.fp-zoom{font-family:Supgo,SupgoRespaldo,system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
 /* Alto final del encabezado compartido, reservado desde el primer pintado (barra negra + categorías). */
 #supgo-header-placeholder,#supgo-global-header{min-height:117px}
 #supgo-header-placeholder{background:linear-gradient(#111315 73px,#fff 73px)}

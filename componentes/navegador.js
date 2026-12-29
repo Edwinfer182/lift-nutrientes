@@ -35,7 +35,7 @@ function css(){
  if(document.getElementById('supgo-nav-css'))return;
  var s=document.createElement('style');s.id='supgo-nav-css';
  s.textContent=[
- '#supgo-nav{position:relative;background:#fff;color:#111;border-bottom:1px solid #e7e7e3;font:400 14px/1.35 system-ui,-apple-system,Roboto,Helvetica,Arial,sans-serif}',
+ '#supgo-nav{position:relative;background:#fff;color:#111;border-bottom:1px solid #e7e7e3;font:400 14px/1.35 Supgo,SupgoRespaldo,system-ui,-apple-system,Roboto,Helvetica,Arial,sans-serif}',
  '#supgo-nav *{box-sizing:border-box}',
  '#supgo-nav ul{list-style:none;margin:0;padding:0}',
  '#supgo-nav a{color:inherit;text-decoration:none}',

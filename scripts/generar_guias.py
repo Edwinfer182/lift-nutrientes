@@ -326,7 +326,7 @@ def page(slug_name, title, description, h1, body, faq, crumbs_label):
     t, d = escape(title, quote=True), escape(description, quote=True)
     faq_block = f'<h2>Preguntas frecuentes</h2>{faq_html(faq)}' if faq else ""
     return f"""<!doctype html>
-<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<html lang="es"><head><meta charset="utf-8"><link rel="preload" href="/componentes/fuentes/outfit-1.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="/componentes/fuente.css"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{t}</title><meta name="description" content="{d}">
 <meta name="robots" content="index, follow"><link rel="canonical" href="{canonical}">
 <meta property="og:type" content="article"><meta property="og:site_name" content="SUPGO"><meta property="og:locale" content="es_CO">
