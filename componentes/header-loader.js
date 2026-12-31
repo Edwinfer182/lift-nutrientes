@@ -7,7 +7,7 @@
   if(!document.querySelector('script[data-supgo-migas]')){var mg=document.createElement('script');mg.src='/componentes/migas.js?v=20261210-1';mg.defer=true;mg.dataset.supgoMigas='1';(document.head||document.documentElement).appendChild(mg);}
   if(window.__supgoHeaderMountPromise)return;
   const path='/componentes/';
-  const VERSION='20261228-navegador2';
+  const VERSION='20261231-menu-shopify1';
   // Reserva el alto del header desde el primer pintado: evita que la página "salte".
   if(!document.querySelector('header.top,#supgo-global-header,#supgo-header-placeholder')&&document.body){
     const holder=document.createElement('div');holder.id='supgo-header-placeholder';holder.setAttribute('aria-hidden','true');
@@ -18,9 +18,11 @@
     return new Promise(function(resolve,reject){
       var script=document.createElement('script');
       script.src=src;script.onload=resolve;script.onerror=reject;
-      document.body.appendChild(script);
+      (document.body||document.head).appendChild(script);
     });
   }
+  // Estructura del menú (igual al de Shopify): la comparten el panel lateral y la barra.
+  const menuListo=loadScript(path+'menu-tienda.js?v='+VERSION).catch(function(){});
   function attachOrderButtonToExistingHeader(){
     const bar=document.querySelector('header.top .bar');
     if(!bar)return;
@@ -64,7 +66,7 @@
     const holder=document.getElementById('supgo-header-placeholder');
     if(holder)holder.replaceWith(host);else document.body.insertBefore(host,document.body.firstChild);
     // Barra de categorías con panel (tablet y escritorio); en celular queda solo MENÚ.
-    if(host.querySelector('.supgo-v2')&&!window.__supgoNavegador)loadScript(path+'navegador.js?v='+VERSION).catch(function(){});
+    if(host.querySelector('.supgo-v2')&&!window.__supgoNavegador)menuListo.then(function(){return loadScript(path+'navegador.js?v='+VERSION)}).catch(function(){});
     try{
       await loadScript(path+'header.js?v='+VERSION);
       // Refuerzo para fichas que conservan en caché el marcado antiguo.
@@ -104,7 +106,7 @@
       // El botón del header recién montado ya existe y usa el seguimiento compartido.
       document.dispatchEvent(new CustomEvent('supgo:header-ready',{detail:{host:host}}));
       // Panel lateral MENÚ del header v2 (categorías, laboratorios, pedido, cuenta).
-      if(isV2&&!window.__supgoMenuLateral)loadScript(path+'menu-lateral.js?v='+VERSION).catch(function(){});
+      if(isV2&&!window.__supgoMenuLateral)menuListo.then(function(){return loadScript(path+'menu-lateral.js?v='+VERSION)}).catch(function(){});
       // Cuenta del cliente: ícono, favoritos sincronizados y referidos.
       if(!window.SupgoCuenta)loadScript(path+'cuenta.js?v=20261101-google').catch(function(){});
       // Sección activa del header y animaciones (toque y favoritos).

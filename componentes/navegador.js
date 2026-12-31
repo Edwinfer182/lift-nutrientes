@@ -6,23 +6,16 @@
 'use strict';
 if(window.__supgoNavegador)return;window.__supgoNavegador=true;
 
-/* cat: categoría principal (con página propia). Sin cat, el botón solo abre el panel. */
-var GRUPOS=[
- {id:'proteinas',label:'Proteínas',subs:['Proteínas Whey','Proteínas ISO','Proteínas veganas','Proteínas de carne','Ganadores de masa']},
- {id:'creatinas',label:'Creatinas',cat:'Creatinas'},
- {id:'pre',label:'Pre entrenos',cat:'Pre entrenos',subs:['Cafeína','Hidratación y electrolitos']},
- {id:'amino',label:'Aminoácidos',cat:'Aminoácidos y recuperación',subs:['BCAA','EAA','Glutamina']},
- {id:'quemadores',label:'Quemadores',cat:'Quemadores',subs:['L-Carnitina','Yohimbina']},
- {id:'vitaminas',label:'Vitaminas y minerales',corto:'Vitaminas',cat:'Vitaminas y minerales',subs:['Multivitamínicos','Magnesio','Omega 3','Colágeno','Antioxidantes','Digestión y probióticos','Articulaciones','Sueño','Soporte hepático','Cabello, piel y uñas']},
- {id:'ofertas',label:'Ofertas',href:'/ofertas/',tipo:'ofertas'},
- {id:'marcas',label:'Marcas',href:'/laboratorios/',tipo:'marcas'},
- {id:'mas',label:'Más',tipo:'mas'}
-];
-var MAS=[
- ['Más categorías',[['Snacks y bebidas','/categorias/snacks-y-bebidas/'],['Precursores de testosterona','/categorias/precursores-de-testosterona/'],['Hormonal','/categorias/hormonal/'],['Ashwagandha','/categorias/ashwagandha/'],['Nootrópicos','/categorias/nootropicos/'],['Ver todas las categorías','/categorias/']]],
- ['Tu compra',[['Mi pedido','/mi-pedido/'],['Mi cuenta','/cuenta/'],['Favoritos','/favoritos/']]],
- ['Ayuda',[['Guías de compra','/guias/'],['Calculadora de calorías','/calculadora-calorias/'],['WhatsApp +57 313 738 0766','https://wa.me/573137380766']]]
-];
+/* La barra sale del menú de Shopify (menu-tienda.js). Lo que no cabe va en "Más". */
+var MENU=window.SUPGO_MENU||[];
+var EN_BARRA=['inicio','proteinas','creatinas','pre','amino','quemadores','vitaminas','marcas'];
+var de=function(id){return MENU.find(function(m){return m.id===id})};
+var GRUPOS=EN_BARRA.map(de).filter(Boolean).map(function(m){
+ return {id:m.id,label:m.t,corto:m.id==='vitaminas'?'Salud':'',href:m.u,cat:m.cat,subs:m.items||[],tipo:m.id==='inicio'?'solo':m.id==='marcas'?'marcas':''};
+}).concat([{id:'ofertas',label:'Ofertas',href:'/ofertas/',tipo:'ofertas'},{id:'mas',label:'Más',tipo:'mas'}]);
+var par=function(x){return [x.t,x.u]};
+var MAS=['supblog','guias','guias-marcas','medellin','distribuidor'].map(de).filter(Boolean).map(function(m){return [m.t,m.items.map(par)]})
+ .concat([['Más',MENU.filter(function(m){return ['todos','calculadora','mapas'].indexOf(m.id)>=0}).map(par).concat([['Mi pedido','/mi-pedido/'],['Mi cuenta','/cuenta/'],['Favoritos','/favoritos/'],['WhatsApp +57 313 738 0766','https://wa.me/573137380766']])]]);
 var LIMITE=5;
 var SB='https://vdxkknftyssjyfbdieqa.supabase.co/rest/v1/',KEY='sb_publishable_ECuhXuKIb85kj9fgdEjrAw_O7uNpZsh';
 var esc=function(v){return String(v==null?'':v).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})};
@@ -130,7 +123,7 @@ function cargarLabs(){
   l.forEach(function(x){if(!x[0])return;var s=slug(x[0]),p=!pages.length||pages.indexOf(s)>=0?s:pages.find(function(y){return y.indexOf(s+'-')===0});if(p&&!labs.has(p))labs.set(p,{nombre:x[0],logo:/^https?:\/\//.test(x[1]||'')?x[1]:'',clave:s})});
  }).catch(function(e){labs=new Map();labsP=null;console.warn('SUPGO navegador: sin laboratorios',e)});
 }
-var OCULTAS=/^(sin-laboratorio|varias-marcas|venom-pharma|lift-nutrientes)?$/;
+var OCULTAS=/^(sin-laboratorio|varias-marcas|venom-pharma|helixir-pharmaceutical|lift-nutrientes)?$/;
 function labDe(marca){var s=slug(marca);if(OCULTAS.test(s)||!labs)return null;if(labs.has(s))return [s,labs.get(s)];var f=null;labs.forEach(function(l,p){if(!f&&l.clave===s)f=[p,l]});return f}
 
 /* ---------- vistas ---------- */
@@ -174,12 +167,13 @@ function pintar(panel,g){
   panel.innerHTML='<div class="sn-pane">'+vista('Ofertas',enOferta,'/ofertas/')+'</div>';
   carrusel(panel);porMarca(panel,'Ofertas',enOferta,'/ofertas/');return;
  }
- var hay=rows().length,subs=(g.cat?[g.cat]:[]).concat(g.subs||[]).filter(function(c){return !hay||porCat(c).length});
- if(!subs.length)subs=[g.cat||g.subs[0]];
- var varias=subs.length>1,actual=subs.indexOf(panel.dataset.cat)>=0?panel.dataset.cat:subs[0];
- panel.innerHTML='<div class="'+(varias?'sn-con':'')+'">'+(varias?'<ul class="sn-subs">'+subs.map(function(c){return '<li><a href="'+catUrl(c)+'" data-cat="'+esc(c)+'">'+esc(c===g.cat?'Ver todo':c)+'<span aria-hidden="true">›</span></a></li>'}).join('')+'</ul>':'')+'<div class="sn-pane"></div></div>';
+ var hay=rows().length,subs=(g.cat?[{t:'Ver todo',u:catUrl(g.cat),cat:g.cat}]:[]).concat(g.subs).filter(function(x){return !x.cat||!hay||porCat(x.cat).length});
+ if(!g.cat)subs.push({t:'Ver todo',u:g.href});
+ var cats=subs.filter(function(x){return x.cat}).map(function(x){return x.cat});
+ var varias=subs.length>1,actual=cats.indexOf(panel.dataset.cat)>=0?panel.dataset.cat:cats[0]||g.cat;
+ panel.innerHTML='<div class="'+(varias?'sn-con':'')+'">'+(varias?'<ul class="sn-subs">'+subs.map(function(x){return '<li><a href="'+esc(x.u)+'"'+(x.cat?' data-cat="'+esc(x.cat)+'"':'')+(/^https/.test(x.u)?' target="_blank" rel="noopener"':'')+'>'+esc(x.t)+'<span aria-hidden="true">›</span></a></li>'}).join('')+'</ul>':'')+'<div class="sn-pane"></div></div>';
  pintarPane(panel,g,actual);
- panel.querySelectorAll('.sn-subs a').forEach(function(a){
+ panel.querySelectorAll('.sn-subs a[data-cat]').forEach(function(a){
   var t,pick=function(){if(panel.dataset.cat!==a.dataset.cat)pintarPane(panel,g,a.dataset.cat)};
   a.addEventListener('pointerenter',function(e){if(e.pointerType==='mouse'){clearTimeout(t);t=setTimeout(pick,80)}});
   a.addEventListener('pointerleave',function(){clearTimeout(t)});
@@ -224,9 +218,10 @@ function montar(){
  nav.innerHTML='<ul class="sn-bar">'+GRUPOS.map(function(g){
   var u=g.href||(g.cat?catUrl(g.cat):''),en=u&&aqui.indexOf(u)===0;
   var t=g.corto?'<span class="sn-l">'+esc(g.label)+'</span><span class="sn-s">'+esc(g.corto)+'</span>':esc(g.label);
+  if(g.tipo==='solo')return '<li class="sn-top sn-solo"><a class="sn-t" href="'+u+'"'+(aqui===u?' aria-current="page"':'')+'>'+t+'</a></li>';
   return '<li class="sn-top sn-'+g.id+'" data-g="'+g.id+'">'+(u?'<a class="sn-t" href="'+u+'"'+(en?' aria-current="page"':'')+'>'+t+'</a>':'<button type="button" class="sn-t" tabindex="-1">'+t+'</button>')+
    '<button type="button" class="sn-c" aria-expanded="false" aria-controls="sn-p-'+g.id+'" aria-label="Desplegar '+esc(g.label)+'">'+CHEV+'</button></li>';
- }).join('')+'</ul>'+GRUPOS.map(function(g){return '<div class="sn-panel" id="sn-p-'+g.id+'" hidden></div>'}).join('');
+ }).join('')+'</ul>'+GRUPOS.filter(function(g){return g.tipo!=='solo'}).map(function(g){return '<div class="sn-panel" id="sn-p-'+g.id+'" hidden></div>'}).join('');
  host.appendChild(nav);
 
  var cur=null,timer,datos=false;
@@ -237,12 +232,12 @@ function montar(){
  function mostrar(li){
   clearTimeout(timer);if(li===cur)return;
   if(li)pedirDatos();
-  nav.querySelectorAll('.sn-top').forEach(function(t){var on=t===li,p=panelDe(t);t.classList.toggle('on',on);t.querySelector('.sn-c').setAttribute('aria-expanded',on);p.hidden=!on;if(on)pintar(p,grupo(t))});
+  nav.querySelectorAll('.sn-top[data-g]').forEach(function(t){var on=t===li,p=panelDe(t);t.classList.toggle('on',on);t.querySelector('.sn-c').setAttribute('aria-expanded',on);p.hidden=!on;if(on)pintar(p,grupo(t))});
   cur=li;
  }
  function luego(li,ms){clearTimeout(timer);timer=setTimeout(function(){mostrar(li)},ms)}
  var raton=function(e){return e.pointerType==='mouse'};
- nav.querySelectorAll('.sn-top').forEach(function(li){
+ nav.querySelectorAll('.sn-top[data-g]').forEach(function(li){
   li.addEventListener('pointerenter',function(e){if(raton(e))luego(li,cur?90:140)});
   li.querySelectorAll('button').forEach(function(b){b.addEventListener('click',function(e){
    if(e.detail===0){var abrir=cur!==li;mostrar(abrir?li:null);if(abrir){var a=panelDe(li).querySelector('a');if(a)a.focus()}}

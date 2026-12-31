@@ -1,5 +1,46 @@
+# SUPGO: todos los robots pueden rastrear todo el sitio,
+# excepto las páginas de esteroides y SARMs.
 User-agent: *
-Disallow: /
+Allow: /
+Disallow: /categorias/venom-pharma
+Disallow: /laboratorios/venom-pharma
+Disallow: /categorias/*esteroide
+Disallow: /categorias/*anabolizante
+Disallow: /categorias/*sarm
+Disallow: /laboratorios/*sarm
+Disallow: /producto*esteroide
+Disallow: /producto*anabolizante
+Disallow: /producto*sarms
+Disallow: /producto*boldenon
+Disallow: /producto*clenbu
+Disallow: /producto*mastenom
+Disallow: /producto*masteron
+Disallow: /producto*methanom
+Disallow: /producto*dianabol
+Disallow: /producto*oxymetho
+Disallow: /producto*anadrol
+Disallow: /producto*primobolan
+Disallow: /producto*winstrol
+Disallow: /producto*stanozolol
+Disallow: /producto*sustanon
+Disallow: /producto*testonom
+Disallow: /producto*testosterona-propionato
+Disallow: /producto*testosterona-enantato
+Disallow: /producto*testosterona-cipionato
+Disallow: /producto*trembon
+Disallow: /producto*trenbolon
+Disallow: /producto*trembolon
+Disallow: /producto*oxandrolon
+Disallow: /producto*nandrolon
+Disallow: /producto*ostarin
+Disallow: /producto*ligandrol
+Disallow: /producto*lgd-4033
+Disallow: /producto*rad-140
+Disallow: /producto*rad140
+Disallow: /producto*testolone
+Disallow: /producto*cardarin
+Disallow: /producto*-andarine
+Disallow: /producto*yk-11
+Disallow: /producto*mk-677
 
-# Bloqueo global de rastreo solicitado para supgo.co.
-# Para retirar URLs ya indexadas, usar además noindex y Search Console.
+Sitemap: https://supgo.co/sitemap.xml
