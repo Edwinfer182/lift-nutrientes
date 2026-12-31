@@ -67,6 +67,14 @@ const COMBOS={
 };
 function addToCart(r,offer,n){const k=String(r.id),c=cartObj(),m=store.get('liftCartMetaV1',{}),p=precioCombo(r,offer);c[k]=qtyOf(c[k])+n;m[k]={...(m[k]||{}),name:getName(r),image:image(r),price:p.valor,on_offer:p.oferta,promoUntil:p.oferta?(offer.promoUntil||null):null};store.set('liftCartV2',c);store.set('liftCartMetaV1',m)}
 function precioCombo(r,o){const regular=getPrice(r),sale=Number(o?.price),fin=o?.promoUntil?Date.parse(o.promoUntil):NaN,oferta=!!o&&sale>0&&sale<regular&&(!Number.isFinite(fin)||Date.now()<=fin);return {valor:oferta?sale:regular,oferta}}
+/* Las fotos traen distinto margen blanco abajo: se mide y se baja la imagen para que el producto se apoye en el estante. */
+function apoyar(im){try{
+ const h=150,w=Math.max(1,Math.round(h*im.naturalWidth/im.naturalHeight)),c=document.createElement('canvas');c.width=w;c.height=h;
+ const x=c.getContext('2d',{willReadFrequently:true});x.drawImage(im,0,0,w,h);const d=x.getImageData(0,0,w,h).data;
+ let y=h-1;for(;y>h/2;y--){let n=0;for(let i=y*w*4;i<(y+1)*w*4;i+=4)if(d[i+3]>40&&Math.min(d[i],d[i+1],d[i+2])<215)n++;if(n>w*.06)break}
+ const poner=()=>{const k=Math.min(im.clientWidth/im.naturalWidth,im.clientHeight/im.naturalHeight);im.style.translate='0 '+Math.round((h-1-y)/h*im.naturalHeight*k+10)+'px'};
+ poner();if(!im._ro&&window.ResizeObserver){im._ro=new ResizeObserver(poner);im._ro.observe(im)}
+}catch(e){}}
 async function loadCombo(){
  const shelf=$('#combo-shelf'),bar=$('#combo-bar'),goals=[...document.querySelectorAll('.combo-goals button')],qtys=[...document.querySelectorAll('.combo-qty button')],add=$('#combo-add');
  if(!shelf)return;
@@ -76,7 +84,7 @@ async function loadCombo(){
   const r=actual(i),el=document.createElement('article');el.className='combo-item'+(mover?' cae':'');el.style.setProperty('--d',mover==='todo'?i*70+'ms':'0ms');
   if(!r)return el;
   const pic=document.createElement('a');pic.className='combo-pic';pic.href=productLink(r);pic.tabIndex=-1;pic.setAttribute('aria-hidden','true');
-  const im=document.createElement('img');im.src=image(r);im.alt='';im.width=300;im.height=300;im.decoding='async';pic.append(im);
+  const im=document.createElement('img');im.onload=()=>apoyar(im);im.src=image(r).replace(/^https:\/\/supgo\.co\//,'/');im.alt='';im.width=300;im.height=300;im.decoding='async';pic.append(im);
   const tag=document.createElement('div');tag.className='combo-tag';
   const name=document.createElement('a');name.className='combo-name';name.href=productLink(r);name.textContent=getName(r);name.title=getName(r);
   const price=document.createElement('div');price.className='combo-price';price.textContent=money(precioCombo(r,ofertas[r.id]).valor);
