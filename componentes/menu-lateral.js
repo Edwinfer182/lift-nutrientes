@@ -27,14 +27,14 @@ function css(){
  if(document.getElementById('supgo-side-css'))return;
  var s=document.createElement('style');s.id='supgo-side-css';
  s.textContent=[
- '@font-face{font-family:"Zalando Supgo";src:url(/componentes/zalando-expanded-900.woff2) format("woff2");font-weight:400 900;font-display:swap}',
+ '@font-face{font-family:"Zalando Sans Expanded";src:url(/componentes/zalando-sans-expanded.woff2) format("woff2");font-weight:200 900;font-display:swap}',
  '.supgo-side-shade{position:fixed;inset:0;background:rgba(0,0,0,.45);z-index:100000;opacity:0;pointer-events:none;transition:opacity .25s}',
  '.supgo-side-shade.open{opacity:1;pointer-events:auto}',
  'body.supgo-side-open{overflow:hidden!important}',
- '#supgoSide{position:fixed;top:0;left:0;bottom:0;z-index:100001;width:min(360px,88vw);background:#fff;color:#111;display:flex;flex-direction:column;overflow:hidden;transform:translateX(-102%);visibility:hidden;transition:transform .28s ease,visibility 0s .28s;box-shadow:12px 0 40px rgba(0,0,0,.15);font:700 15px/1.35 "Zalando Supgo",system-ui,-apple-system,Roboto,Helvetica,Arial,sans-serif;text-align:left}',
+ '#supgoSide{position:fixed;top:0;left:0;bottom:0;z-index:100001;width:min(360px,88vw);background:#fff;color:#111;display:flex;flex-direction:column;overflow:hidden;transform:translateX(-102%);visibility:hidden;transition:transform .28s ease,visibility 0s .28s;box-shadow:12px 0 40px rgba(0,0,0,.15);font:800 15px/1.35 "Zalando Sans Expanded",system-ui,-apple-system,Roboto,Helvetica,Arial,sans-serif;text-align:left}',
  '#supgoSide.open{transform:none;visibility:visible;transition:transform .28s ease}',
  '#supgoSide.con-vista{width:min(480px,100vw)}',
- '#supgoSide *{box-sizing:border-box}',
+ '#supgoSide *{box-sizing:border-box}#supgoSide b{font-weight:inherit}',
  '#supgoSide [hidden]{display:none!important}',
  '#supgoSide ul{list-style:none;margin:0;padding:0}#supgoSide p{margin:0}',
  '#supgoSide a{color:#111;text-decoration:none}',
