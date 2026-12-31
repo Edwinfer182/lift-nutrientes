@@ -87,7 +87,7 @@ async function loadCombo(){
   clearTimeout(reloj);add.textContent='Agregar combo';delete add.dataset.listo;
   const rs=[0,1,2].map(actual).filter(Boolean),units=rs.length*qty,pct=units>=6?7:units>=3?3:0;let suma=0,base=0;
   rs.forEach(r=>{const p=precioCombo(r,ofertas[r.id]);suma+=p.valor*qty;if(!p.oferta)base+=p.valor*qty});
-  const menos=Math.round(base*pct/100);
+  const menos=Math.round(base*pct/10000)*100;
   $('#combo-antes').textContent=menos?money(suma):'';$('#combo-total').textContent=money(suma-menos);$('#combo-ahorro').textContent=menos?'Ahorras '+money(menos):''};
  const pintar=mover=>{shelf.replaceChildren(...[0,1,2].map(i=>pintarItem(i,mover)));total()};
  goals.forEach(b=>b.addEventListener('click',()=>{goal=b.dataset.goal;pos=[0,0,0];goals.forEach(x=>x.setAttribute('aria-pressed',String(x===b)));if(listo)pintar('todo')}));
