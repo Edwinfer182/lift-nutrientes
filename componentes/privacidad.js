@@ -47,7 +47,7 @@ function css(){
   +'#supgo-cookies .row{display:flex;gap:8px}#supgo-cookies button{flex:1;height:42px;border-radius:0;font:600 14px system-ui,-apple-system,Roboto,Helvetica,Arial,sans-serif;cursor:pointer;border:1px solid #111}'
   +'#supgo-cookies .no{background:#fff;color:#111}#supgo-cookies .yes{background:#111;color:#fff}'
   +'.supgo-legal{margin:36px 0 0;padding:30px 18px calc(22px + env(safe-area-inset-bottom,0px));background:#111315;color:#cfd2d6;font:400 13px/1.6 system-ui,-apple-system,Roboto,Helvetica,system-ui,Arial,sans-serif;text-align:left}'
-  +'.supgo-legal .sl-in{max-width:1160px;margin:0 auto;display:grid;grid-template-columns:1.4fr repeat(3,1fr);gap:22px}'
+  +'.supgo-legal .sl-in{max-width:1160px;margin:0 auto;display:grid;grid-template-columns:1.4fr 1fr 1.5fr 1fr 1fr;gap:22px}'
   +'.supgo-legal .sl-brand b{display:block;color:#fff;font-size:18px;letter-spacing:.12em;margin-bottom:6px}.supgo-legal .sl-brand span{color:#9aa0a6;font-size:12.5px;max-width:280px;display:block}'
   +'.supgo-legal .sl-col{display:flex;flex-direction:column;gap:6px}.supgo-legal .sl-col b{color:#fff;font-size:12px;letter-spacing:.08em;text-transform:uppercase;margin-bottom:2px}'
   +'.supgo-legal a,.supgo-legal button{color:#cfd2d6;text-decoration:none;background:none;border:0;padding:0;font:inherit;cursor:pointer;text-align:left;width:fit-content}.supgo-legal a:hover,.supgo-legal button:hover{color:#c8f34b}'
@@ -72,18 +72,27 @@ function close(){if(box)box.hidden=true;try{waQueue()}catch(e){}}
 /* ---------- Pie de página ---------- */
 var WA_ICON='<svg viewBox="0 0 32 32" width="22" height="22" aria-hidden="true" fill="currentColor"><path d="M16 3C8.8 3 3 8.7 3 15.8c0 2.5.7 4.9 2 7L3 29l6.4-2c2 1.1 4.3 1.7 6.6 1.7 7.2 0 13-5.7 13-12.8S23.2 3 16 3zm0 23.4c-2.1 0-4.1-.6-5.9-1.7l-.4-.3-3.8 1.2 1.2-3.7-.3-.4c-1.2-1.8-1.8-3.8-1.8-5.9C5 9.9 9.9 5.2 16 5.2s11 4.7 11 10.6-4.9 10.6-11 10.6zm6-7.9c-.3-.2-1.9-.9-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7.1c-.3-.2-1.4-.5-2.6-1.6-1-.9-1.6-1.9-1.8-2.2s0-.5.1-.7l.5-.6c.2-.2.2-.4.3-.6s0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4s-1.2 1.1-1.2 2.7 1.2 3.1 1.4 3.4c.2.2 2.3 3.5 5.6 4.9.8.3 1.4.5 1.9.7.8.2 1.5.2 2.1.1.6-.1 1.9-.8 2.2-1.5s.3-1.3.2-1.5c-.1-.1-.3-.2-.6-.3z"/></svg>';
 function waLink(){return 'https://wa.me/'+IDENT.wa+'?text='+encodeURIComponent('Hola SUPGO, quiero asesoría sobre suplementos.\n'+location.href)}
+/* Menú de pie de página de Shopify (suplementosgo.co). Lo que solo existe allá se abre aparte. */
+var TS='https://suplementosgo.co';
+var PIE=[['Buscar','/buscar/'],['Suplementos deportivos en Medellín',TS+'/pages/suplementos-deportivos-medellin'],['Domicilios en Medellín',TS+'/pages/suplementos-a-domicilio-medellin'],
+ ['Supblog',TS+'/blogs/supblog'],['A qué hora tomar suplementos',TS+'/blogs/supblog/a-que-hora-tomar-suplementos'],['Cómo combinar suplementos',TS+'/blogs/supblog/como-combinar-suplementos-segun-objetivo'],
+ ['Sé distribuidor',TS+'/pages/suplementos-al-por-mayor-medellin']];
 function footer(){
+  // En el pago y en páginas internas no va: ahí solo distrae.
+  if(/^\/(checkout|control|panel|editor|admin|dashboard|productividad|atencion|atencion-rapida|e|baja|resena)(\/|\.html|$)/.test(location.pathname))return;
   if(document.querySelector('.supgo-legal')||document.documentElement.hasAttribute('data-sin-pie-legal'))return;
   css();
   var f=document.createElement('footer');f.className='supgo-legal';
   f.innerHTML='<div class="sl-in">'
    +'<div class="sl-brand"><b>SUPGO</b><span>Suplementos deportivos con entrega en Medellín y envíos a toda Colombia.</span></div>'
    +'<nav class="sl-col" aria-label="Tienda"><b>Tienda</b><a href="/categorias/">Categorías</a><a href="/laboratorios/">Marcas</a><a href="/ofertas/">Ofertas</a><a href="/guias/">Guías de compra</a></nav>'
+   +'<nav class="sl-col" aria-label="Información"><b>Información</b>'+PIE.map(function(x){return '<a href="'+x[1]+'"'+(x[1].charAt(0)==='/'?'':' target="_blank" rel="noopener"')+'>'+x[0]+'</a>'}).join('')+'</nav>'
    +'<nav class="sl-col" aria-label="Ayuda"><b>Ayuda</b><a href="/mi-pedido/">Mi pedido</a><a href="/cuenta/">Mi cuenta</a><a href="/politica-de-devoluciones/">Devoluciones y garantías</a><a class="sl-wa" href="'+waLink()+'" target="_blank" rel="noopener">Escríbenos</a></nav>'
    +'<nav class="sl-col" aria-label="Privacidad"><b>Privacidad</b><a href="/tratamiento-de-datos/">Datos personales</a><a href="/tratamiento-de-datos/#cookies">Cookies</a><button type="button" class="pc">Preferencias de cookies</button></nav>'
    +'</div><div class="sl-bottom">© '+new Date().getFullYear()+' SUPGO</div>';
   f.querySelector('.pc').onclick=open;
   f.querySelector('.sl-wa').addEventListener('click',function(){this.href=waLink()});
+  document.querySelectorAll('footer.footer').forEach(function(x){x.remove()});
   document.body.appendChild(f);
   fitBottom();
   addEventListener('load',fitBottom);addEventListener('resize',fitBottom);setTimeout(fitBottom,1200);setTimeout(fitBottom,3500);
@@ -173,6 +182,6 @@ window.SupgoCookies={open:open,get:read,accept:function(){save(true)},reject:fun
    (y la barra fija de compra parecía flotar). */
 try{var nb=document.createElement('style');nb.id='supgo-no-bounce';nb.textContent='html,body{overscroll-behavior-y:none}';(document.head||document.documentElement).appendChild(nb)}catch(e){}
 var c=read();apply(c);
-function boot(){waMount();if(!c)open();try{diag()}catch(e){}}
+function boot(){waMount();footer();if(!c)open();try{diag()}catch(e){}}
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',boot);else boot();
 })();

@@ -117,7 +117,7 @@
     finally{document.getElementById('supgo-header-placeholder')?.remove();}
   }
   // Aviso de cookies y pie legal (independiente del header).
-  if(!window.SupgoCookies)loadScript(path+'privacidad.js?v=20261101-norebote').catch(function(){});
+  if(!window.SupgoCookies)loadScript(path+'privacidad.js?v=20261231-pie').catch(function(){});
   // Barra de navegación inferior en celular (Inicio · Ofertas · Buscar · Carrito · Cuenta).
   if(!window.__supgoBarraInferior)loadScript(path+'barra-inferior.js?v=20261107-3').catch(function(){});
   window.__supgoHeaderMountPromise=new Promise(function(resolve){
