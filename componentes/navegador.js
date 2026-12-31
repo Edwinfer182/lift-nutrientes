@@ -255,6 +255,8 @@ function montar(){
  document.addEventListener('supgo:catalog',repintar);
  document.addEventListener('supgo:offers',repintar);
 }
+/* Lo usa el menú del celular (menu-lateral.js). */
+window.SupgoNav={rows:rows,ofertaDe:ofertaDe,href:href,elegir:elegir,labDe:labDe,cargarLabs:cargarLabs,labs:function(){return labs},porCat:porCat,oculta:function(s){return OCULTAS.test(s)}};
 montar();
 document.addEventListener('supgo:header-ready',montar);
 })();

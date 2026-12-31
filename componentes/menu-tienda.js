@@ -8,7 +8,8 @@ if(window.SUPGO_MENU)return;
 var T='https://suplementosgo.co',P=T+'/pages/',B=T+'/blogs/supblog';
 var slug=function(v){return v.normalize('NFKD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'')};
 var cat=function(t,c){return {t:t,u:'/categorias/'+slug(c||t)+'/',cat:c||t}};
-var bus=function(t,q){return {t:t,u:'/buscar/?q='+encodeURIComponent(q||t)}};
+/* re: qué productos de la categoría muestra el filtro del menú del celular. */
+var bus=function(t,q,re){return {t:t,u:'/buscar/?q='+encodeURIComponent(q||t),re:re}};
 var lab=function(t,s){return {t:t,u:'/laboratorios/'+(s||slug(t))+'/'}};
 var pag=function(t,s){return {t:t,u:P+s}};
 var art=function(t,s){return {t:t,u:B+(s?'/'+s:'')}};
@@ -21,7 +22,7 @@ window.SUPGO_MENU=[
   {t:'Proteína sin lactosa',u:T+'/collections/proteina-sin-lactosa'},
   cat('Proteínas veganas'),cat('Ganadores de masa')]),
  con(cat('Creatinas'),'creatinas',[
-  bus('Creatina monohidratada'),bus('Creatina Creapure','creapure'),bus('Gomitas de creatina','creatina gomitas')]),
+  bus('Creatina monohidratada','',/monohidrat|monohydrat/i),bus('Creatina Creapure','creapure',/creapure/i),bus('Gomitas de creatina','creatina gomitas',/gomita|gummi|chews/i)]),
  con(cat('Pre entrenos'),'pre'),
  con(cat('Aminoácidos','Aminoácidos y recuperación'),'amino',[cat('BCAA'),cat('EAA'),cat('Glutamina')]),
  con(cat('Quemadores'),'quemadores'),
